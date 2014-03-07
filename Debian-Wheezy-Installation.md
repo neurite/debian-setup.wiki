@@ -64,24 +64,24 @@
     * Even if we keep the existing data, we still need to reset the mount point and mount options (see the above table).
     * The exception is the swap partition. It is already marked as `F` (format it) and nothing needs to be done for it.
 13. `Install the base system`
-    * kernel: `linux-image-amd-64` (this installs the same version but free to upgrade to newer kernel versions)
-    * initrd (initial ram disk): targeted drivers
+  * kernel: `linux-image-amd-64` (this installs the same version but free to upgrade to newer kernel versions)
+  * initrd (initial ram disk): targeted drivers
 14. `Configure the package manager`
-    * User network mirror: Yes
-    * Protocol: HTTP
-    * Country: US
-    * Use non-free software: Yes (which implies also using contrib software?)
-    * Use contrib software: Yes
-    * Services to use: Security updates and release updates
+  * User network mirror: Yes
+  * Protocol: HTTP
+  * Country: US
+  * Use non-free software: Yes (which implies also using contrib software?)
+  * Use contrib software: Yes
+  * Services to use: Security updates and release updates
 15. `Select and install software`
-    * Package usage survey: No
-    * Should man and mandb be installed 'setuid man': No
-    * Only choose `standard system utilities`, which includes bzip2, dpkg, perl, python, openssl, etc.
+  * Package usage survey: No
+  * Should man and mandb be installed 'setuid man': No
+  * Only choose `standard system utilities`, which includes bzip2, dpkg, perl, python, openssl, etc.
 16. `Install the GRUB boot loader`
-    * Install the GRUB boot loader to master boot record: Yes
+  * Install the GRUB boot loader to master boot record: Yes
 17. Finish and reboot
-    * Set the system clock to UTC: Yes
-    * Remove the USB disk and reboot
+  * Set the system clock to UTC: Yes
+  * Remove the USB disk and reboot
 
 ## Post-Installation
 
