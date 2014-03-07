@@ -39,9 +39,9 @@
     [none]       EFIboot    256 MB    Bootable flag: on    (Is this mounted as /boot/efi automatically?)
     /boot        ext4       512 MB    noatime
     /            ext4       64 GB     noatime              (This includes the /usr directory.)
-    /usr/local   ext4       25 GB     noatime, nodev       (Does the Hadoop deb install into /usr/local or /opt?)
-    /opt         ext4       25 GB     noatime, nodev
-    unallocated (the remaining space)
+    /usr/local   ext4       64 GB     noatime, nodev       (Does the Hadoop deb install into /usr/local or /opt?)
+    /opt         ext4       64 GB     noatime, nodev
+    unallocated (reserved for future expansion and adjustment)
     ```
     * `sdb` (HDD)
     ```
