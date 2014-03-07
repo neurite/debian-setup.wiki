@@ -110,9 +110,9 @@
   * http://www.skorks.com/2009/08/partitioning-your-hard-drive-during-a-linux-install/
 2. What should NOT be on separate partitions
   * The root `/` has `/bin`, `/etc`, `/lib` and they should be kept on the same partition.
-  * Also avoid mounting '/usr' as a partition. The `/usr` directory has most of the system installed binaries, kernel source tree (e.g. Arch Build Tree), documentations.
+  * Also avoid mounting `/usr` on a separate partition. Nowadays, the `/usr` directory has most of the system installed binaries, kernel source tree (e.g. Arch Build Tree), documentations.
 3. Recommended partitions
-  * `/usr/local` installs packages, built by the user (`make install`), outside the system's package manager.
+  * `/usr/local` installs packages, built by the user (via `make install`), outside the system's package manager.
   * `/opt` installs self-contained packages.
   * `/var` package cache (note that packages need to be executed from here, so do not set the `no exec` flag), spool (for mail, printing), logs.
 4. Useful commands
