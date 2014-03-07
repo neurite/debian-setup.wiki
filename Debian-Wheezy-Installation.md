@@ -15,18 +15,18 @@
 2. `Advanced options`, then `Expert Install`, but do not hit Enter yet if you want to set up RAID
   1. For BIOS RAID setup, type `E` to edit `Expert Install`.
   2. Add `dmraid=true` to the end.
-  3. Ctrl+X or F10 to execute the command.
-3. `Choose language`, set locale to `en_US.UTF-8` with no additional locales
+  3. `Ctrl+X` or `F10` to execute the command.
+3. `Choose language`, set locale to `en_US.UTF-8`
 4. `Configure the keyboard`: `American English`
 5. `Detect and mount CD-ROM`. This should recognize the USB drive with the Debian iso as the CD-ROM
 6. `Load installer components from CD`: Choose none
 7. `Detect network hardware`
-8. `Configure the network`. Auto-configure yes as we are using DHCP. Specify the host name. Leave the domain name empty.
+8. `Configure the network`. Auto-configure `yes` as we are using DHCP. Specify the host name. Leave the domain name empty
 9. `Set up users and passwords`
-    * `Enable shadow passwords`: `Yes`
-    * `Allow login as root`: `No`
+  * `Enable shadow passwords`: `Yes`
+  *`Allow login as root`: `No`
 10. `Configure the clock`
-    * `Set the clock using NTP`: `Yes`
+  *`Set the clock using NTP`: `Yes`
 11. `Detect disks`
 12. `Partition disks`. Partitioning method: `Manual`
     * Select the disk to partition. Note the RAID should appear as a single disk
