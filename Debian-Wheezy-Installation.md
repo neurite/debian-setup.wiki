@@ -56,14 +56,13 @@
     ```
     /samba       ext4       4 TB      nodev, nosuid, noexec, set typical use to `largefile`
     ```
-    * SSD needs to be further tuned after the installation (See Post-Installation)
-    * **Note: May want to adjust to different sizes according to actual usage**
-12.2. Install over existing partitions
-    * If we are installing over an existing system, it will show an existing partition as "do not use".
-    * Change "do not use" to the same file system (e.g. ext4), an option will show up "Format the partition".
-    * You can choose to "format it" or "keep existing data" depending on the planned use of the partition.
+  4. Note that the SSD drive needs to be further tuned after the installation (See Post-Installation)
+  5. Install over existing partitions
+    * If we are installing over an existing system, it will show an existing partition as `do not use`.
+    * Change `do not use` to the correct file system (e.g. `ext4`), an option will show up `Format the partition`.
+    * You can choose to either `format it` or `keep existing data` depending on the planned use of the partition.
     * Even if we keep the existing data, we still need to reset the mount point and mount options (see the above table).
-    * The exception is the swap partition. It is already marked as "F" (format it) and nothing needs to be done for it.
+    * The exception is the swap partition. It is already marked as `F` (format it) and nothing needs to be done for it.
 13. `Install the base system`
     * kernel: `linux-image-amd-64` (this installs the same version but free to upgrade to newer kernel versions)
     * initrd (initial ram disk): targeted drivers
