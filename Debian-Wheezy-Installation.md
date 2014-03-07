@@ -33,13 +33,12 @@
   2. Partition table type: **gpt**.
     * `msdos`: Master Boot Record, legacy, commonly used to dual-boot Windows.
     * `got`: GUID partition table, modern, for pure linux systems.
-  3. Install new partitions.
-    * Select the free space to set up the following partitions
+  3. Select the free space to set up the following partitions.
     * `sda` (SSD)
     ```
-    [none]       EFIboot    256 MB    Bootable flag: on    (Note: Is this mounted as /boot/efi automatically?)
+    [none]       EFIboot    256 MB    Bootable flag: on    (Is this mounted as /boot/efi automatically?)
     /boot        ext4       512 MB    noatime
-    /            ext4       64 GB     noatime              (Note: This includes the /usr directory.)
+    /            ext4       64 GB     noatime              (This includes the /usr directory.)
     /usr/local   ext4       25 GB     noatime, nodev       (Does the Hadoop deb install into /usr/local or /opt?)
     /opt         ext4       25 GB     noatime, nodev
     unallocated (the remaining space)
