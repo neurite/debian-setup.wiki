@@ -12,10 +12,10 @@
 ## Installation
 
 1. Boot to the USB disk
-2. `Advanced options`, then `Expert Install` (do not hit Enter yet)
-    * For BIOS RAID setup, `E` to edit the command `Expert Install`
-    * Add `dmraid=true` to the end
-    * Ctrl+X or F10 to execute the command
+2. `Advanced options`, then `Expert Install`, but do not hit Enter yet if you want to set up RAID
+  1. For BIOS RAID setup, type `E` to edit `Expert Install`.
+  2. Add `dmraid=true` to the end.
+  3. Ctrl+X or F10 to execute the command.
 3. `Choose language`, set locale to `en_US.UTF-8` with no additional locales
 4. `Configure the keyboard`: `American English`
 5. `Detect and mount CD-ROM`. This should recognize the USB drive with the Debian iso as the CD-ROM
