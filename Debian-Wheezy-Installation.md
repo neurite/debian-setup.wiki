@@ -2,11 +2,11 @@
 
 1. Download [the latest, stable image file](http://www.debian.org/CD/http-ftp/#stable)
 2. Write the image to a USB drive
-* Make sure the drive is *not* mounted. Run `lsblk` and make sure there is no mount point for the device.  Otherwise, must `umount` the drive first.
-* To unmount the device, e.g. `umount /media/PNY` where `/media/PNY` is the mount point of the device.
-* `dd if=/path/to/iso of=/dev/sdx bs=4096`
-* `dd if=/dev/zero of=/dev/sdx bs=512 count=1`, if the USB drive needs to be restored for normal use after the installation
-* On a Mac, the commands to use are `diskutil list` and `diskutil unmountDisk`
+  * Make sure the drive is *not* mounted. Run `lsblk` and make sure there is no mount point for the device.  Otherwise, must `umount` the drive first.
+  * To unmount the device, e.g. `umount /media/PNY` where `/media/PNY` is the mount point of the device.
+  * `dd if=/path/to/iso of=/dev/sdx bs=4096`
+  * `dd if=/dev/zero of=/dev/sdx bs=512 count=1`, if the USB drive needs to be restored for normal use after the installation
+  * On a Mac, the commands to use are `diskutil list` and `diskutil unmountDisk`
 
 # Installation
 
