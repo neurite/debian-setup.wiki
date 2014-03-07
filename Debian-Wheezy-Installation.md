@@ -24,15 +24,15 @@
 8. `Configure the network`. Auto-configure `yes` as we are using DHCP. Specify the host name. Leave the domain name empty
 9. `Set up users and passwords`
   * `Enable shadow passwords`: `Yes`
-  *`Allow login as root`: `No`
+  * `Allow login as root`: `No`
 10. `Configure the clock`
-  *`Set the clock using NTP`: `Yes`
+  * `Set the clock using NTP`: `Yes`
 11. `Detect disks`
 12. `Partition disks`. Partitioning method: `Manual`
-    * Select the disk to partition. Note the RAID should appear as a single disk
-    * Partition table type: **gpt**
-        * msdos: Master Boot Record, legacy, commonly used to dual-boot Windows
-        * gpt: GUID partition table, modern, for pure linux systems
+  1. Select the disk to partition. Note that, if you have set up RAID, it should appear as a single disk.
+  2. Partition table type: **gpt**
+    * `msdos`: Master Boot Record, legacy, commonly used to dual-boot Windows
+    * `got`: GUID partition table, modern, for pure linux systems
 12.1. Install new partitions
     * Select the free space to set up the following partitions
     * `sda` (SSD)
