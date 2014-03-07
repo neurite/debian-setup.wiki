@@ -1,0 +1,132 @@
+${toc}
+
+# Pre-Installation
+
+1. Download the [image file](#Synapse:syn1877262)
+2. Writ the image to a USB drive
+    * Make sure the drive is *not* mounted. Run `lsblk` and make sure there is no mount point for the device.  Otherwise, must `umount` the drive first.
+    * To unmount the device, e.g. `umount /media/PNY` where `/media/PNY` is the mount point of the device.
+    * `dd if=/path/to/iso of=/dev/sdx bs=4096`
+    * `dd if=/dev/zero of=/dev/sdx bs=512 count=1`, if the USB drive needs to be restored for normal use after the installation
+    * On a Mac, the commands to use are `diskutil list` and `diskutil unmountDisk`
+
+# Installation
+
+1. Boot to the USB disk
+2. `Advanced options`, then `Expert Install` (do not hit Enter yet)
+    * For BIOS RAID setup, `E` to edit the command `Expert Install`
+    * Add `dmraid=true` to the end
+    * Ctrl+X or F10 to execute the command
+3. `Choose language`, set locale to `en_US.UTF-8` with no additional locales
+4. `Configure the keyboard`: `American English`
+5. `Detect and mount CD-ROM`. This should recognize the USB drive with the Debian iso as the CD-ROM
+6. `Load installer components from CD`: Choose none
+7. `Detect network hardware`
+8. `Configure the network`. Auto-configure yes as we are using DHCP. Specify the host name. Leave the domain name empty.
+9. `Set up users and passwords`
+    * `Enable shadow passwords`: `Yes`
+    * `Allow login as root`: `No`
+10. `Configure the clock`
+    * `Set the clock using NTP`: `Yes`
+11. `Detect disks`
+12. `Partition disks`. Partitioning method: `Manual`
+    * Select the disk to partition. Note the RAID should appear as a single disk
+    * Partition table type: **gpt**
+        * msdos: Master Boot Record, legacy, commonly used to dual-boot Windows
+        * gpt: GUID partition table, modern, for pure linux systems
+12.1. Install new partitions
+    * Select the free space to set up the following partitions
+    * `sda` (SSD)
+    ```
+    [none]       EFIboot    256 MB    Bootable flag: on    (Note: Is this mounted as /boot/efi automatically?)
+    /boot        ext4       512 MB    noatime
+    /            ext4       64 GB     noatime              (Note: This includes the /usr directory.)
+    /usr/local   ext4       25 GB     noatime, nodev       (Does the Hadoop deb install into /usr/local or /opt?)
+    /opt         ext4       25 GB     noatime, nodev
+    unallocated (the remaining space)
+    ```
+    * `sdb` (HDD)
+    ```
+    swap         swap       64 GB
+    /var         ext4       128 GB    nodev, nosuid (which ignores both set-user-identifier and set-group-identifier.)
+    /tmp         ext4       128 GB    nodev, nosuid (also implies "nosgid".), noexec
+    /home        ext4       256 GB    nodev, nosuid (also implies "nosgid".)
+    /workspace   ext4       256 GB    nodev, nosuid (also implies "nosgid".)
+    unallocated (the remaining space)
+    ```
+    * `RAID10` (RAID)
+    ```
+    /samba       ext4       4 TB      nodev, nosuid, noexec, set typical use to `largefile`
+    ```
+    * SSD needs to be further tuned after the installation (See Post-Installation)
+    * **Note: May want to adjust to different sizes according to actual usage**
+12.2. Install over existing partitions
+    * If we are installing over an existing system, it will show an existing partition as "do not use".
+    * Change "do not use" to the same file system (e.g. ext4), an option will show up "Format the partition".
+    * You can choose to "format it" or "keep existing data" depending on the planned use of the partition.
+    * Even if we keep the existing data, we still need to reset the mount point and mount options (see the above table).
+    * The exception is the swap partition. It is already marked as "F" (format it) and nothing needs to be done for it.
+13. `Install the base system`
+    * kernel: `linux-image-amd-64` (this installs the same version but free to upgrade to newer kernel versions)
+    * initrd (initial ram disk): targeted drivers
+14. `Configure the package manager`
+    * User network mirror: Yes
+    * Protocol: HTTP
+    * Country: US
+    * Use non-free software: Yes (which implies also using contrib software?)
+    * Use contrib software: Yes
+    * Services to use: Security updates and release updates
+15. `Select and install software`
+    * Package usage survey: No
+    * Should man and mandb be installed 'setuid man': No
+    * Only choose `standard system utilities`, which includes bzip2, dpkg, perl, python, openssl, etc.
+16. `Install the GRUB boot loader`
+    * Install the GRUB boot loader to master boot record: Yes
+17. Finish and reboot
+    * Set the system clock to UTC: Yes
+    * Remove the USB disk and reboot
+
+# Post-Installation
+
+1. Tune SSD
+    * Mount flags
+        * `sudo vi /etc/fstab`
+        * Add `noatime` (to reduce writes) and `discard` (to enable TRIM) to the SSD partitions including the EFIBoot partition
+    * I/O scheduler
+        * `cat /sys/block/sda/queue/scheduler` should show CFQ as the scheduler
+        * `sudo vi /etc/rc.local` and add this line `echo noop > /sys/block/sda/queue/scheduler`
+    * swappiness (only if we are swapping on the SSD; even better set up the swap on a spinning disk)
+        * `cat /proc/sys/vm/swappiness` should show the default value of 60
+        * `cat /proc/sys/vm/vfs_cache_pressure` should show the default value of 100
+        * Edit `/etc/sysctl.conf` and set `vm.swappiness=30` and `vm.vfs_cache_pressure=50`
+2. Reboot and verify the changes
+3. `sudo vi /etc/apt/sources.list` and comment out the line that starts with `deb cdrom:[Debian GNU/Linux 7.0.0 _Wheezy_ ...`
+4. `sudo apt-get update && sudo apt-get dist-upgrade && sudo apt-get autoremove && sudo apt-get clean`
+
+# Partitioning Notes
+
+1. Useful information online
+    * http://content.hccfl.edu/pollock/aunix1/partitioning.htm
+    * https://wiki.archlinux.org/index.php/Partitioning
+    * http://docs.fedoraproject.org/en-US/Fedora/18/html/Installation_Guide/s2-diskpartrecommend-x86.html
+    * http://www.cyberciti.biz/tips/the-importance-of-linux-partitions.html
+    * http://www.skorks.com/2009/08/partitioning-your-hard-drive-during-a-linux-install/
+2. What should NOT be on separate partitions
+    * The directories /bin, /lib, and /etc should never be separate partitions!
+    * Also avoid '/usr' on a separate partition
+3. Notes of some Linux directories
+    * `/` has `/bin`, `/etc`, `/lib`
+    * `/usr` has most of the system installed binaries, kernel source tree (e.g. Arch Build Tree), documentations
+    * `/usr/local` installs packages, built by the user (`make install`), outside the system's package manager
+    * `/opt` installs self-contained packages
+    * `/var` package cache (that note packages need to be executed from here), spool (for mail, printing), logs
+4. Useful commands
+    * `fdisk (or gdisk) -l` to list the partitions
+    * `mkfs` to build a Linux file system on a hard disk partition
+    * `lsblk` to list block devices.  It reads the sysfs filesystem to gather the information
+    * `less /etc/fstab` to view the file system tabs
+
+# SSD Notes
+
+1. https://wiki.archlinux.org/index.php/Solid_State_Drives
+2. http://apcmag.com/how-to-maximise-ssd-performance-with-linux.htm
