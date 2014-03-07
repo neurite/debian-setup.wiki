@@ -83,19 +83,19 @@
     * Set the system clock to UTC: Yes
     * Remove the USB disk and reboot
 
-# Post-Installation
+## Post-Installation
 
 1. Tune SSD
-    * Mount flags
-        * `sudo vi /etc/fstab`
-        * Add `noatime` (to reduce writes) and `discard` (to enable TRIM) to the SSD partitions including the EFIBoot partition
-    * I/O scheduler
-        * `cat /sys/block/sda/queue/scheduler` should show CFQ as the scheduler
-        * `sudo vi /etc/rc.local` and add this line `echo noop > /sys/block/sda/queue/scheduler`
-    * swappiness (only if we are swapping on the SSD; even better set up the swap on a spinning disk)
-        * `cat /proc/sys/vm/swappiness` should show the default value of 60
-        * `cat /proc/sys/vm/vfs_cache_pressure` should show the default value of 100
-        * Edit `/etc/sysctl.conf` and set `vm.swappiness=30` and `vm.vfs_cache_pressure=50`
+  * Mount flags
+    1. `sudo vi /etc/fstab`
+    2. Add `noatime` (to reduce writes) and `discard` (to enable TRIM) to the SSD partitions including the EFIBoot partition
+  * I/O scheduler
+    1. `cat /sys/block/sda/queue/scheduler` should show `CFQ` as the scheduler
+    2. `sudo vi /etc/rc.local` and add this line `echo noop > /sys/block/sda/queue/scheduler`
+  * swappiness (only if we are swapping on the SSD; even better set up the swap on a spinning disk)
+    1. `cat /proc/sys/vm/swappiness` should show the default value of 60
+    2. `cat /proc/sys/vm/vfs_cache_pressure` should show the default value of 100
+    3. Edit `/etc/sysctl.conf` and set `vm.swappiness=30` and `vm.vfs_cache_pressure=50`
 2. Reboot and verify the changes
 3. `sudo vi /etc/apt/sources.list` and comment out the line that starts with `deb cdrom:[Debian GNU/Linux 7.0.0 _Wheezy_ ...`
 4. `sudo apt-get update && sudo apt-get dist-upgrade && sudo apt-get autoremove && sudo apt-get clean`
@@ -116,7 +116,7 @@
   * `/opt` installs self-contained packages.
   * `/var` package cache (note that packages need to be executed from here, so do not set the `no exec` flag), spool (for mail, printing), logs.
 4. Useful commands
-  * `fdisk -l` or `gdisk -l` to list the partitions.
+  * `fdisk -l` or `gdisk -l` to list partitions.
   * `mkfs` to build a Linux file system on a hard disk partition.
   * `lsblk` to list block devices. It reads the `sysfs` file to gather the information.
   * `less /etc/fstab` to view the file system tabs.
