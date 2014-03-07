@@ -34,7 +34,7 @@
     * `msdos`: Master Boot Record, legacy, commonly used to dual-boot Windows.
     * `got`: GUID partition table, modern, for pure linux systems.
   3. Select the free space to set up the following partitions.
-    * `sda` (SSD)
+    * `sda` (SSD, based on a 256 GB drive)
     ```
     [none]       EFIboot    256 MB    Bootable flag: on    (Is this mounted as /boot/efi automatically?)
     /boot        ext4       512 MB    noatime
@@ -43,14 +43,14 @@
     /opt         ext4       64 GB     noatime, nodev
     unallocated (reserved for future expansion and adjustment)
     ```
-    * `sdb` (HDD)
+    * `sdb` (HDD, bashed on a 1 TB drive)
     ```
     swap         swap       64 GB
     /var         ext4       128 GB    nodev, nosuid (which ignores both set-user-identifier and set-group-identifier.)
     /tmp         ext4       128 GB    nodev, nosuid (also implies "nosgid".), noexec
     /home        ext4       256 GB    nodev, nosuid (also implies "nosgid".)
     /workspace   ext4       256 GB    nodev, nosuid (also implies "nosgid".)
-    unallocated (the remaining space)
+    unallocated (reserved for future expansion and adjustment)
     ```
     * `RAID10` (RAID)
     ```
