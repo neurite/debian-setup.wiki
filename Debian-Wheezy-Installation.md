@@ -100,30 +100,28 @@
 3. `sudo vi /etc/apt/sources.list` and comment out the line that starts with `deb cdrom:[Debian GNU/Linux 7.0.0 _Wheezy_ ...`
 4. `sudo apt-get update && sudo apt-get dist-upgrade && sudo apt-get autoremove && sudo apt-get clean`
 
-# Partitioning Notes
+## Partitioning Notes
 
 1. Useful information online
-    * http://content.hccfl.edu/pollock/aunix1/partitioning.htm
-    * https://wiki.archlinux.org/index.php/Partitioning
-    * http://docs.fedoraproject.org/en-US/Fedora/18/html/Installation_Guide/s2-diskpartrecommend-x86.html
-    * http://www.cyberciti.biz/tips/the-importance-of-linux-partitions.html
-    * http://www.skorks.com/2009/08/partitioning-your-hard-drive-during-a-linux-install/
+  * http://content.hccfl.edu/pollock/aunix1/partitioning.htm
+  * https://wiki.archlinux.org/index.php/Partitioning
+  * http://docs.fedoraproject.org/en-US/Fedora/18/html/Installation_Guide/s2-diskpartrecommend-x86.html
+  * http://www.cyberciti.biz/tips/the-importance-of-linux-partitions.html
+  * http://www.skorks.com/2009/08/partitioning-your-hard-drive-during-a-linux-install/
 2. What should NOT be on separate partitions
-    * The directories /bin, /lib, and /etc should never be separate partitions!
-    * Also avoid '/usr' on a separate partition
-3. Notes of some Linux directories
-    * `/` has `/bin`, `/etc`, `/lib`
-    * `/usr` has most of the system installed binaries, kernel source tree (e.g. Arch Build Tree), documentations
-    * `/usr/local` installs packages, built by the user (`make install`), outside the system's package manager
-    * `/opt` installs self-contained packages
-    * `/var` package cache (that note packages need to be executed from here), spool (for mail, printing), logs
+  * The root `/` has `/bin`, `/etc`, `/lib` and they should be kept on the same partition.
+  * Also avoid mounting '/usr' as a partition. The `/usr` directory has most of the system installed binaries, kernel source tree (e.g. Arch Build Tree), documentations.
+3. Recommended partitions
+  * `/usr/local` installs packages, built by the user (`make install`), outside the system's package manager.
+  * `/opt` installs self-contained packages.
+  * `/var` package cache (note that packages need to be executed from here, so do not set the `no exec` flag), spool (for mail, printing), logs.
 4. Useful commands
-    * `fdisk (or gdisk) -l` to list the partitions
-    * `mkfs` to build a Linux file system on a hard disk partition
-    * `lsblk` to list block devices.  It reads the sysfs filesystem to gather the information
-    * `less /etc/fstab` to view the file system tabs
+  * `fdisk -l` or `gdisk -l` to list the partitions.
+  * `mkfs` to build a Linux file system on a hard disk partition.
+  * `lsblk` to list block devices. It reads the `sysfs` file to gather the information.
+  * `less /etc/fstab` to view the file system tabs.
 
-# SSD Notes
+## SSD Notes
 
 1. https://wiki.archlinux.org/index.php/Solid_State_Drives
 2. http://apcmag.com/how-to-maximise-ssd-performance-with-linux.htm
