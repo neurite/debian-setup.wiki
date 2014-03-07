@@ -30,10 +30,10 @@
 11. `Detect disks`
 12. `Partition disks`. Partitioning method: `Manual`
   1. Select the disk to partition. Note that, if you have set up RAID, it should appear as a single disk.
-  2. Partition table type: **gpt**
-    * `msdos`: Master Boot Record, legacy, commonly used to dual-boot Windows
-    * `got`: GUID partition table, modern, for pure linux systems
-12.1. Install new partitions
+  2. Partition table type: **gpt**.
+    * `msdos`: Master Boot Record, legacy, commonly used to dual-boot Windows.
+    * `got`: GUID partition table, modern, for pure linux systems.
+  3. Install new partitions.
     * Select the free space to set up the following partitions
     * `sda` (SSD)
     ```
