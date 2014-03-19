@@ -57,8 +57,8 @@ Note the Debian VirtualBox package is not so up-to-date. We will install Virtual
 * `sudo apt-get install git`
 * `sudo apt-get install openjdk-7-jdk`
 * `sudo update-alternatives --config java` and make sure Java 7 is the default
-* `sudo vim /etc/profile`
-    ```bash
+* `sudo vim /etc/profile` and add the following lines
+    ```
     export JAVA_HOME="/usr/lib/jvm/java-7-openjdk-amd64"
     PATH="$JAVA_HOME/bin:$PATH"
     ```
