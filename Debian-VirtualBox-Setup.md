@@ -8,7 +8,7 @@ DKMS is recommended for VirtualBox. "Ubuntu/Debian users might want to install t
 
 Basically needs to install a PDF viewer as required by VirtualBox. By default, installing VirtualBox will pull in Zathura, which is not as stable as Evince. Run `sudo apt-get install evince` to install Evince. Another light-weight option is `xpdf`, which installs the same number of new packages as Evince.
 
-## VirtualBox
+## VirtualBox Installation
 
 Note the Debian VirtualBox package is not so up-to-date. We will install VirtualBox from an alternative source.
 
@@ -34,7 +34,9 @@ Note the Debian VirtualBox package is not so up-to-date. We will install Virtual
     6. Power off the guest and remove the attached iso
     7. Power up the guest and should now be able to switch to seamless mode
 
-## small/large-debian-7.1-x86_64-20130920
+## Typical Guest Systems
+
+### Basic small/large-debian-7.3-x86_64-20140319
 
 * small - 64-bit, 2 CPUs, 2 GB memory, 16 GB VMDK,  64 MB video memory
 * large - 64-bit, 6 CPUs, 4 GB memory, 32 GB VMDK, 128 MB video memory
@@ -53,9 +55,8 @@ Note the Debian VirtualBox package is not so up-to-date. We will install Virtual
 * `sudo apt-get install vim`
 * `sudo vim /etc/vim/vimrc`
 * `sudo apt-get install git`
-* `sudo apt-get install openjdk-6-jdk`
 * `sudo apt-get install openjdk-7-jdk`
-* `sudo update-alternatives --config java` and set Java 7 as the default
+* `sudo update-alternatives --config java` and make sure Java 7 is the default
 * `sudo vim /etc/profile`
     ```bash
     export JAVA_HOME="/usr/lib/jvm/java-7-openjdk-amd64"
