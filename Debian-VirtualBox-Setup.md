@@ -24,15 +24,15 @@ Note the Debian VirtualBox package is not so up-to-date. We will install Virtual
     1. `mkdir ~/VirtualBoxVMs`
     2. Start VirtualBox. File -> Preferences -> General. Set the Default Machine Folder to `/home/eric/VirtualBoxVMs`.
 8. Install guest additions (***THIS REQUIRES A DESKTOP ENVIRONMENT***)
-    * On the guest system, `sudo apt-get install dkms`
-    * On the host system, find the guest-additions iso in `/var/lib/dpkg/info/virtualbox-4.2.list`
-    * Mount CD-ROM `/usr/share/virtualbox/VBoxGuestAdditions.iso`
-        * `sudo mkdir /mnt/vbga`
-        * `sudo mount /dev/cdrom /mnt/vbga`
-    * `sudo sh ./vbga/VBoxLinuxAdditions.run`
-    * `sudo umount /mnt/vbga/`
-    * Power off and remove the attached iso
-    * Power up and should now be able to switch to seamless mode
+    1. On the guest system, `sudo apt-get install dkms`
+    2. On the host system, find the guest-additions iso in `/var/lib/dpkg/info/virtualbox-4.3.list`
+    3. Mount CD-ROM `/usr/share/virtualbox/VBoxGuestAdditions.iso`
+        1. `sudo mkdir /mnt/vbga`
+        2. `sudo mount /dev/cdrom /mnt/vbga`
+    4. `sudo sh ./vbga/VBoxLinuxAdditions.run`
+    5. `sudo umount /mnt/vbga/`
+    6. Power off and remove the attached iso
+    7. Power up and should now be able to switch to seamless mode
 
 ## small/large-debian-7.1-x86_64-20130920
 
