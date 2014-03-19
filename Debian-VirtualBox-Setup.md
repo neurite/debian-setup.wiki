@@ -1,28 +1,29 @@
 ## Prerequisites
 
-1. DKMS
+### DKMS
 
 DKMS is recommended for VirtualBox. "Ubuntu/Debian users might want to install the dkms package to ensure that the VirtualBox host kernel modules (vboxdrv, vboxnetflt and vboxnetadp) are properly updated if the linux kernel version changes during the next apt-get upgrade." It should have already been installed (also needed for installing the NVIDIA drivers).
 
-2. Evince
+### Evince
 
 Basically needs to install a PDF viewer as required by VirtualBox. By default, installing VirtualBox will pull in Zathura, which is not as stable as Evince. Run `sudo apt-get install evince` to install Evince. Another light-weight option is `xpdf`, which installs the same number of new packages as Evince.
 
 ## VirtualBox
 
-1. Note the Debian VirtualBox package is not so up-to-date. We will install VirtualBox from an alternative source.
-2. Download the Oracle public key for apt-secure and install the key `sudo apt-key add oracle_vbox.asc`. The key file can be removed after being added to apt.
-3. Add a new file `virtbox.list` to `/etc/apt/sources.list.d/`.
-4. Add this line `deb http://download.virtualbox.org/virtualbox/debian wheezy contrib` to the `virtbox.list` file.
-5. `sudo apt-get update` which will update with the Oracle VirtualBox packages.
-6. `sudo apt-get install virtualbox-4.3`. Installation will add the user group `vboxusers`
-7. "VirtualBox accesses USB devices through special files in the file system. When VirtualBox is installed, these are made available to all users in the vboxusers system group. In order to be able to access USB from guest systems, make sure that you are a member of this group."
-    * `groups eric` (or `id eric`)
-    * If not in the group, add to the group `sudo gpasswd -a eric vboxusers` (or `sudo usermod -a -G users eric`)
-8. Customize VirtualBox
-    * `mkdir ~/VirtualBoxVMs`
-    * Start VirtualBox. File -> Preferences -> General. Set the Default Machine Folder to `/home/eric/VirtualBoxVMs`.
-9. Install guest additions (***THIS REQUIRES A DESKTOP ENVIRONMENT***)
+Note the Debian VirtualBox package is not so up-to-date. We will install VirtualBox from an alternative source.
+
+1. Download the Oracle public key for apt-secure and install the key `sudo apt-key add oracle_vbox.asc`. The key file can be removed after being added to apt.
+2. Add a new file `virtbox.list` to `/etc/apt/sources.list.d/`.
+3. Add this line `deb http://download.virtualbox.org/virtualbox/debian wheezy contrib` to the `virtbox.list` file.
+4. Update with the Oracle VirtualBox packages `sudo apt-get update`.
+5. Install VirtualBox `sudo apt-get install virtualbox-4.3`.
+6. Fix the `vboxusers` user group for accessing USB devices. Note that installing VirtualBox will add the user group `vboxusers`. "VirtualBox accesses USB devices through special files in the file system. When VirtualBox is installed, these are made available to all users in the `vboxusers` system group. In order to be able to access USB from guest systems, make sure that you are a member of this group."
+    1. To view the list of groups `groups eric` (or `id eric`)
+    2. If not in the group, add to the group `sudo gpasswd -a eric vboxusers` (or `sudo usermod -a -G users eric`)
+7. Customize VirtualBox
+    1. `mkdir ~/VirtualBoxVMs`
+    2. Start VirtualBox. File -> Preferences -> General. Set the Default Machine Folder to `/home/eric/VirtualBoxVMs`.
+8. Install guest additions (***THIS REQUIRES A DESKTOP ENVIRONMENT***)
     * On the guest system, `sudo apt-get install dkms`
     * On the host system, find the guest-additions iso in `/var/lib/dpkg/info/virtualbox-4.2.list`
     * Mount CD-ROM `/usr/share/virtualbox/VBoxGuestAdditions.iso`
