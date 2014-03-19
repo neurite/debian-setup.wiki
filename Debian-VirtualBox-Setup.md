@@ -1,16 +1,14 @@
+## Prerequisites
 
-# DKMS
+1. DKMS
 
-1. DKMS is recommended for VirtualBox. "Ubuntu/Debian users might want to install the dkms package to ensure that the VirtualBox host kernel modules (vboxdrv, vboxnetflt and vboxnetadp) are properly updated if the linux kernel version changes during the next apt-get upgrade."
-2. Should be already installed (also needed for installing NVIDIA drivers).
+DKMS is recommended for VirtualBox. "Ubuntu/Debian users might want to install the dkms package to ensure that the VirtualBox host kernel modules (vboxdrv, vboxnetflt and vboxnetadp) are properly updated if the linux kernel version changes during the next apt-get upgrade." It should have already been installed (also needed for installing the NVIDIA drivers).
 
-# Evince
+2. Evince
 
-1. Install a PDF viewer. Required by VirtualBox. By default, installing VirtualBox will pull in Zathura, which is not as stable as Evince.
-2. `sudo apt-get install evince`.
-3. Another light-weight option is `xpdf` (which installs the same number of new packages; but which is better, Evince or Xpdf?)
+Basically needs to install a PDF viewer as required by VirtualBox. By default, installing VirtualBox will pull in Zathura, which is not as stable as Evince. Run `sudo apt-get install evince` to install Evince. Another light-weight option is `xpdf`, which installs the same number of new packages as Evince.
 
-# VirtualBox
+## VirtualBox
 
 1. Note the Debian VirtualBox package is not so up-to-date. We will install VirtualBox from an alternative source.
 2. Download the Oracle public key for apt-secure and install the key `sudo apt-key add oracle_vbox.asc`. The key file can be removed after being added to apt.
@@ -35,7 +33,7 @@
     * Power off and remove the attached iso
     * Power up and should now be able to switch to seamless mode
 
-# small/large-debian-7.1-x86_64-20130920
+## small/large-debian-7.1-x86_64-20130920
 
 * small - 64-bit, 2 CPUs, 2 GB memory, 16 GB VMDK,  64 MB video memory
 * large - 64-bit, 6 CPUs, 4 GB memory, 32 GB VMDK, 128 MB video memory
