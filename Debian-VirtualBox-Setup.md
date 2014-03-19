@@ -70,3 +70,7 @@ Note the Debian VirtualBox package is not so up-to-date. We will install Virtual
 * `sudo pip install virtualenv`
 * `mkdir ~/Workspace`
 * `sudo upgrade-system`
+
+### Octave
+
+(To be written)
