@@ -1,0 +1,72 @@
+
+# DKMS
+
+1. DKMS is recommended for VirtualBox. "Ubuntu/Debian users might want to install the dkms package to ensure that the VirtualBox host kernel modules (vboxdrv, vboxnetflt and vboxnetadp) are properly updated if the linux kernel version changes during the next apt-get upgrade."
+2. Should be already installed (also needed for installing NVIDIA drivers).
+
+# Evince
+
+1. Install a PDF viewer. Required by VirtualBox. By default, installing VirtualBox will pull in Zathura, which is not as stable as Evince.
+2. `sudo apt-get install evince`.
+3. Another light-weight option is `xpdf` (which installs the same number of new packages; but which is better, Evince or Xpdf?)
+
+# VirtualBox
+
+1. Note the Debian VirtualBox package is not so up-to-date. We will install VirtualBox from an alternative source.
+2. Download the Oracle public key for apt-secure and install the key `sudo apt-key add oracle_vbox.asc`. The key file can be removed after being added to apt.
+3. Add a new file `virtbox.list` to `/etc/apt/sources.list.d/`.
+4. Add this line `deb http://download.virtualbox.org/virtualbox/debian wheezy contrib` to the `virtbox.list` file.
+5. `sudo apt-get update` which will update with the Oracle VirtualBox packages.
+6. `sudo apt-get install virtualbox-4.3`. Installation will add the user group `vboxusers`
+7. "VirtualBox accesses USB devices through special files in the file system. When VirtualBox is installed, these are made available to all users in the vboxusers system group. In order to be able to access USB from guest systems, make sure that you are a member of this group."
+    * `groups eric` (or `id eric`)
+    * If not in the group, add to the group `sudo gpasswd -a eric vboxusers` (or `sudo usermod -a -G users eric`)
+8. Customize VirtualBox
+    * `mkdir ~/VirtualBoxVMs`
+    * Start VirtualBox. File -> Preferences -> General. Set the Default Machine Folder to `/home/eric/VirtualBoxVMs`.
+9. Install guest additions (***THIS REQUIRES A DESKTOP ENVIRONMENT***)
+    * On the guest system, `sudo apt-get install dkms`
+    * On the host system, find the guest-additions iso in `/var/lib/dpkg/info/virtualbox-4.2.list`
+    * Mount CD-ROM `/usr/share/virtualbox/VBoxGuestAdditions.iso`
+        * `sudo mkdir /mnt/vbga`
+        * `sudo mount /dev/cdrom /mnt/vbga`
+    * `sudo sh ./vbga/VBoxLinuxAdditions.run`
+    * `sudo umount /mnt/vbga/`
+    * Power off and remove the attached iso
+    * Power up and should now be able to switch to seamless mode
+
+# small/large-debian-7.1-x86_64-20130920
+
+* small - 64-bit, 2 CPUs, 2 GB memory, 16 GB VMDK,  64 MB video memory
+* large - 64-bit, 6 CPUs, 4 GB memory, 32 GB VMDK, 128 MB video memory
+* Enable `PAE/NX`
+* Choose `Intel PRO/1000 MT Server (82545EM)` as the simulated network adapter and attached to `NAT`
+* separate /home partition
+* user non-free software
+* `sudo apt-get install dkms`
+* `sudo apt-get install fonts-inconsolata`
+* `sudo apt-get install fonts-droid`
+* `sudo apt-get install upgrade-system`
+* `sudo upgrade-system`
+* `sudo apt-get install g++`
+* `sudo apt-get install make`
+* `sudo apt-get install checkinstall`
+* `sudo apt-get install vim`
+* `sudo vim /etc/vim/vimrc`
+* `sudo apt-get install git`
+* `sudo apt-get install openjdk-6-jdk`
+* `sudo apt-get install openjdk-7-jdk`
+* `sudo update-alternatives --config java` and set Java 7 as the default
+* `sudo vim /etc/profile`
+    ```bash
+    export JAVA_HOME="/usr/lib/jvm/java-7-openjdk-amd64"
+    PATH="$JAVA_HOME/bin:$PATH"
+    ```
+* `sudo apt-get install python-pip`
+* `sudo pip install --upgrade pip`
+* `sudo pip install --upgrade distribute`
+* `sudo pip install --upgrade SOAPpy`
+* `sudo pip install --upgrade chardet`
+* `sudo pip install virtualenv`
+* `mkdir ~/Workspace`
+* `sudo upgrade-system`
