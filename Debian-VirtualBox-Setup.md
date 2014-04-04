@@ -34,11 +34,3 @@ Note the Debian VirtualBox package is not so up-to-date. We will install Virtual
     6. Power off the guest and remove the attached iso
     7. Power up the guest and should now be able to switch to seamless mode
 
-* `sudo apt-get install python-pip`
-* `sudo pip install --upgrade pip`
-* `sudo pip install --upgrade distribute`
-* `sudo pip install --upgrade SOAPpy`
-* `sudo pip install --upgrade chardet`
-* `sudo pip install virtualenv`
-* `mkdir ~/Workspace`
-* `sudo upgrade-system`
