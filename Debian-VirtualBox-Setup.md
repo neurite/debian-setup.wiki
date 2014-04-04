@@ -44,24 +44,7 @@ Note the Debian VirtualBox package is not so up-to-date. We will install Virtual
 * Choose `Intel PRO/1000 MT Server (82545EM)` as the simulated network adapter and attached to `NAT`
 * separate /home partition
 * user non-free software
-* `sudo apt-get install dkms`
-* `sudo apt-get install fonts-inconsolata`
-* `sudo apt-get install fonts-droid`
-* `sudo apt-get install upgrade-system`
-* `sudo upgrade-system`
-* `sudo apt-get install g++`
-* `sudo apt-get install make`
-* `sudo apt-get install checkinstall`
-* `sudo apt-get install vim`
-* `sudo vim /etc/vim/vimrc`
-* `sudo apt-get install git`
-* `sudo apt-get install openjdk-7-jdk`
-* `sudo update-alternatives --config java` and make sure Java 7 is the default
-* `sudo vim /etc/profile` and add the following lines
-```
-  export JAVA_HOME="/usr/lib/jvm/java-7-openjdk-amd64"
-  PATH="$JAVA_HOME/bin:$PATH"
-```
+
 * `sudo apt-get install python-pip`
 * `sudo pip install --upgrade pip`
 * `sudo pip install --upgrade distribute`
