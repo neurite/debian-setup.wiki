@@ -34,17 +34,6 @@ Note the Debian VirtualBox package is not so up-to-date. We will install Virtual
     6. Power off the guest and remove the attached iso
     7. Power up the guest and should now be able to switch to seamless mode
 
-## Typical Guest Systems
-
-### Basic small/large-debian-7.3-x86_64-20140319
-
-* small - 64-bit, 2 CPUs, 2 GB memory, 16 GB VMDK,  64 MB video memory
-* large - 64-bit, 6 CPUs, 4 GB memory, 32 GB VMDK, 128 MB video memory
-* Enable `PAE/NX`
-* Choose `Intel PRO/1000 MT Server (82545EM)` as the simulated network adapter and attached to `NAT`
-* separate /home partition
-* user non-free software
-
 * `sudo apt-get install python-pip`
 * `sudo pip install --upgrade pip`
 * `sudo pip install --upgrade distribute`
@@ -53,7 +42,3 @@ Note the Debian VirtualBox package is not so up-to-date. We will install Virtual
 * `sudo pip install virtualenv`
 * `mkdir ~/Workspace`
 * `sudo upgrade-system`
-
-### Octave
-
-(To be written)
