@@ -8,6 +8,8 @@
 
 * apt-get dist-upgrade
 
+> dist-upgrade in addition to performing the function of upgrade, also intelligently handles changing dependencies with new versions of packages; apt-get has a "smart" conflict resolution system, and it will attempt to upgrade the most important packages at the expense of less important ones if necessary. The dist-upgrade command may therefore remove some packages. 
+
 * apt-get autoremove
 
 * apt-get autoclean
