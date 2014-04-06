@@ -12,6 +12,8 @@
 
 * apt-get autoremove
 
+> autoremove is used to remove packages that were automatically installed to satisfy dependencies for other packages and are now no longer needed.
+
 * apt-get autoclean
 
-* apt-get autoremove
+* apt-get clean
