@@ -1,6 +1,7 @@
-* apt-get update > update is used to resynchronize the package index files from their sources.> 
+* `apt-get update`
+> update is used to resynchronize the package index files from their sources. 
 
-* apt-get upgrade
+* `apt-get upgrade`
 
 * apt-get dist-upgrade
 
