@@ -1,21 +1,20 @@
-### DKMS
+## Fonts
+
+1. `sudo apt-get install fonts-inconsolata`
+2. `sudo apt-get install fonts-droid`
+
+## DKMS
 
 1. From Ubuntu documentation, "This DKMS (Dynamic Kernel Module Support) package provides support for installing supplementary versions of kernel modules. The package compiles and installs into the kernel tree."
 2. `sudo apt-get install dkms` installs 25 new packages.
 
-### g++, make, check install
+## g++, make, check install
 
+1. `sudo apt-get install g++`. This is the GNU C++ compiler, a fairly portable optimizing compiler for C++.
+2. `sudo apt-get install make`. GNU Make.
+3. `sudo apt-get install check`. Check features a simple interface for defining unit tests.
+4. `sudo apt-get install install`.
 
-1. `sudo apt-get install g++`
-2. `sudo apt-get install make`
-3. `sudo apt-get install check install`
-
-
-# Fonts
-
-1. Install additional fonts
-    * `sudo apt-get install fonts-inconsolata`
-    * `sudo apt-get install fonts-droid`
 
 
 # vim
