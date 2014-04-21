@@ -1,0 +1,68 @@
+### DKMS
+
+1. From Ubuntu documentation, "This DKMS (Dynamic Kernel Module Support) package provides support for installing supplementary versions of kernel modules. The package compiles and installs into the kernel tree."
+2. `sudo apt-get install dkms` installs 25 new packages.
+
+### g++, make, check install
+
+
+1. `sudo apt-get install g++`
+2. `sudo apt-get install make`
+3. `sudo apt-get install check install`
+
+
+# Fonts
+
+1. Install additional fonts
+    * `sudo apt-get install fonts-inconsolata`
+    * `sudo apt-get install fonts-droid`
+
+
+# vim
+
+1. `sudo apt-get install vim`
+2. Edit `/etc/vim/vimrc`
+    * Enable or add the following lines:
+        ```
+        syntax on
+        filetype plugin indent on
+        set showcmd
+        set showmatch
+        set ignorecase
+        set smartcase
+        set incsearch
+        set autowrite
+        set hidden
+        set mouse=a
+        set number
+        set ruler
+        ```
+3. Note this set up the global configuration for vim. To configure for the current user, use `~/.vimrc`.
+
+# csvtool
+1. `sudo apt-get install csvtool`
+
+# The Workspace Directory
+
+1. Remember that `/workspace` is a partition
+2. Create a user directory in `/workspace`
+    * `cd /workspace`
+    * `sudo mkdir eric`
+    * `sudo chown eric:eric eric/`
+3. Link it in the home directory
+    * `cd ~`
+    * `ln -s /workspace/eric/ Workspace`
+
+# gnome-keyring (needed by git)
+
+1. Edit files `/etc/xdg/autostart/gnome-keyring-*.desktop`
+2. Edit `OnlyShowIn=GNOME;Unity;` append `LXDE`
+3. `sudo reboot` and make sure the daemon runs `ps aux | grep keyring` 
+
+# git
+
+1. `sudo apt-get install git`
+2. `git config --global user.name 'Your Name Here'`
+3. `git config --global user.email 'your_email@example.com'`
+4. `git config --global credential.helper 'cache --timeout=36000'`
+5. `git config --global core.editor vim`
