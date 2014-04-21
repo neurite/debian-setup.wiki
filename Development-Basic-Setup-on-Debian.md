@@ -20,20 +20,22 @@
 
 1. `sudo apt-get install vim`
 2. Edit `/etc/vim/vimrc` and enable or add the following lines:
-        ```
-        syntax on
-        filetype plugin indent on
-        set showcmd
-        set showmatch
-        set ignorecase
-        set smartcase
-        set incsearch
-        set autowrite
-        set hidden
-        set mouse=a
-        set number
-        set ruler
-        ```
+
+    ```
+    syntax on
+    filetype plugin indent on
+    set showcmd
+    set showmatch
+    set ignorecase
+    set smartcase
+    set incsearch
+    set autowrite
+    set hidden
+    set mouse=a
+    set number
+    set ruler
+    ```
+
 3. Note this set up the global configuration for vim. To configure for the current user, use `~/.vimrc`.
 
 # csvtool
