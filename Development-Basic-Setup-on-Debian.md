@@ -20,7 +20,7 @@
 
 1. `sudo apt-get install vim`
 2. Edit `/etc/vim/vimrc`
-    * Enable or add the following lines:
+    Enable or add the following lines:
         ```
         syntax on
         filetype plugin indent on
