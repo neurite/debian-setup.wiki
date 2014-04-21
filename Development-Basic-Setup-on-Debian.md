@@ -1,4 +1,4 @@
-## Fonts
+## Additional Fonts
 
 1. `sudo apt-get install fonts-inconsolata`
 2. `sudo apt-get install fonts-droid`
