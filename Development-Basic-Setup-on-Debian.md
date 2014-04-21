@@ -8,16 +8,15 @@
 1. From Ubuntu documentation, "This DKMS (Dynamic Kernel Module Support) package provides support for installing supplementary versions of kernel modules. The package compiles and installs into the kernel tree."
 2. `sudo apt-get install dkms` installs 25 new packages.
 
-## g++, make, check install
+## gcc, g++, gfortran, make, check,
 
-1. `sudo apt-get install g++`. This is the GNU C++ compiler, a fairly portable optimizing compiler for C++.
-2. `sudo apt-get install make`. GNU Make.
-3. `sudo apt-get install check`. Check features a simple interface for defining unit tests.
-4. `sudo apt-get install gfortran`. Currently installs the f95 compiler.
+1. `sudo apt-get install gcc`. The GNU C compiler.
+2. `sudo apt-get install g++`. This is the GNU C++ compiler, a fairly portable optimizing compiler for C++.
+3. `sudo apt-get install gfortran`. The GNU Fortran 95 compiler.
+4. `sudo apt-get install make`. GNU Make.
+5. `sudo apt-get install check`. Check features a simple interface for defining unit tests.
 
-
-
-# vim
+## vim
 
 1. `sudo apt-get install vim`
 2. Edit `/etc/vim/vimrc`
