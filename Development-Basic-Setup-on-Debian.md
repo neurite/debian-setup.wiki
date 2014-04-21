@@ -36,9 +36,10 @@
     set ruler
     ```
 
-3. Note this set up the global configuration for vim. To configure for the current user, use `~/.vimrc`.
+3. Note this set up the global configuration for vim. To configure for the current user, edit `~/.vimrc`.
 
 # csvtool
+
 1. `sudo apt-get install csvtool`
 
 # The Workspace Directory
