@@ -13,7 +13,7 @@
 1. `sudo apt-get install g++`. This is the GNU C++ compiler, a fairly portable optimizing compiler for C++.
 2. `sudo apt-get install make`. GNU Make.
 3. `sudo apt-get install check`. Check features a simple interface for defining unit tests.
-4. `sudo apt-get install install`.
+4. `sudo apt-get install gfortran`. Currently installs the f95 compiler.
 
 
 
