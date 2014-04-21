@@ -42,7 +42,7 @@
 
 1. `sudo apt-get install csvtool`. Handy command line tool for handling CSV files based on OCaml.
 
-## The Workspace Directory
+## The Workspace
 
 1. Remember that we already have a partition mounted at `/workspace`.
 2. Create a user directory in `/workspace`
