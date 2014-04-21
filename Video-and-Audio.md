@@ -1,6 +1,6 @@
 ## Video
 
-* nvidia Driver
+* NVIDIA
 
 1. `sudo apt-get install nvidia-kernel-dkms` installs 290 MB, 90 packages and rebuilds the kernel
 2. During install, it prompts to reboot (in order to disable nouveau) after the installation
