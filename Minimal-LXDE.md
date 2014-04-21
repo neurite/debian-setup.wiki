@@ -1,0 +1,35 @@
+## Display Manager
+
+1. From ArchWiki, "A display manager, or login manager, is typically a graphical user interface that is displayed at the end of the boot process in place of the default shell." Possible candidates:
+    * CDM (Console Display Manager) - ultra-minimalistic, yet full-featured login manager written in bash.
+    * SLiM (Simple Login Manager) -lightweight and elegant graphical login solution.
+    * LXDM - LXDE Display Manager. Can be used independent of the LXDE desktop environment.
+    * LightDM -Cross-desktop display manager, can use various front-ends written in any toolkit.
+2. Install light-weight display manager
+    * `sudo apt-get install lightdm` to install the light-weight display manager.
+    * This installs 166 new packages including the X server drivers, acl, dbus, lightdm, lightdm-gtk-greeter.
+3. After reboot, should see the login screen with only Defaul Xsession available. Can't really log in at this time though.
+4. The desktop loading sequence: LightDM -> LXSession -> OpenBox, LXDE. Install the rest components in the next step.
+
+## Minimal LXDE
+
+1. Install LXDE (https://wiki.archlinux.org/index.php/LXDE)
+    * On the login screen, Ctrl-Alt-F1 to open tty1.
+    * Install the LXDE core with the ***minimum*** set of features, `sudo apt-get install lxde-core`.
+    * Installs 134 new packages including desktop-file-utils, gksu, gnome-keyring, gvfs, lxde-common (for configuration), lxde-core, lxmenu-data, lxpanel, lxsession, lxterminal, openbox, pcmanfm, xscreensaver. Note missing ***lxtask*** as this point. LXDE uses Openbox as the default windows manager.
+2. `sudo reboot` and now should be able to login to the desktop.
+3. Once logged in, if I type Ctrl-Alt-Del, Openbox shows an error about missing `lxtask`. I have to manually install it `sudo apt-get install lxtask`.
+
+
+## LXTerminal
+
+1. LXTerminal preference: Inconsolata Medium 15, background #000000, foreground #009900
+2. LXTerminal size
+    * `sudo vi /usr/share/applications/lxterminal.desktop`.
+    * Change `Exec=lxterminal` to `Exec=lxterminal --geometry=155x50`.
+    * Must reboot to see the effect.
+
+
+## Chromium
+
+1. `sudo apt-get install chromium`
