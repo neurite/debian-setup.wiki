@@ -38,28 +38,28 @@
 
 3. Note this set up the global configuration for vim. To configure for the current user, edit `~/.vimrc`.
 
-# csvtool
+## csvtool
 
-1. `sudo apt-get install csvtool`
+1. `sudo apt-get install csvtool`. Handy command line tool for handling CSV files based on OCaml.
 
-# The Workspace Directory
+## The Workspace Directory
 
-1. Remember that `/workspace` is a partition
+1. Remember that we already have a partition mounted at `/workspace`.
 2. Create a user directory in `/workspace`
     * `cd /workspace`
-    * `sudo mkdir eric`
-    * `sudo chown eric:eric eric/`
+    * `sudo mkdir <usr>`
+    * `sudo chown <usr>:<usr> <usr>/`
 3. Link it in the home directory
     * `cd ~`
-    * `ln -s /workspace/eric/ Workspace`
+    * `ln -s /workspace/<usr>/ Workspace`
 
-# gnome-keyring (needed by git)
+## gnome-keyring (needed by git)
 
 1. Edit files `/etc/xdg/autostart/gnome-keyring-*.desktop`
 2. Edit `OnlyShowIn=GNOME;Unity;` append `LXDE`
 3. `sudo reboot` and make sure the daemon runs `ps aux | grep keyring` 
 
-# git
+## git
 
 1. `sudo apt-get install git`
 2. `git config --global user.name 'Your Name Here'`
