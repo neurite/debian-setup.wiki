@@ -4,7 +4,7 @@
 2. Write the image to a USB drive
   1. Make sure the drive is *not* mounted. Run `lsblk` and make sure there is no mount point for the device.
   2. Otherwise, must `umount` the drive first. For example, `umount /media/usb0` where `/media/usb0` is the mount point of the USB drive.
-  3. Write the image `dd if=/path/to/iso of=/dev/sdx bs=4096`.
+  3. Write the image `dd if=/path/to/iso of=/dev/sdx bs=4096`. `/dev/sdx` is the USB drive where `x` can be any letter. Make sure you are writing to the correct drive.
 3. Notes
   1. If the USB drive needs to be restored for normal use after the installation, run `dd if=/dev/zero of=/dev/sdx bs=512 count=1` to zero out the first block.
   2. On a Mac, the commands to use are `diskutil list` and `diskutil unmountDisk`.
