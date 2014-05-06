@@ -3,7 +3,7 @@
 1. Download [the latest, stable image file](http://www.debian.org/CD/http-ftp/#stable). Only the first iso is needed for installation with internet connection.
 2. Write the image to a USB drive
   1. Make sure the drive is *not* mounted. Run `lsblk` and make sure there is no mount point for the device.
-  2. Otherwise, must `umount` the drive first. For example, `umount /media/PNY` where `/media/PNY` is the mount point of the USB drive.
+  2. Otherwise, must `umount` the drive first. For example, `umount /media/usb0` where `/media/usb0` is the mount point of the USB drive.
   3. Write the image `dd if=/path/to/iso of=/dev/sdx bs=4096`.
 3. Notes
   1. If the USB drive needs to be restored for normal use after the installation, run `dd if=/dev/zero of=/dev/sdx bs=512 count=1` to zero out the first block.
