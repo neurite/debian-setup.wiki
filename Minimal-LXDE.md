@@ -5,9 +5,7 @@
     * SLiM (Simple Login Manager) - lightweight and elegant graphical login solution.
     * LXDM - LXDE Display Manager. Can be used independent of the LXDE desktop environment.
     * LightDM - Cross-desktop display manager, can use various front-ends written in any toolkit.
-2. Install a light-weight display manager
-    * `sudo apt-get install lightdm` to install the light-weight display manager.
-    * This installs 166 new packages including the X server drivers, acl, dbus, lightdm, lightdm-gtk-greeter.
+2. Install a light-weight display manager. `sudo apt-get install lightdm` to install the light-weight display manager. This installs 166 new packages including the X server drivers, acl, dbus, lightdm, lightdm-gtk-greeter.
 3. After reboot, should see the login screen with only the default x-session available. Can't really log in at this point though.
 4. The desktop loading sequence: LightDM -> LXSession -> OpenBox, LXDE. Install the rest components in the next step.
 
