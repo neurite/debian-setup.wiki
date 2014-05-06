@@ -14,21 +14,19 @@
 ## Minimal LXDE
 
 1. Install LXDE (https://wiki.archlinux.org/index.php/LXDE)
-    * On the login screen, Ctrl-Alt-F1 to open tty1.
-    * Install the LXDE core with the ***minimum*** set of features, `sudo apt-get install lxde-core`.
-    * Installs 134 new packages including desktop-file-utils, gksu, gnome-keyring, gvfs, lxde-common (for configuration), lxde-core, lxmenu-data, lxpanel, lxsession, lxterminal, openbox, pcmanfm, xscreensaver. Note missing ***lxtask*** as this point. LXDE uses Openbox as the default windows manager.
+    1. On the login screen, Ctrl-Alt-F1 to open `tty1`.
+    2. Install the LXDE core with the ***minimum*** set of features, `sudo apt-get install lxde-core`.
+    3. Installs 134 new packages including desktop-file-utils, gksu, gnome-keyring, gvfs, lxde-common (for configuration), lxde-core, lxmenu-data, lxpanel, lxsession, lxterminal, openbox, pcmanfm, xscreensaver. Note missing ***lxtask*** as this point. LXDE uses Openbox as the default windows manager.
 2. `sudo reboot` and now should be able to login to the desktop.
 3. Once logged in, if I type Ctrl-Alt-Del, Openbox shows an error about missing `lxtask`. I have to manually install it `sudo apt-get install lxtask`.
-
 
 ## LXTerminal
 
 1. LXTerminal preference: Inconsolata Medium 15, background #000000, foreground #009900
-2. LXTerminal size
-    * `sudo vi /usr/share/applications/lxterminal.desktop`.
-    * Change `Exec=lxterminal` to `Exec=lxterminal --geometry=155x50`.
-    * Must reboot to see the effect.
-
+2. LXTerminal start-up size
+    1. `sudo vi /usr/share/applications/lxterminal.desktop`.
+    2. Change `Exec=lxterminal` to `Exec=lxterminal --geometry=155x50`.
+    3. Must reboot to see the effect.
 
 ## Chromium
 
