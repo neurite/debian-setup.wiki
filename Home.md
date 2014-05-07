@@ -4,4 +4,5 @@ Welcome to the debian-setup wiki!
 2. [Basic Development Setup on Debian](Basic Development Setup on Debian)
 3. [Debian Maintenance](Debian Maintenance)
 4. [Minimal LXDE](Minimal LXDE)
-5. [Debian VirtualBox Setup](Debian VirtualBox Setup)
+5. [Audio and Video](Audio and Video)
+6. [Debian VirtualBox Setup](Debian VirtualBox Setup)
