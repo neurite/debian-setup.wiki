@@ -96,13 +96,13 @@
     1. `cat /proc/sys/vm/swappiness` should show the default value of 60
     2. `cat /proc/sys/vm/vfs_cache_pressure` should show the default value of 100
     3. Edit `/etc/sysctl.conf` and set `vm.swappiness=30` and `vm.vfs_cache_pressure=50`
-2. Reboot and verify the changes
-3. `sudo vi /etc/apt/sources.list`
+  * Reboot and verify the changes
+2. Package sources `sudo vi /etc/apt/sources.list`
     1. Since we are not using iso images any more for updates, comment out the line that starts with `deb cdrom:[Debian GNU/Linux 7.0.0 _Wheezy_ ...`.
     2. Replace every 'ftp.us.debian.org' with the shortest mirror (mine is `debian.mirror.frontiernet.net`).
     3. Note `deb http://security.debian.org/ wheezy/updates main contrib non-free` is for security updates. Keep it there.
-    4. Add backports `deb http://debian.mirror.frontiernet.net/debian wheezy-backports main contrib non-free`.
-4. Time it run our first [maintenance](Debian-Maintenance).
+    4. Add backports `deb http://debian.mirror.frontiernet.net/debian wheezy-backports main contrib non-free`. For many of the packages we explicitly install, we want newer versions.
+3. Time to run our first [maintenance](Debian-Maintenance).
 
 ## Partitioning Notes
 
