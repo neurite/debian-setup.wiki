@@ -97,7 +97,11 @@
     2. `cat /proc/sys/vm/vfs_cache_pressure` should show the default value of 100
     3. Edit `/etc/sysctl.conf` and set `vm.swappiness=30` and `vm.vfs_cache_pressure=50`
 2. Reboot and verify the changes
-3. `sudo vi /etc/apt/sources.list` and comment out the line that starts with `deb cdrom:[Debian GNU/Linux 7.0.0 _Wheezy_ ...`
+3. `sudo vi /etc/apt/sources.list`
+    1. Since we are not using iso images any more for updates, comment out the line that starts with
+        `deb cdrom:[Debian GNU/Linux 7.0.0 _Wheezy_ ...`
+    2. Replace every 'ftp.us.debian.org' with the shortest mirror (mine is `debian.mirror.frontiernet.net`).
+    3. Add backports
 4. `sudo apt-get update && sudo apt-get dist-upgrade && sudo apt-get autoremove && sudo apt-get clean`
 
 ## Partitioning Notes
