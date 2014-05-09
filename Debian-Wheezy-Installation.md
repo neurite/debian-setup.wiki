@@ -101,7 +101,7 @@
     1. Since we are not using iso images any more for updates, comment out the line that starts with `deb cdrom:[Debian GNU/Linux 7.0.0 _Wheezy_ ...`.
     2. Replace every 'ftp.us.debian.org' with the shortest mirror (mine is `debian.mirror.frontiernet.net`).
     3. Note `deb http://security.debian.org/ wheezy/updates main contrib non-free` is for security updates. Keep it there.
-    4. Add backports `deb http://debian.mirror.frontiernet.net/debian wheezy-backports main contrib non-free`. For many of the packages we explicitly install, we want newer versions.
+    4. Add backports `deb http://debian.mirror.frontiernet.net/debian wheezy-backports main contrib non-free`. For many of the packages we explicitly install, we will want newer versions.
 3. Time to run our first [maintenance](Debian-Maintenance).
 
 ## Partitioning Notes
