@@ -2,7 +2,7 @@
 
 * NVIDIA
 
-1. `sudo apt-get install nvidia-kernel-dkms` installs 290 MB, 90 packages and rebuilds the kernel
+1. `sudo apt-get -t wheezy-backports install nvidia-kernel-dkms` installs 290 MB, 90 packages and rebuilds the kernel
 2. During install, it prompts to reboot (in order to disable nouveau) after the installation
 3. Create the configuration file `/etc/X11/xorg.conf.d/20-nvidia.conf`
 
