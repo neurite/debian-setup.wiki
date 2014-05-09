@@ -42,6 +42,20 @@
 
 1. `sudo apt-get install csvtool`. Handy command line tool for handling CSV files based on OCaml.
 
+## gnome-keyring (needed by git)
+
+1. Edit files `/etc/xdg/autostart/gnome-keyring-*.desktop`
+2. Edit `OnlyShowIn=GNOME;Unity;` append `LXDE`
+3. `sudo reboot` and make sure the daemon runs `ps aux | grep keyring` 
+
+## git
+
+1. `sudo apt-get -t wheezy-backports install git`
+2. `git config --global user.name 'Your Name Here'`
+3. `git config --global user.email 'your_email@example.com'`
+4. `git config --global credential.helper 'cache --timeout=36000'`
+5. `git config --global core.editor vim`
+
 ## The Workspace
 
 1. Remember that we already have a partition mounted at `/workspace`.
@@ -52,17 +66,3 @@
 3. Link it in the home directory
     * `cd ~`
     * `ln -s /workspace/<usr>/ Workspace`
-
-## gnome-keyring (needed by git)
-
-1. Edit files `/etc/xdg/autostart/gnome-keyring-*.desktop`
-2. Edit `OnlyShowIn=GNOME;Unity;` append `LXDE`
-3. `sudo reboot` and make sure the daemon runs `ps aux | grep keyring` 
-
-## git
-
-1. `sudo apt-get install git`
-2. `git config --global user.name 'Your Name Here'`
-3. `git config --global user.email 'your_email@example.com'`
-4. `git config --global credential.helper 'cache --timeout=36000'`
-5. `git config --global core.editor vim`
