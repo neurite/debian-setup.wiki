@@ -1,3 +1,5 @@
+(\* indicates the tasks that are most often used)
+
 * `apt-get update` \*
 
 > update is used to resynchronize the package index files from their sources. 
@@ -21,3 +23,11 @@
 * `apt-get clean`
 
 > clean clears out the local repository of retrieved package files.
+
+* `apt-get remove`
+
+> remove is identical to install except that packages are removed instead of installed. Note that removing a package leaves its configuration files on the system.
+
+* `apt-get purge`
+
+> purge is identical to remove except that packages are removed and purged (any configuration files are deleted too).
