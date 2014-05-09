@@ -102,7 +102,7 @@
     2. Replace every 'ftp.us.debian.org' with the shortest mirror (mine is `debian.mirror.frontiernet.net`).
     3. Note `deb http://security.debian.org/ wheezy/updates main contrib non-free` is for security updates. Keep it there.
     4. Add backports `deb http://debian.mirror.frontiernet.net/debian wheezy-backports main contrib non-free`.
-4. `sudo apt-get update && sudo apt-get dist-upgrade && sudo apt-get autoremove && sudo apt-get clean`
+4. Time it run our first [maintenance](Debian-Maintenance).
 
 ## Partitioning Notes
 
