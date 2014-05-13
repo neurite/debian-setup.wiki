@@ -14,7 +14,7 @@
 1. Boot to the USB disk. The screen should display "UEFI Installer"; otherwise revisit the UEFI settings.
 2. `Advanced options`, then move to `Expert Install`, but ***do not hit Enter yet if you want to set up RAID***
   1. To recognize BIOS RAID, `TAB` (or type `E`) to edit `Expert Install`.
-  2. Append `dmraid=true` to the end of the line.
+  2. Append `dmraid=true` to the end.
   3. `Ctrl+X` or `F10` to execute the command.
 3. `Choose language`, set locale to `en_US.UTF-8`
 4. `Configure the keyboard`: `American English`
