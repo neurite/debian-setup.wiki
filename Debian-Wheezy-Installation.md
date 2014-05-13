@@ -36,11 +36,10 @@
   3. Select the free space to set up the following partitions.
     * `sda` (SSD, based on a 256 GB drive)
     ```
-    [none]       EFIboot    256 MB    Bootable flag: on    (Is this mounted as /boot/efi automatically?)
-    /boot        ext4       512 MB    noatime
-    /            ext4       64 GB     noatime              (This includes the /usr directory.)
-    /usr/local   ext4       64 GB     noatime, nodev       (Does the Hadoop deb install into /usr/local or /opt?)
-    /opt         ext4       64 GB     noatime, nodev
+    [none]       EFIboot    512 MB    Bootable flag: on    (Is this mounted as /boot/efi automatically?)
+    /            ext4       75 GB     noatime              (This includes the /usr directory.)
+    /usr/local   ext4       75 GB     noatime, nodev       (Does the Hadoop deb install into /usr/local or /opt?)
+    /opt         ext4       75 GB     noatime, nodev
     unallocated (reserved for future expansion and adjustment)
     ```
     * `sdb` (HDD, bashed on a 1 TB drive)
