@@ -13,7 +13,7 @@
 
 1. Boot to the USB disk
 2. `Advanced options`, then `Expert Install`, but do not hit Enter yet if you want to set up RAID
-  1. For BIOS RAID setup, type `E` to edit `Expert Install`.
+  1. For BIOS RAID setup, `TAB` (or type `E`) to edit `Expert Install`.
   2. Add `dmraid=true` to the end.
   3. `Ctrl+X` or `F10` to execute the command.
 3. `Choose language`, set locale to `en_US.UTF-8`
