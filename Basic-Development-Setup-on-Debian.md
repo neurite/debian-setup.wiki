@@ -3,11 +3,6 @@
 1. `sudo apt-get install fonts-inconsolata`
 2. `sudo apt-get install fonts-droid`
 
-## DKMS
-
-1. From Ubuntu documentation, "This DKMS (Dynamic Kernel Module Support) package provides support for installing supplementary versions of kernel modules. The package compiles and installs into the kernel tree."
-2. `sudo apt-get install dkms` installs 25 new packages.
-
 ## gcc, g++, gfortran, make, check,
 
 1. `sudo apt-get install gcc`. The GNU C compiler.
@@ -15,6 +10,11 @@
 3. `sudo apt-get install gfortran`. The GNU Fortran 95 compiler.
 4. `sudo apt-get install make`. GNU Make.
 5. `sudo apt-get install check`. Check features a simple interface for defining unit tests.
+
+## DKMS
+
+1. From Ubuntu documentation, "This DKMS (Dynamic Kernel Module Support) package provides support for installing supplementary versions of kernel modules. The package compiles and installs into the kernel tree."
+2. `sudo apt-get install dkms` installs 25 new packages.
 
 ## vim
 
