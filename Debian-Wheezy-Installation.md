@@ -68,9 +68,9 @@
 14. `Configure the package manager`
   * User network mirror: Yes
   * Protocol: http
-  * Mirror: (Choose the closest, mine is debian.mirror.frontiernet.net)
   * Country: US
-  * Use non-free software: Yes (which implies also using contrib software?)
+  * Mirror: (choose the closest, e.g. `debian.mirror.frontiernet.net`)
+  * Use non-free software: Yes (which implies also using contrib software and can skip the next one)
   * Use contrib software: Yes
   * Services to use: Security updates and release updates
 15. `Select and install software`
@@ -99,7 +99,7 @@
   * Reboot and verify the changes
 2. Package sources `sudo vi /etc/apt/sources.list`
     1. Since we are not using iso images any more for updates, comment out the line that starts with `deb cdrom:[Debian GNU/Linux 7.0.0 _Wheezy_ ...`.
-    2. Replace every 'ftp.us.debian.org' with the shortest mirror (mine is `debian.mirror.frontiernet.net`).
+    2. Replace every 'ftp.us.debian.org' with the closest mirror (mine is `debian.mirror.frontiernet.net`).
     3. Note `deb http://security.debian.org/ wheezy/updates main contrib non-free` is for security updates. Keep it there.
     4. Add backports `deb http://debian.mirror.frontiernet.net/debian wheezy-backports main contrib non-free`. For many of the packages we explicitly install, we will want newer versions.
 3. Time to run our first [maintenance](Debian-Maintenance).
