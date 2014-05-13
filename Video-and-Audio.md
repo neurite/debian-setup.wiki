@@ -3,16 +3,8 @@
 * NVIDIA
 
 1. `sudo apt-get -t wheezy-backports install nvidia-kernel-dkms` installs 290 MB, 90 packages and rebuilds the kernel
-2. During install, it prompts to reboot (in order to disable nouveau) after the installation
-3. Create the configuration file `/etc/X11/xorg.conf.d/20-nvidia.conf`
-
-    ```
-    Section "Device"
-        Identifier "NVS 300"
-        Driver "nvidia"
-    EndSection
-    ```
-
+2. During install, it prompts to reboot after the installation in order to disable nouveau
+3. `sudo apt-get -t wheezy-backports install nvidia-xconfig` and `sudo nvidia-xconfig`
 4. `sudo reboot`
 5. After reboot and after desktop is installed, there should be `NVIDIA X Server Settings` under `Preferences`
 
