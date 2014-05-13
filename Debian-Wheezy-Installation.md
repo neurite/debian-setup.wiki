@@ -58,10 +58,10 @@
     ```
   4. Note that the SSD drive needs to be further tuned after the installation (See Post-Installation)
   5. Install over existing partitions
-    * If we are installing over an existing system, it will show an existing partition as `do not use`.
+    * If we are installing over an existing system, it will show the existing partition as `do not use`.
     * Change `do not use` to the correct file system (e.g. `ext4`), an option will show up `Format the partition`.
-    * You can choose to either `format it` or `keep existing data` depending on the planned use of the partition.
-    * Even if we keep the existing data, we still need to reset the mount point and mount options (see the above table).
+    * You can choose to either `format it` or `no, keep existing data` depending on the planned use of the partition.
+    * Even if we keep the existing data, we still need to set the mount point and mount options (see the above table).
     * The exception is the swap partition. It is already marked as `F` (format it) and nothing needs to be done for it.
 13. `Install the base system`
   * kernel: `linux-image-amd-64` (this installs the same version but free to upgrade to newer kernel versions)
