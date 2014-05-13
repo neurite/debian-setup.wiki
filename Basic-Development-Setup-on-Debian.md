@@ -23,6 +23,7 @@
 
     ```
     syntax on
+    set background=dark
     filetype plugin indent on
     set showcmd
     set showmatch
