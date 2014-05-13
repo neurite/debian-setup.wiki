@@ -29,7 +29,7 @@
   * `Set the clock using NTP`: `Yes`
 11. `Detect disks`
 12. `Partition disks`. Partitioning method: `Manual`
-  1. Select the disk to partition. ***Note that, if you have set up RAID, it should appear as a single disk.***
+  1. Select the disk to partition. ***Note that, if you have set up RAID in the BIOS and have correctly edited the command `Expert Install`, the RAID should appear here as a single disk.***
   2. Partition table type: **gpt**.
     * `msdos`: Master Boot Record, legacy, commonly used to dual-boot Windows.
     * `gpt`: GUID partition table, modern, for pure linux systems.
