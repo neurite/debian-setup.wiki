@@ -12,8 +12,8 @@
 ## Installation
 
 1. Boot to the USB disk
-2. `Advanced options`, then `Expert Install`, but do not hit Enter yet if you want to set up RAID
-  1. For BIOS RAID setup, `TAB` (or type `E`) to edit `Expert Install`.
+2. `Advanced options`, then move to `Expert Install`, but ***do not hit Enter yet if you want to set up RAID***
+  1. To recognize BIOS RAID, `TAB` (or type `E`) to edit `Expert Install`.
   2. Add `dmraid=true` to the end.
   3. `Ctrl+X` or `F10` to execute the command.
 3. `Choose language`, set locale to `en_US.UTF-8`
@@ -29,10 +29,10 @@
   * `Set the clock using NTP`: `Yes`
 11. `Detect disks`
 12. `Partition disks`. Partitioning method: `Manual`
-  1. Select the disk to partition. Note that, if you have set up RAID, it should appear as a single disk.
+  1. Select the disk to partition. ***Note that, if you have set up RAID, it should appear as a single disk.***
   2. Partition table type: **gpt**.
     * `msdos`: Master Boot Record, legacy, commonly used to dual-boot Windows.
-    * `got`: GUID partition table, modern, for pure linux systems.
+    * `gpt`: GUID partition table, modern, for pure linux systems.
   3. Select the free space to set up the following partitions.
     * `sda` (SSD, based on a 256 GB drive)
     ```
