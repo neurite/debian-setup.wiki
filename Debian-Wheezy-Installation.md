@@ -67,7 +67,8 @@
   * initrd (initial ram disk): targeted drivers
 14. `Configure the package manager`
   * User network mirror: Yes
-  * Protocol: HTTP
+  * Protocol: http
+  * Mirror: (Choose the closest, mine is debian.mirror.frontiernet.net)
   * Country: US
   * Use non-free software: Yes (which implies also using contrib software?)
   * Use contrib software: Yes
