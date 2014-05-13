@@ -5,13 +5,13 @@
   1. Make sure the drive is *not* mounted. Run `lsblk` and make sure there is no mount point for the device.
   2. Otherwise, must `umount` the drive first. For example, `umount /media/usb0` where `/media/usb0` is the mount point of the USB drive.
   3. Write the image `dd if=/path/to/iso of=/dev/sdx bs=4096`. `/dev/sdx` is the USB drive where `x` can be any letter. Make sure you are writing to the correct drive.
-3. Notes
-  1. If the USB drive needs to be restored for normal use after the installation, run `dd if=/dev/zero of=/dev/sdx bs=512 count=1` to zero out the first block.
-  2. On a Mac, the commands to use are `diskutil list` and `diskutil unmountDisk`.
+  4. If the USB drive needs to be restored for normal use after the installation, run `dd if=/dev/zero of=/dev/sdx bs=512 count=1` to zero out the first block.
+  5. On a Mac, the commands to use are `diskutil list` and `diskutil unmountDisk`.
+3. ***Disable CSM (or BIOS legacy mode) in the UEFI.***
 
 ## Installation
 
-1. Boot to the USB disk
+1. Boot to the USB disk. The screen should display "UEFI Installer"; otherwise revisit the UEFI settings.
 2. `Advanced options`, then move to `Expert Install`, but ***do not hit Enter yet if you want to set up RAID***
   1. To recognize BIOS RAID, `TAB` (or type `E`) to edit `Expert Install`.
   2. Append `dmraid=true` to the end of the line.
