@@ -14,7 +14,7 @@
 ## DKMS
 
 1. From Ubuntu documentation, "This DKMS (Dynamic Kernel Module Support) package provides support for installing supplementary versions of kernel modules. The package compiles and installs into the kernel tree."
-2. `sudo apt-get install dkms` installs 25 new packages.
+2. `sudo apt-get install dkms`.
 
 ## vim
 
