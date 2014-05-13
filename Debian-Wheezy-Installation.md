@@ -72,7 +72,7 @@
   * Mirror: (choose the closest, e.g. `debian.mirror.frontiernet.net`)
   * Use non-free software: Yes (which implies also using contrib software and can skip the next one)
   * Use contrib software: Yes
-  * Services to use: Security updates and release updates
+  * Services to use: `security updates` and `release updates`
 15. `Select and install software`
   * Package usage survey: No
   * Should man and mandb be installed 'setuid man': No
