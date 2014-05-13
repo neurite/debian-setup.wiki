@@ -7,7 +7,7 @@
   3. Write the image `dd if=/path/to/iso of=/dev/sdx bs=4096`. `/dev/sdx` is the USB drive where `x` can be any letter. Make sure you are writing to the correct drive.
   4. If the USB drive needs to be restored for normal use after the installation, run `dd if=/dev/zero of=/dev/sdx bs=512 count=1` to zero out the first block.
   5. On a Mac, the commands to use are `diskutil list` and `diskutil unmountDisk`.
-3. ***Disable CSM (or BIOS legacy mode) in the UEFI.***
+3. ***Disable CSM (or BIOS legacy mode) in the UEFI.*** This is to guarantee it boots into the EFI mode.
 
 ## Installation
 
