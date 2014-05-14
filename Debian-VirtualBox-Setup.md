@@ -22,8 +22,8 @@ Note the Debian VirtualBox package is not so up-to-date. We will install Virtual
     2. If not in the group, add to the group `sudo gpasswd -a <user> vboxusers` (or `sudo usermod -a -G vboxusers <user>`)
 7. Customize VirtualBox
     1. `mkdir ~/VirtualBoxVMs`
-    2. Start VirtualBox. File -> Preferences -> General. Set the Default Machine Folder to `/home/eric/VirtualBoxVMs`.
-8. Install guest additions (***THIS REQUIRES A DESKTOP ENVIRONMENT***)
+    2. Start VirtualBox. File -> Preferences -> General. Set the Default Machine Folder to `/home/<user>/VirtualBoxVMs`.
+8. Install guest additions (***This requires a desktop environment on the host***)
     1. On the guest, `sudo apt-get install dkms`
     2. On the host, find the guest-additions iso in `/var/lib/dpkg/info/virtualbox-4.3.list`
     3. From the guest's menu, mount `/usr/share/virtualbox/VBoxGuestAdditions.iso` as CD-ROM
