@@ -7,7 +7,7 @@
         * Started daemons `nmbd` and `smbd`
     * At this point, should be able to see the server remotely at `smb://[Samba host ip or host name]`
 2. Use the standard user group `users` for Samba access
-    * `sudo usermod -a -G users <usr>` to add <usr> to the users group
+    * `sudo usermod -a -G users <usr>` to add <usr> to the `users` group
     * `id <usr>` to verify
     * `sudo smbpasswd -a <usr>` to add the user to the Samba database
     * At this point, should be able to connect to the server remotely at `smb://[Samba host ip or host name]`
