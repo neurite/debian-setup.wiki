@@ -17,7 +17,7 @@
     * `sudo chmod ug+rwx,o-rwx /samba/share`
 4. `sudo vim /etc/samba/smb.conf`
     * Set `security = user` to require a Unix account on the Samba server
-    * Add the following section
+    * At the end, add the following section
     ```
     [samba]
     comment = Samba shared folder for all users
