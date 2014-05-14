@@ -5,4 +5,5 @@ Welcome to the debian-setup wiki!
 3. [Debian Maintenance](Debian Maintenance)
 4. [Minimal LXDE](Minimal LXDE)
 5. [Video and Audio](Video and Audio)
-6. [Debian VirtualBox Setup](Debian VirtualBox Setup)
+6. [Samba Server](Samba Server)
+7. [Debian VirtualBox Setup](Debian VirtualBox Setup)
