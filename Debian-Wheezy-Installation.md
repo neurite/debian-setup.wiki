@@ -7,15 +7,15 @@
   3. Write the image `dd if=/path/to/iso of=/dev/sdx bs=4096`. `/dev/sdx` is the USB drive where `x` can be any letter. Make sure you are writing to the correct drive.
   4. If the USB drive needs to be restored for normal use after the installation, run `dd if=/dev/zero of=/dev/sdx bs=512 count=1` to zero out the first block.
   5. On a Mac, the commands to use are `diskutil list` and `diskutil unmountDisk`.
-3. ***Disable CSM (or BIOS legacy mode) in the UEFI.*** This is to guarantee it boots into the EFI mode.
 
 ## Installation
 
+0. On the motherboard setup, make sure ***CSM (or BIOS legacy mode) is disabled in UEFI***. This is to guarantee it boots into the EFI mode.
 1. Boot to the USB disk. The screen should display "UEFI Installer" in the title; otherwise revisit the UEFI settings of the motherboard.
 2. `Advanced options`, then move to `Expert Install`, but ***do not hit Enter yet if you want to set up RAID***
   1. To recognize BIOS RAID, `TAB` (or type `E`) to edit `Expert Install`.
   2. Append `dmraid=true` to the end of the line `linux /install... -- `.
-  3. `Ctrl+X` or `F10` to execute the command.
+  3. `Ctrl+X` or `F10` to execute the modified command.
 3. `Choose language`, set locale to `en_US.UTF-8`
 4. `Configure the keyboard`: `American English`
 5. `Detect and mount CD-ROM`. This should recognize the USB drive with the Debian iso as the CD-ROM
