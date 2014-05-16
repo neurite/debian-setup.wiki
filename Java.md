@@ -46,3 +46,5 @@ All of the Java applications are self-contained. Instead of installing them via 
 ## Play Framework
 
 ## Eclipse
+
+## ***bash*** Environment
