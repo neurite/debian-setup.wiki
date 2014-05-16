@@ -42,9 +42,9 @@ Install the following Java apps following the above steps:
 
 ## ***bash*** Environment
 
-https://wiki.debian.org/EnvironmentVariables. But LXDE (or LighDM?) does not source `/etc/profile` or `~/.profile`. Let's edit `~/.bashrc`
+https://wiki.debian.org/EnvironmentVariables. But LXDE (or LighDM?) does not source `/etc/profile` or `~/.profile`. Let's edit `~/.bashrc`.
 
-Add the following to `~/.bashrc`
+Add the following to `~/.bashrc`:
 
     export JAVA_HOME="/usr/lib/jvm/java-7-openjdk-amd64"
     PATH="$JAVA_HOME/bin:$PATH"
