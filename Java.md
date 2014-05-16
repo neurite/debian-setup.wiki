@@ -35,6 +35,8 @@ All of the Java applications are self-contained. Instead of installing them via 
 
 ## Ant
 
+## Maven
+
 ## Gradle
 
 ## Scala
