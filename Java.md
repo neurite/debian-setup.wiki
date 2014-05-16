@@ -63,8 +63,11 @@ Add the following to `~/.bashrc`
     export SCALA_HOME="$HOME/Apps/scala-2.11.0"
     PATH="$SCALA_HOME/bin:$PATH"
     
-    export SBT_HOME="$HOME/Applications/sbt"
+    export SBT_HOME="$HOME/Apps/sbt-0.13.2"
     PATH="$SBT_HOME/bin:$PATH"
+    
+    export PLAY_HOME="$HOME/Apps/play-2.2.3"
+    PATH="$PLAY_HOME:$PATH"
     
     export PATH
 
