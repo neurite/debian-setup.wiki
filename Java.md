@@ -33,31 +33,14 @@ All of the Java applications are self-contained. Instead of installing them via 
 4. Customize the app configuration
 5. Set them up in the bash environment
 
-## Ant
+Install the following Java apps following the above steps:
 
-(See Notes)
-
-## Maven
-
-(See Notes)
-
-## Gradle
-
-(See Notes)
-
-## Scala
-
-(See Notes)
-
-## sbt
-
-(See Notes)
-
-## Play Framework
-
-(See Notes)
-
-## Eclipse
+* Ant
+* Maven
+* Gradle
+* Scala
+* sbt
+* Play Framework
 
 ## ***bash*** Environment
 
@@ -65,7 +48,6 @@ https://wiki.debian.org/EnvironmentVariables. But LXDE (or LighDM?) does not sou
 
 Add the following to `~/.bashrc`
 
-    ```
     export JAVA_HOME="/usr/lib/jvm/java-7-openjdk-amd64"
     PATH="$JAVA_HOME/bin:$PATH"
     
@@ -78,12 +60,12 @@ Add the following to `~/.bashrc`
     export GRADLE_HOME="$HOME/Apps/gradle-1.12"
     PATH="$GRADLE_HOME/bin:$PATH"
     
-    export SCALA_HOME="$HOME/Applications/scala-2.10.2"
+    export SCALA_HOME="$HOME/Apps/scala-2.11.0"
     PATH="$SCALA_HOME/bin:$PATH"
-
+    
     export SBT_HOME="$HOME/Applications/sbt"
     PATH="$SBT_HOME/bin:$PATH"
-
-    export PATH
     
-    ```
+    export PATH
+
+## Eclipse
