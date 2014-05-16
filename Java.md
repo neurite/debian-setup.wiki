@@ -35,12 +35,12 @@ All of the Java applications are self-contained. Instead of installing them via 
 
 Install the following Java apps following the above steps:
 
-* [Ant](http://www.google.com/search?q=apache+ant)
-* Maven
-* Gradle
-* Scala
-* sbt
-* Play Framework
+* [Ant](http://www.google.com/search?q=apache+ant+download)
+* [Maven](http://www.google.com/search?q=apache+maven+download)
+* [Gradle](http://www.google.com/search?q=gradle+download)
+* [Scala](http://www.google.com/search?q=scala+download)
+* [sbt](http://www.google.com/search?q=sbt+download)
+* [Play Framework](http://www.google.com/search?q=play+framework+download)
 
 ## ***bash*** Environment
 
