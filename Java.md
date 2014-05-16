@@ -35,16 +35,55 @@ All of the Java applications are self-contained. Instead of installing them via 
 
 ## Ant
 
+(See Notes)
+
 ## Maven
+
+(See Notes)
 
 ## Gradle
 
+(See Notes)
+
 ## Scala
+
+(See Notes)
 
 ## sbt
 
+(See Notes)
+
 ## Play Framework
+
+(See Notes)
 
 ## Eclipse
 
 ## ***bash*** Environment
+
+https://wiki.debian.org/EnvironmentVariables. But LXDE (or LighDM?) does not source `/etc/profile` or `~/.profile`. Let's edit `~/.bashrc`
+
+Add the following to `~/.bashrc`
+
+    ```
+    export JAVA_HOME="/usr/lib/jvm/java-7-openjdk-amd64"
+    PATH="$JAVA_HOME/bin:$PATH"
+    
+    export ANT_HOME="$HOME/Apps/apache-ant-1.9.4"
+    PATH="$ANT_HOME/bin:$PATH"
+    
+    export MAVEN_HOME="$HOME/Apps/apache-maven-3.2.1"
+    PATH="$MAVEN_HOME/bin:$PATH"
+    
+    export GRADLE_HOME="$HOME/Apps/gradle-1.12"
+    PATH="$GRADLE_HOME/bin:$PATH"
+    
+    export SCALA_HOME="$HOME/Applications/scala-2.10.2"
+    PATH="$SCALA_HOME/bin:$PATH"
+
+    export SBT_HOME="$HOME/Applications/sbt"
+    PATH="$SBT_HOME/bin:$PATH"
+
+    export PATH
+    
+    ```
