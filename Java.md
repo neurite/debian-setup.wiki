@@ -29,8 +29,8 @@ All of the Java applications are self-contained. Instead of installing them via 
 
 1. Download the latest release version
 2. Save the downloads in `~/Packages`
-3. Unpack them in `~/Applications`
-4. Set up the configuration
+3. Unpack them in `~/Apps`
+4. Customize the app configuration
 5. Set them up in the bash environment
 
 ## Ant
