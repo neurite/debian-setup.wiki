@@ -5,12 +5,14 @@ https://wiki.debian.org/Java
 * `apt-cache search --names-only 'java.*runtime'` lists Java runtime packages.
 * `apt-cache search --names-only 'jdk'` lists the JDKs:
 
+    ```
     openjdk-6-jdk
     openjdk-6-source
     openjdk-6-doc
     openjdk-7-jdk
     openjdk-7-source
     openjdk-7-doc
+    ```
 
 1. `sudo apt-get -t wheezy-backports install openjdk-7-jdk`
     1. `which java`
