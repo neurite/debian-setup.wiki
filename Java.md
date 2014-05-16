@@ -3,7 +3,7 @@
 https://wiki.debian.org/Java
 
 * `apt-cache search --names-only 'java.*runtime'` lists Java runtime packages.
-* `apt-cache search --names-only 'jdk'` lists the JDKs.
+* `apt-cache search --names-only 'jdk'` lists the JDKs:
     ```
     openjdk-6-jdk
     openjdk-6-source
