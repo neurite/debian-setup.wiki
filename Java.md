@@ -35,7 +35,7 @@ All of the Java applications are self-contained. Instead of installing them via 
 
 Install the following Java apps following the above steps:
 
-* Ant
+* [Ant](http://www.google.com/search?q=apache+ant)
 * Maven
 * Gradle
 * Scala
