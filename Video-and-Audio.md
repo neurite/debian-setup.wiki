@@ -10,10 +10,10 @@
 
 ## Audio
 
-* ALSA
+* ALSA for external USB DAC (e.g. audioengine D1)
 
 1. `sudo apt-get install alsa`
-2. `cat /proc/asound/cards` lists 2 sound cards. The USB card is listed as the second one.
+2. `cat /proc/asound/cards` should list 2 sound cards. The USB card is listed as the second one. Otherwise, try connecting the DAC to a different USB port. 
 3. `sudo vi /etc/modprobe.d/alsa-base.conf` to change the order of the sound cards.
     1. Comment out `options snd-usb-audio index=-2`
     2. Add `options snd-hda-intel index=-2` at the end
