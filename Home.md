@@ -7,3 +7,4 @@ Welcome to the debian-setup wiki!
 5. [Video and Audio](Video and Audio)
 6. [Samba Server](Samba Server)
 7. [Debian VirtualBox Setup](Debian VirtualBox Setup)
+8. [Java](Java)
