@@ -49,6 +49,7 @@ https://wiki.debian.org/EnvironmentVariables. But LXDE (or LighDM?) does not sou
 
 Add the following to `~/.bashrc`:
 
+    ```
     export JAVA_HOME="/usr/lib/jvm/java-7-openjdk-amd64"
     PATH="$JAVA_HOME/bin:$PATH"
     
@@ -71,6 +72,7 @@ Add the following to `~/.bashrc`:
     PATH="$PLAY_HOME:$PATH"
     
     export PATH
+    ```
 
 ## Eclipse
 
@@ -78,15 +80,17 @@ Add the following to `~/.bashrc`:
 2. The unpacked Eclipse is in folder `eclipse`. I like to `mv` it to the full name of that of the downloaded package (e.g. eclipse-standard-kepler-SR2). This allows me to track the version of the eclipse. This also allows multiple Eclipse to coexist.
 3. `vim [eclipse-folder]\eclipse.ini`, add:
 
+    ```
     -XX:MaxPermSize=512m
     -Xss8m
     -Xms1024m
     -Xmx4096m
-    
+    ```
 
 4. Add the file `~/.local/share/applications/eclipse.desktop`:
 
 
+    ```
     [Desktop Entry]
     Name=Eclipse Java
     Comment=Java IDE
@@ -96,5 +100,6 @@ Add the following to `~/.bashrc`:
     Type=Application
     Categories=Development;Programming;IDE;
     StartupNotify=true
+    ```
 
 This should add the Eclipse apps to the desktop menu.
