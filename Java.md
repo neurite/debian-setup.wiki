@@ -88,7 +88,6 @@ Add the following to `~/.bashrc`:
 
 4. Add the file `~/.local/share/applications/eclipse.desktop`:
 
-
     ```
     [Desktop Entry]
     Name=Eclipse Java
@@ -102,3 +101,9 @@ Add the following to `~/.bashrc`:
     ```
 
 This should add the Eclipse apps to the desktop menu.
+
+5. Note we can install multiple copies of Eclipse. Just make a copy of the Eclipse folder at step 2 and give it a different configuration at step 4.
+
+6. Install the Gradle plugin
+
+7. Install the Scala plugin
