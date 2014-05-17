@@ -49,7 +49,6 @@ https://wiki.debian.org/EnvironmentVariables. But LXDE (or LighDM?) does not sou
 
 Add the following to `~/.bashrc`:
 
-    ```
     export JAVA_HOME="/usr/lib/jvm/java-7-openjdk-amd64"
     PATH="$JAVA_HOME/bin:$PATH"
     
@@ -72,7 +71,7 @@ Add the following to `~/.bashrc`:
     PATH="$PLAY_HOME:$PATH"
     
     export PATH
-    ```
+
 
 ## Eclipse
 
