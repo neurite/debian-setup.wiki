@@ -103,5 +103,17 @@ Add the following to `~/.bashrc`:
 5. Note we can install multiple copies of Eclipse. Just make a copy of the Eclipse folder at step 2 and give it a different configuration at step 4.
 
 6. Install the Gradle plugin
+    * [Eclipse Integration Gradle at GitHub](https://github.com/spring-projects/eclipse-integration-gradle/)
+    * Eclipse update site: http://dist.springsource.com/release/TOOLS/gradle
+    * Install only `Gradle IDE`
+    * Eclipse -> Preferences -> Gradle
+        1. Change Gradle Distribution to point to the folder of the Gradle just installed (e.g. `/home/eric/Applications/gradle-1.8`).
+        2. Change Gradle User Home to the user's home (e.g. /home/eric).
+        3. Change Java Home to that of the Workspace JRE
 
 7. Install the Scala plugin
+    * Eclipse update site: http://download.scala-ide.org/sdk/e38/scala210/stable/site
+    * Installed the following
+        * Scala IDE for Eclipse
+    * When Eclipse restarts, it will run `Setup Diagnostics`
+        * Make sure `JDT Weaving` is checked
