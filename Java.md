@@ -76,36 +76,25 @@ Add the following to `~/.bashrc`:
 
 1. Download Eclipse Standard Edition, save it to `~/Packages`, unpack it in `~/Apps`.
 2. The unpacked Eclipse is in folder `eclipse`. I like to `mv` it to the full name of that of the downloaded package (e.g. eclipse-standard-kepler-SR2). This allows me to track the version of the eclipse. This also allows multiple Eclipse to coexist.
-3. `vim [eclipse-folder]\eclipse.ini`.
-    ```
+3. `vim [eclipse-folder]\eclipse.ini`, add:
+
     -XX:MaxPermSize=512m
     -Xss8m
     -Xms1024m
     -Xmx4096m
     
-    ```
-7. Add the file `~/.local/share/applications/eclipse.desktop`
-    ```
+
+4. Add the file `~/.local/share/applications/eclipse.desktop`:
+
+
     [Desktop Entry]
     Name=Eclipse Java
     Comment=Java IDE
-    Exec=/home/eric/Applications/eclipse-standard-kepler-SR1/eclipse
-    Icon=/home/eric/Applications/eclipse-standard-kepler-SR1/icon.xpm
+    Exec=/home/<usr>/Apps/eclipse-standard-kepler-SR2/eclipse
+    Icon=/home/<usr>/Apps/eclipse-standard-kepler-SR2/icon.xpm
     Terminal=false
     Type=Application
     Categories=Development;Programming;IDE;
     StartupNotify=true
-    ```
-    And `~/.local/share/applications/eclipse-scala.desktop`
-    ```
-    [Desktop Entry]
-    Name=Eclipse Scala
-    Comment=Scala IDE
-    Exec=/home/eric/Applications/eclipse-standard-kepler-SR1-scala/eclipse
-    Icon=/home/eric/Applications/eclipse-standard-kepler-SR1-scala/icon.xpm
-    Terminal=false
-    Type=Application
-    Categories=Development;Programming;IDE;
-    StartupNotify=true
-    ```
-    This should add the Eclipse apps to the menu.
+
+This should add the Eclipse apps to the desktop menu.
