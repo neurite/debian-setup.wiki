@@ -86,7 +86,7 @@ Add the following to `~/.bashrc`:
     -Xmx4096m
     ```
 
-4. Add the file `~/.local/share/applications/eclipse.desktop`:
+4. Add the file `~/.local/share/applications/eclipse.desktop`. This should add the Eclipse apps to the desktop menu.
 
     ```
     [Desktop Entry]
@@ -99,8 +99,6 @@ Add the following to `~/.bashrc`:
     Categories=Development;Programming;IDE;
     StartupNotify=true
     ```
-
-This should add the Eclipse apps to the desktop menu.
 
 5. Note we can install multiple copies of Eclipse. Just make a copy of the Eclipse folder at step 2 and give it a different configuration at step 4.
 
