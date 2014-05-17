@@ -22,16 +22,17 @@ https://wiki.debian.org/Java
 3. `sudo apt-get -t wheezy-backports install openjdk-7-doc`.  Docs can be found at:
     * `file:///usr/share/doc/openjdk-7-doc/api/index.html` or
     * `file:///usr/share/doc/openjdk-7-jdk/api/index.html`
+4. Can install multiple versions of Java. Install Java 6, if needed, following the above steps. Run `sudo update-alternatives --config java` to set the default Java.
 
 ## Notes of Java Applications
 
 All of the Java applications are self-contained. Instead of installing them via `apt-get`,
 
 1. Download the latest release version
-2. Save the downloads in `~/Packages`
-3. Unpack them in `~/Apps`
+2. Save the download in `~/Packages`
+3. Unpack it in `~/Apps`
 4. Customize the app configuration
-5. Set them up in the bash environment
+5. Set it up in the bash environment
 
 Install the following Java apps following the above steps:
 
@@ -42,7 +43,7 @@ Install the following Java apps following the above steps:
 * [sbt](http://www.google.com/search?q=sbt+download)
 * [Play Framework](http://www.google.com/search?q=play+framework+download)
 
-## ***bash*** Environment
+## bash Environment
 
 https://wiki.debian.org/EnvironmentVariables. But LXDE (or LighDM?) does not source `/etc/profile` or `~/.profile`. Let's edit `~/.bashrc`.
 
