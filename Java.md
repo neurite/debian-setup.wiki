@@ -117,3 +117,6 @@ Add the following to `~/.bashrc`:
         * Scala IDE for Eclipse
     * When Eclipse restarts, it will run `Setup Diagnostics`
         * Make sure `JDT Weaving` is checked
+
+8. Customization
+    * Font: Window -> Preferences -> General Appearance -> Colors and Fonts -> Basic -> Text Font. Choose `Droid Sans Mono`.
