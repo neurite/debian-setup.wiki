@@ -107,8 +107,8 @@ Add the following to `~/.bashrc`:
     * Eclipse update site: http://dist.springsource.com/release/TOOLS/gradle
     * Install only `Gradle IDE`
     * Eclipse -> Preferences -> Gradle
-        1. Change Gradle Distribution to point to the folder of the Gradle just installed (e.g. `/home/eric/Applications/gradle-1.8`).
-        2. Change Gradle User Home to the user's home (e.g. /home/eric).
+        1. Change Gradle Distribution to point to the folder of the Gradle just installed (e.g. `/home/<usr>/Apps/gradle-1.12`).
+        2. Change Gradle User Home to the user's home (e.g. /home/<usr>).
         3. Change Java Home to that of the Workspace JRE
 
 7. Install the Scala plugin
