@@ -120,3 +120,4 @@ Add the following to `~/.bashrc`:
 
 8. Customization
     * Font: Window -> Preferences -> General Appearance -> Colors and Fonts -> Basic -> Text Font. Choose `Droid Sans Mono`.
+    * Spaces-Only: Window -> Preferences -> Java -> Code Style -> Formatter.
