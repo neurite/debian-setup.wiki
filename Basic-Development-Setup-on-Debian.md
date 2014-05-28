@@ -56,6 +56,7 @@
 3. `git config --global user.email 'your_email@example.com'`
 4. `git config --global credential.helper 'cache --timeout=36000'`
 5. `git config --global core.editor vim`
+6. `git config --global merge.tool vimdiff`
 
 ## The Workspace
 
