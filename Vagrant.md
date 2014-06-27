@@ -5,5 +5,5 @@
 
 ## Vagrant
 
-* Download the Vagrant Debian package
-* `dpkg -i `
+* Download the Debian package from the Vagrant website.
+* `sudo dpkg -i Packages/vagrant_1.6.3_x86_64.deb`.
