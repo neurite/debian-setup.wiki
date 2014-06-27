@@ -41,7 +41,7 @@
 
 ## curl
 
-`sudo apt-get install curl`
+1. `sudo apt-get install curl`
 
 ## csvtool
 
