@@ -39,6 +39,10 @@
 
 3. Note this set up the global configuration for vim. To configure for the current user, edit `~/.vimrc`.
 
+## curl
+
+`sudo apt-get install curl`
+
 ## csvtool
 
 1. `sudo apt-get install csvtool`. Handy command line tool for handling CSV files based on OCaml.
