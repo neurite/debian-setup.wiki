@@ -25,6 +25,7 @@
     1. `sudo vi /usr/share/applications/lxterminal.desktop`.
     2. Change `Exec=lxterminal` to `Exec=lxterminal --geometry=155x50`.
     3. Must reboot to see the effect.
+3. Add `source /etc/profile` to `~/.bashrc`
 
 ## Chromium
 
