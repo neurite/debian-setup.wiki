@@ -1,7 +1,7 @@
 ## Ruby
 
 1. `\curl -sSL https://get.rvm.io | sudo bash -s stable --ruby`.
-2. For LXTerminal, add `source /etc/profile` to `~/.bashrc`.
+2. For LXTerminal, add `source /etc/profile` to `~/.bashrc`, if not already.
 
 ## Vagrant
 
