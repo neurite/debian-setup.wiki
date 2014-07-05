@@ -23,14 +23,3 @@ Note the Debian VirtualBox package is not so up-to-date. We will install Virtual
 7. Customize VirtualBox
     1. `mkdir ~/VirtualBoxVMs`
     2. Start VirtualBox. File -> Preferences -> General. Set the Default Machine Folder to `/home/<user>/VirtualBoxVMs`.
-8. Install guest additions (***This requires a desktop environment on the host***)
-    1. On the guest, `sudo apt-get install dkms`
-    2. On the host, find the guest-additions iso in `/var/lib/dpkg/info/virtualbox-4.3.list`
-    3. From the guest's menu, mount `/usr/share/virtualbox/VBoxGuestAdditions.iso` as CD-ROM
-        1. On the guest, `sudo mkdir /mnt/vbga`
-        2. On the guest, `sudo mount /dev/cdrom /mnt/vbga`
-    4. Run `sudo sh ./vbga/VBoxLinuxAdditions.run` on the guest to install the gust additions
-    5. Then `sudo umount /mnt/vbga/`
-    6. Power off the guest and remove the attached iso
-    7. Power up the guest and should now be able to switch to seamless mode
-
