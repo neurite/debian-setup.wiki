@@ -19,8 +19,16 @@
 2. In the directory `~/Apps`:
     1. `virtualenv <env-name>`
     2. `source <env>/bin/activate`
-    3. Then do go anywhere and do work. When done, `deactivate`
+    3. Then can go anywhere and do work. When done, `deactivate`
 
 #### Data Analysis Environment
+
+1. `pip install numpy`
+2. `pip install scipy`
+3. `pip install matplotlib`
+4. `pip install ipython[all]`
+5. `pip install pandas`
+6. `pip install sympy`
+7. `pip install nose`
 
 #### AWS Environment
