@@ -9,3 +9,4 @@ Welcome to the debian-setup wiki!
 7. [VirtualBox](VirtualBox)
 8. [Java](Java)
 9. [Vagrant](Vagrant)
+10. [Mac OS X Notes](Mac OS X Notes)
