@@ -1,3 +1,9 @@
+### Mac OS X
+
+1. Make sure it has internet connection. 
+2. Start while holding down `Command` and `R`.
+3. Launch `Disk Utility`.
+
 ### Python 2.7
 
 #### Pip
