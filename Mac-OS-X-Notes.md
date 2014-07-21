@@ -10,7 +10,7 @@
 
 ### Python 2.7
 
-Optional: Download and install the latest Python.
+Optional: Download and install the latest Python. This require root previlege.
 
 #### Pip
 
