@@ -33,7 +33,7 @@ Optional: Download and install the latest Python. This require root privilege (t
     2. `source <env>/bin/activate`
     3. Then can go anywhere and do work. When done, `deactivate`
 
-#### Data Analysis Environment
+#### Data Analysis Environment (`data-analysis`)
 
 1. `pip install numpy`
 2. `pip install scipy`
@@ -43,4 +43,4 @@ Optional: Download and install the latest Python. This require root privilege (t
 6. `pip install sympy`
 7. `pip install nose`
 
-#### AWS Environment
+#### AWS Environment (`aws-cli`)
