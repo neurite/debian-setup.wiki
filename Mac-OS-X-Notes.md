@@ -4,8 +4,8 @@
 2. Install the OS.
 3. Software updates.
 4. Xcode Command Line Tools (for OS X Lion) from the Developer center.
-5. Download and install the latest Oracle JDK.
-6. Download and install monospaced fonts (Droid Sans Mono, Inconsolata) from Font Squirrel.
+5. The latest Oracle JDK.
+6. Monospaced fonts (Droid Sans Mono, Inconsolata) from Font Squirrel.
 
 
 ### Python 2.7
