@@ -10,6 +10,8 @@
 
 ### Python 2.7
 
+Optional: Download and install the latest Python.
+
 #### Pip
 
 1. `curl -O https://bootstrap.pypa.io/get-pip.py`
