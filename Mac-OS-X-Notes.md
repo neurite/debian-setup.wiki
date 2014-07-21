@@ -47,3 +47,16 @@ Optional: Download and install the latest Python. This require root privilege (t
 #### AWS Environment (`aws-cli`)
 
 1. `pip install awscli`
+2. Create `~/.aws/confg` and make sure only the user has the access
+
+    ```
+    [default]
+    region=us-east-1
+    aws_access_key_id=<your_aws_access_key_id>
+    aws_secret_access_key=<your_aws_secret_access_key>
+    
+    [profile dev]
+    region=us-west-2
+    aws_access_key_id=<your_aws_access_key_id>
+    aws_secret_access_key=<your_aws_secret_access_key>
+    ```
