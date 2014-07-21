@@ -44,3 +44,5 @@ Optional: Download and install the latest Python. This require root privilege (t
 7. `pip install nose`
 
 #### AWS Environment (`aws-cli`)
+
+1. `pip install awscli`
