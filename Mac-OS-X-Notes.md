@@ -28,7 +28,7 @@ Optional: Download and install the latest Python. This require root privilege (t
 #### Virtualenv
 
 1. `sudo pip install virtualenv`
-2. In the directory `~/Apps`:
+2. In the directory `~/Applications`:
     1. `virtualenv <env-name>`
     2. `source <env>/bin/activate`
     3. Then can go anywhere and do work. When done, `deactivate`
