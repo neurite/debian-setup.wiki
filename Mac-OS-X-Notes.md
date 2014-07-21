@@ -1,12 +1,9 @@
-### Mac OS X
+### Mac OS Lion (10.7.5) Fresh Install
 
-(Mac OS Lion 10.7.5)
-
-1. Make sure it has internet connection. 
-2. Start while holding down `Command` and `R`.
-3. Launch `Disk Utility`. Partition the disk.
-4. Install the OS.
-5. Software updates.
+1. Make sure it has internet connection. Start while holding down `Command` and `R`. Launch `Disk Utility`. Partition the disk.
+2. Install the OS.
+3. Software updates.
+4. Xcode Command Line Tools (for OS X Lion) from the Developer center.
 
 
 ### Python 2.7
