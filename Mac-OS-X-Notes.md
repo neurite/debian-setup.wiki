@@ -6,7 +6,7 @@
 4. Xcode Command Line Tools (for OS X Lion) from the Developer center.
 5. The latest Oracle JDK.
 6. Monospaced fonts (Droid Sans Mono, Inconsolata) from Font Squirrel.
-7. Create `~/.vimrc` and add the configuration (See [debian setup](debian-setup)).
+7. Create `~/.vimrc` and add the configuration (See [Basic Development Setup on Debian](Basic-Development-Setup-on-Debian)).
 
 
 ### Python 2.7
