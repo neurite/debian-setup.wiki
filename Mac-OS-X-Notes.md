@@ -1,8 +1,13 @@
 ### Mac OS X
 
+(Mac OS Lion 10.7.5)
+
 1. Make sure it has internet connection. 
 2. Start while holding down `Command` and `R`.
-3. Launch `Disk Utility`.
+3. Launch `Disk Utility`. Partition the disk.
+4. Install the OS.
+5. Software updates.
+
 
 ### Python 2.7
 
