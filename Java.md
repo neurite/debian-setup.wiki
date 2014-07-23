@@ -85,6 +85,7 @@ Add the following to `~/.bashrc`:
     -Xms1024m
     -Xmx4096m
     ```
+   On a Mac, this is located at `Eclipse.app/Contents/MacOS/eclipse.ini`.
 
 4. Add the file `~/.local/share/applications/eclipse.desktop`. This should add the Eclipse apps to the desktop menu.
 
