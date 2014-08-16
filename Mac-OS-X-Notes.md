@@ -61,3 +61,9 @@ Download and install the latest Python. This require root privilege (thus the `s
     aws_access_key_id=<your_aws_access_key_id>
     aws_secret_access_key=<your_aws_secret_access_key>
     ```
+
+### Ruby
+
+1. `\curl -sSL https://get.rvm.io | bash -s stable --ruby`
+2. `sudo gem update`
+3. `sudo gem install travis`
