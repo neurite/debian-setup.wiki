@@ -5,7 +5,7 @@
 3. Software updates.
 4. **Xcode Command Line Tools** for OS X Lion from the Developer center.
 5. The latest **Oracle JDK**.
-6. Monospaced fonts, **Droid Sans Mono**, **Inconsolata**, from Font Squirrel.
+6. Monospaced fonts, **Droid Sans**, **Droid Sans Mono** from Font Squirrel.
 7. **vim**. Create `~/.vimrc` and add the configuration (See [Basic Development Setup on Debian](Basic-Development-Setup-on-Debian)).
 8. Download and install the latest **git**.
 9. **GitX-dev**.
