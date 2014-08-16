@@ -7,11 +7,12 @@
 5. The latest **Oracle JDK**.
 6. Monospaced fonts, **Droid Sans Mono**, **Inconsolata**, from Font Squirrel.
 7. **vim**. Create `~/.vimrc` and add the configuration (See [Basic Development Setup on Debian](Basic-Development-Setup-on-Debian)).
-8. **GitX-dev**.
+8. Download and install the latest **git**.
+9. **GitX-dev**.
 
 ### Python 2.7
 
-Optional: Download and install the latest Python. This require root privilege (thus the `sudo`s for `pip` and `virtualenv` below).
+Download and install the latest Python. This require root privilege (thus the `sudo`s for `pip` and `virtualenv` below).
 
 #### Pip
 
