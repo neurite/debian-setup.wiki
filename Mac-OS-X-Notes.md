@@ -78,5 +78,5 @@ Besides the lines added by Python and RVM, I also added the following:
 
 ### Git
 
-1. Download and install the latest **git**. Currently only 1.8.4.2 works on 10.7.5. Newer versions gave me errors.
+1. Download and install the latest **git**. Currently only git installer 1.8.4.2 works on 10.7.5. Newer versions gave me errors.
 2. **GitX-dev**.
