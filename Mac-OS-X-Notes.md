@@ -8,8 +8,6 @@
 6. **Droid Sans**, **Droid Sans Mono** from Font Squirrel.
 7. Configure **Terminal** to use the **Droid Sans Mono** font, anti-alias text.
 8. **vim**. Create `~/.vimrc` and add the configuration (See [Basic Development Setup on Debian](Basic-Development-Setup-on-Debian)).
-9. Download and install the latest **git**.
-10. **GitX-dev**.
 
 ### Python 2.7
 
@@ -68,3 +66,8 @@ Download and install the latest Python. This require root privilege (thus the `s
 1. `\curl -sSL https://get.rvm.io | bash -s stable --ruby`
 2. `sudo gem update`
 3. `sudo gem install travis`
+
+### Git
+
+1. Download and install the latest **git**.
+2. **GitX-dev**.
