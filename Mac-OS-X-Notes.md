@@ -47,7 +47,7 @@ Download and install the latest Python. This require root privilege (thus the `s
 #### AWS Environment (`aws-cli`)
 
 1. `pip install awscli`
-2. Create `~/.aws/confg` and make sure only the user has the access. Add the following:
+2. Create `~/.aws/config` and make sure only the user has the access. Add the following:
 
     ```
     [default]
