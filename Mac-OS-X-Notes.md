@@ -63,7 +63,7 @@ Download and install the latest Python. This require root privilege (thus the `s
 
 ### Ruby
 
-1. `\curl -sSL https://get.rvm.io | bash -s stable --ruby`
+1. `\curl -sSL https://get.rvm.io | sudo bash -s stable --ruby`
 2. `sudo gem update`
 3. `sudo gem install travis`
 
