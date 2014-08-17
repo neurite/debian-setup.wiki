@@ -63,10 +63,10 @@ Download and install the latest Python. This require root privilege (thus the `s
 
 ### Ruby
 
-1. **Homebrew** (needed by RVM) `sudo ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"`
-2. `\curl -sSL https://get.rvm.io | sudo bash -s stable --ruby`
-3. `sudo gem update`
-4. `sudo gem install travis`
+1. **Homebrew** (needed by RVM) `ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"`
+2. `\curl -sSL https://get.rvm.io | bash -s stable --ruby`
+3. `gem update`
+4. `gem install travis`
 
 ### Git
 
