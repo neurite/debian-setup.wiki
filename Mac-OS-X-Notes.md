@@ -6,9 +6,10 @@
 4. **Xcode Command Line Tools** for OS X Lion from the Developer center.
 5. The latest **Oracle JDK**.
 6. **Droid Sans**, **Droid Sans Mono** from Font Squirrel.
-7. **vim**. Create `~/.vimrc` and add the configuration (See [Basic Development Setup on Debian](Basic-Development-Setup-on-Debian)).
-8. Download and install the latest **git**.
-9. **GitX-dev**.
+7. Configure **Terminal** to use the **Droid Sans Mono** font, anti-alias text.
+8. **vim**. Create `~/.vimrc` and add the configuration (See [Basic Development Setup on Debian](Basic-Development-Setup-on-Debian)).
+9. Download and install the latest **git**.
+10. **GitX-dev**.
 
 ### Python 2.7
 
