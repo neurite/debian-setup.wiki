@@ -67,6 +67,10 @@ Download and install the latest Python. This require root privilege (thus the `s
 2. `\curl -sSL https://get.rvm.io | bash -s stable --ruby`
 3. `gem update`
 4. `gem install travis`
+5. `gem install heroku`
+
+### .bash_profile
+
 
 ### Git
 
