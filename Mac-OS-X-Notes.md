@@ -71,6 +71,10 @@ Download and install the latest Python. This require root privilege (thus the `s
 
 ### .bash_profile
 
+Besides the lines added by Python and RVM, I also added the following:
+
+`source ~/.profile`
+`PATH="/usr/local/bin:${PATH}" # Make sure /usr/local/bin is before /usr/bin`
 
 ### Git
 
