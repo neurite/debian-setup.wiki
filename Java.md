@@ -113,9 +113,10 @@ Add the following to `~/.bashrc`:
         3. Change Java Home to that of the Workspace JRE
 
 7. Install the Scala plugin
-    * Eclipse update site: http://download.scala-ide.org/sdk/e38/scala210/stable/site
+    * Eclipse update site: `http://download.scala-ide.org/sdk/helium/e38/scala211/stable/site`
     * Installed the following
         * Scala IDE for Eclipse
+        * ScalaTest
     * When Eclipse restarts, it will run `Setup Diagnostics`
         * Make sure `JDT Weaving` is checked
 
