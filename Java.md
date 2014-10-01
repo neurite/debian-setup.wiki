@@ -38,7 +38,10 @@ Install the following Java apps following the above steps:
 
 * [Ant](http://www.google.com/search?q=apache+ant+download)
 * [Maven](http://www.google.com/search?q=apache+maven+download)
+* [Groovy](http://www.google.com/search?q=groovy+download)
 * [Gradle](http://www.google.com/search?q=gradle+download)
+* [Grails](http://www.google.com/search?q=grails+download)
+* [Redis](http://www.google.com/search?q=redis+download)
 * [Scala](http://www.google.com/search?q=scala+download)
 * [sbt](http://www.google.com/search?q=sbt+download)
 * [Play Framework](http://www.google.com/search?q=play+framework+download)
