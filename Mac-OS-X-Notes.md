@@ -9,6 +9,24 @@
 7. Configure **Terminal** to use the **Droid Sans Mono** font, anti-alias text.
 8. **vim**. Create `~/.vimrc` and add the configuration (See [Basic Development Setup on Debian](Basic-Development-Setup-on-Debian)).
 
+### Python3
+
+1. Download and install `ActiveTcl 8.5.16`
+2. Download and install `Python 3`
+3. `pip3` comes with Python 3
+
+### .bash_profile
+
+Besides the lines added by Python and RVM, I also added the following:
+
+* `source ~/.profile`
+* `PATH="/usr/local/bin:${PATH}" # Make sure /usr/local/bin is before /usr/bin`
+
+### Git
+
+1. Download and install the latest **git**. Currently only git installer 1.8.4.2 works on 10.7.5. Newer versions gave me errors.
+2. **GitX-dev**.
+
 ### Python 2.7
 
 Download and install the latest Python. This require root privilege (thus the `sudo`s for `pip` and `virtualenv` below).
@@ -68,15 +86,3 @@ Download and install the latest Python. This require root privilege (thus the `s
 3. `gem update`
 4. `gem install travis`
 5. `gem install heroku`
-
-### .bash_profile
-
-Besides the lines added by Python and RVM, I also added the following:
-
-* `source ~/.profile`
-* `PATH="/usr/local/bin:${PATH}" # Make sure /usr/local/bin is before /usr/bin`
-
-### Git
-
-1. Download and install the latest **git**. Currently only git installer 1.8.4.2 works on 10.7.5. Newer versions gave me errors.
-2. **GitX-dev**.
