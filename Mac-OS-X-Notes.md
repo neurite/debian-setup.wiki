@@ -13,7 +13,7 @@
 
 1. Download and install `ActiveTcl 8.5.16`
 2. Download and install Python 3
-3. `pip3` comes with Python 3
+3. Note `pip3` comes with Python 3
 
 ### .bash_profile
 
