@@ -25,7 +25,7 @@ Besides the lines added by Python and RVM, I also added the following:
 
 ### Git
 
-1. Skip this if you are on Mavericks.
+1. Skip this if you are on Mavericks (10.9.x).
 2. Download and install the latest **git**. Currently only git installer 1.8.4.2 works on 10.7.5. Newer versions of Git gave me errors.
 3. **GitX-dev**.
 
