@@ -35,7 +35,7 @@ Download and install the latest Python. This require root privilege (thus the `s
 
 #### Pip
 
-1. `pip3` comes with Python 3
+1. `pip3` comes with Python 3. Replace with `pip3` for the following commands
 2. `curl -O https://bootstrap.pypa.io/get-pip.py`
 3. `sudo python get-pip.py`
 4. `rm get-pip.py`
@@ -49,7 +49,7 @@ Download and install the latest Python. This require root privilege (thus the `s
 
 #### Virtualenv
 
-1. `sudo pip install virtualenv`
+1. `sudo pip3 install virtualenv`
 2. In the directory `~/Applications`:
     1. `virtualenv <env-name>`
     2. `source <env>/bin/activate`
