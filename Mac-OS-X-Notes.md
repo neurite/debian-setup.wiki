@@ -12,7 +12,7 @@
 ### Python3
 
 1. Download and install `ActiveTcl 8.5.16`
-2. Download and install `Python 3`
+2. Download and install Python 3
 3. `pip3` comes with Python 3
 
 ### .bash_profile
@@ -20,12 +20,14 @@
 Besides the lines added by Python and RVM, I also added the following:
 
 * `source ~/.profile`
-* `PATH="/usr/local/bin:${PATH}" # Make sure /usr/local/bin is before /usr/bin`
+* `# Make sure /usr/local/bin is before /usr/bin`
+* `PATH="/usr/local/bin:${PATH}"`
 
 ### Git
 
-1. Download and install the latest **git**. Currently only git installer 1.8.4.2 works on 10.7.5. Newer versions gave me errors.
-2. **GitX-dev**.
+1. Skip this if you are on Mavericks.
+2. Download and install the latest **git**. Currently only git installer 1.8.4.2 works on 10.7.5. Newer versions of Git gave me errors.
+3. **GitX-dev**.
 
 ### Python 2.7
 
@@ -33,13 +35,14 @@ Download and install the latest Python. This require root privilege (thus the `s
 
 #### Pip
 
-1. `curl -O https://bootstrap.pypa.io/get-pip.py`
-2. `sudo python get-pip.py`
-3. `rm get-pip.py`
-4. pip usage
+1. `pip3` comes with Python 3
+2. `curl -O https://bootstrap.pypa.io/get-pip.py`
+3. `sudo python get-pip.py`
+4. `rm get-pip.py`
+5. pip usage
     1. `sudo pip install <pkg>`
     2. `sudo pip install -U <pkg>`
-5. pip maintenance
+6. pip maintenance
     1. `sudo pip install -U pip`
     2. `sudo pip freeze`
     3. `sudo pip install -U <pkg>`
@@ -54,17 +57,17 @@ Download and install the latest Python. This require root privilege (thus the `s
 
 #### Data Analysis Environment (`data-analysis`)
 
-1. `pip install numpy`
-2. `pip install scipy`
-3. `pip install matplotlib`
-4. `pip install ipython[all]`
-5. `pip install pandas`
-6. `pip install sympy`
-7. `pip install nose`
+1. `pip3 install numpy`
+2. `pip3 install scipy`
+3. `pip3 install matplotlib`
+4. `pip3 install ipython[all]`
+5. `pip3 install pandas`
+6. `pip3 install sympy`
+7. `pip3 install nose`
 
 #### AWS Environment (`aws-cli`)
 
-1. `pip install awscli`
+1. `pip3 install awscli`
 2. Create `~/.aws/config` and make sure only the user has the access. Add the following:
 
     ```
