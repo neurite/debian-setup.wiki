@@ -2,7 +2,7 @@
 
 1. Download [the latest, stable image file](http://www.debian.org/CD/http-ftp/#stable). Only the first iso is needed for installation with internet connection.
 2. Write the image to a USB drive
-  1. Make sure the drive is *not* mounted. Run `lsblk` and make sure there is no mount point for the device.
+  1. Make sure the drive is **not** mounted. Run `lsblk` and make sure there is no mount point for the device.
   2. Otherwise, must `umount` the drive first. For example, `umount /media/usb0` where `/media/usb0` is the mount point of the USB drive.
   3. Write the image `dd if=/path/to/iso of=/dev/sdx bs=4096`. `/dev/sdx` is the USB drive where `x` can be any letter. **Double check you are writing to the correct drive**.
   4. If the USB drive needs to be restored for normal use after the installation, run `dd if=/dev/zero of=/dev/sdx bs=512 count=1` to zero out the first block.
@@ -10,9 +10,9 @@
 
 ## Installation
 
-0. On the motherboard setup, make sure ***CSM (or BIOS legacy mode) is disabled in UEFI***. This is to guarantee it boots into the EFI mode.
+0. On the motherboard setup, make sure **CSM (or BIOS legacy mode) is disabled in UEFI**. This is to guarantee it boots into the EFI mode.
 1. Boot to the USB disk. The screen should display "UEFI Installer" in the title; otherwise revisit the UEFI settings of the motherboard.
-2. `Advanced options`, then move to `Expert Install`, but ***do not hit Enter yet if you want to set up RAID***
+2. `Advanced options`, then move to `Expert Install`, but **do not hit Enter yet if you want to set up RAID**
   1. To recognize BIOS RAID, `TAB` (or type `E`) to edit `Expert Install`.
   2. Append `dmraid=true` to the end of the line `linux /install... -- `.
   3. `Ctrl+X` or `F10` to execute the modified command.
@@ -29,7 +29,7 @@
   * `Set the clock using NTP`: `Yes`
 11. `Detect disks`
 12. `Partition disks`. Partitioning method: `Manual`
-  1. Select the disk to partition. ***Note that, if you have set up RAID in the BIOS and have correctly edited the command `Expert Install`, the RAID should appear here as a single disk.***
+  1. Select the disk to partition. **Note that, if you have set up RAID in the BIOS and have correctly edited the command `Expert Install`, the RAID should appear here as a single disk.**
   2. Partition table type: **gpt**.
     * `msdos`: Master Boot Record, legacy, commonly used to dual-boot Windows.
     * `gpt`: GUID partition table, modern, for pure linux systems.
