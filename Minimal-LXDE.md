@@ -18,6 +18,10 @@
 2. `sudo reboot` and now should be able to login to the desktop.
 3. Once logged in, if I type Ctrl-Alt-Del, Openbox shows an error about missing `lxtask`. I have to manually install it `sudo apt-get install lxtask`.
 
+## gnome-keyring
+
+Fix the keyring configurations by appending `LXDE`.
+
 ## LXTerminal
 
 1. LXTerminal preference: Inconsolata Medium 15, background #000000, foreground #009900
