@@ -81,7 +81,7 @@ Add the following to `~/.bashrc`:
 
     ```
     -XX:MaxPermSize=512m
-    -Xss8m
+    -Xss1m
     -Xms1024m
     -Xmx4096m
     ```
