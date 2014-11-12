@@ -53,28 +53,25 @@ https://wiki.debian.org/EnvironmentVariables. But LXDE (or LighDM?) does not sou
 Add the following to `~/.bashrc`:
 
     export JAVA_HOME="/usr/lib/jvm/java-7-openjdk-amd64"
-    PATH="$JAVA_HOME/bin:$PATH"
+    export PATH="$JAVA_HOME/bin:$PATH"
     
     export ANT_HOME="$HOME/Apps/apache-ant-1.9.4"
-    PATH="$ANT_HOME/bin:$PATH"
+    export PATH="$ANT_HOME/bin:$PATH"
     
     export MAVEN_HOME="$HOME/Apps/apache-maven-3.2.1"
-    PATH="$MAVEN_HOME/bin:$PATH"
+    export PATH="$MAVEN_HOME/bin:$PATH"
     
     export GRADLE_HOME="$HOME/Apps/gradle-1.12"
-    PATH="$GRADLE_HOME/bin:$PATH"
+    export PATH="$GRADLE_HOME/bin:$PATH"
     
     export SCALA_HOME="$HOME/Apps/scala-2.11.0"
-    PATH="$SCALA_HOME/bin:$PATH"
+    export PATH="$SCALA_HOME/bin:$PATH"
     
     export SBT_HOME="$HOME/Apps/sbt-0.13.2"
-    PATH="$SBT_HOME/bin:$PATH"
+    export PATH="$SBT_HOME/bin:$PATH"
     
     export PLAY_HOME="$HOME/Apps/play-2.2.3"
-    PATH="$PLAY_HOME:$PATH"
-    
-    export PATH
-
+    export PATH="$PLAY_HOME:$PATH"
 
 ## Eclipse
 
