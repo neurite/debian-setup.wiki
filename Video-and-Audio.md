@@ -21,4 +21,6 @@
 
 * [PulseAudio](https://wiki.debian.org/PulseAudio)
 
+Optional, if a vanilla ALSA does not work for you.
+
 `sudo apt-get install pulseaudio`
