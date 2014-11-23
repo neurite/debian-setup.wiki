@@ -22,6 +22,10 @@
 
 Fix the keyring configurations by appending `LXDE`.
 
+1. Edit files `/etc/xdg/autostart/gnome-keyring-*.desktop`
+2. Edit `OnlyShowIn=GNOME;Unity;` append `LXDE`
+3. `sudo reboot` and make sure the daemon runs `ps aux | grep keyring` 
+
 ## LXTerminal
 
 1. LXTerminal preference: Inconsolata Medium 15, background #000000, foreground #009900
