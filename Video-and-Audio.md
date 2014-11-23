@@ -18,3 +18,7 @@
     1. Comment out `options snd-usb-audio index=-2`
     2. Add `options snd-hda-intel index=-2` at the end
     3. Save and reboot
+
+* [PulseAudio](https://wiki.debian.org/PulseAudio)
+
+`sudo apt-get install pulseaudio`
