@@ -47,12 +47,6 @@
 
 1. `sudo apt-get install csvtool`. Handy command line tool for handling CSV files based on OCaml.
 
-## gnome-keyring (needed by git)
-
-1. Edit files `/etc/xdg/autostart/gnome-keyring-*.desktop`
-2. Edit `OnlyShowIn=GNOME;Unity;` append `LXDE`
-3. `sudo reboot` and make sure the daemon runs `ps aux | grep keyring` 
-
 ## git
 
 1. `sudo apt-get -t wheezy-backports install git`
