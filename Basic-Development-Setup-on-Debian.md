@@ -6,11 +6,11 @@
 
 `sudo apt-get install gcc g++ gfortran make check`
 
-1. `gcc` The GNU C compiler.
-2. `g++` This is the GNU C++ compiler, a fairly portable optimizing compiler for C++.
-3. `gfortran` The GNU Fortran 95 compiler.
-4. `make` GNU Make.
-5. `check` Check features a simple interface for defining unit tests.
+* `gcc` The GNU C compiler.
+* `g++` This is the GNU C++ compiler, a fairly portable optimizing compiler for C++.
+* `gfortran` The GNU Fortran 95 compiler.
+* `make` GNU Make.
+* `check` Check features a simple interface for defining unit tests.
 
 ## DKMS
 
@@ -52,12 +52,13 @@ Handy command line tool for handling CSV files based on OCaml.
 
 ## git
 
-1. `sudo apt-get -t wheezy-backports install git`
-2. `git config --global user.name 'Your Name Here'`
-3. `git config --global user.email 'your_email@example.com'`
-4. `git config --global credential.helper 'cache --timeout=36000'`
-5. `git config --global core.editor vim`
-6. `git config --global merge.tool vimdiff`
+`sudo apt-get -t wheezy-backports install git`
+
+    git config --global user.name 'your name here'
+    git config --global user.email 'your_email@example.com'
+    git config --global credential.helper 'cache --timeout=36000'
+    git config --global core.editor vim
+    git config --global merge.tool vimdiff
 
 ## The Workspace
 
