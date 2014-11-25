@@ -20,8 +20,9 @@ From Ubuntu documentation, "This DKMS (Dynamic Kernel Module Support) package pr
 
 ## vim
 
-1. `sudo apt-get install vim`
-2. Edit `/etc/vim/vimrc` and enable or add the following lines:
+`sudo apt-get install vim`
+
+Edit `/etc/vim/vimrc` and enable or add the following lines:
 
     ```
     syntax on
@@ -38,8 +39,7 @@ From Ubuntu documentation, "This DKMS (Dynamic Kernel Module Support) package pr
     set number
     set ruler
     ```
-
-3. Note this set up the global configuration for vim. To configure for the current user, edit `~/.vimrc`.
+Note this set up the global configuration for vim. To configure for the current user, edit `~/.vimrc`.
 
 ## curl
 
