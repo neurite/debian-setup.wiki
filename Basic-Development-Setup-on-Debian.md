@@ -54,6 +54,8 @@ Handy command line tool for handling CSV files based on OCaml.
 
 `sudo apt-get -t wheezy-backports install git`
 
+Git Global configuration
+
     git config --global user.name 'your name here'
     git config --global user.email 'your_email@example.com'
     git config --global credential.helper 'cache --timeout=36000'
