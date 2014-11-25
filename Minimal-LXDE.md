@@ -27,7 +27,7 @@
 Fix the keyring configurations by appending `LXDE`.
 
 1. Edit files `/etc/xdg/autostart/gnome-keyring-*.desktop`
-2. Edit `OnlyShowIn=GNOME;Unity;` append `LXDE`
+2. Edit `OnlyShowIn=GNOME;Unity;` append `LXDE;`
 3. `sudo reboot` and make sure the daemon runs `ps aux | grep keyring` 
 
 ## LXTerminal
@@ -38,7 +38,3 @@ Fix the keyring configurations by appending `LXDE`.
     2. Change `Exec=lxterminal` to `Exec=lxterminal --geometry=155x50`.
     3. Must reboot to see the effect.
 3. Add `source /etc/profile` to `~/.bashrc`
-
-## Chromium
-
-1. `sudo apt-get install chromium`
