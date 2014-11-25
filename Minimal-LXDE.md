@@ -13,7 +13,7 @@
 
 ## Minimal LXDE
 
-`sudo apt-get install lxde-core`
+`sudo apt-get install lxde-core lxtask`
 
 1. Install LXDE (https://wiki.archlinux.org/index.php/LXDE)
     1. On the login screen, Ctrl-Alt-F1 to open `tty1`.
