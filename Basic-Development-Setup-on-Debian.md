@@ -24,7 +24,6 @@ From Ubuntu documentation, "This DKMS (Dynamic Kernel Module Support) package pr
 
 Edit `/etc/vim/vimrc` and enable or add the following lines:
 
-    ```
     syntax on
     set background=dark
     filetype plugin indent on
@@ -38,16 +37,18 @@ Edit `/etc/vim/vimrc` and enable or add the following lines:
     set mouse=a
     set number
     set ruler
-    ```
+
 Note this set up the global configuration for vim. To configure for the current user, edit `~/.vimrc`.
 
 ## curl
 
-1. `sudo apt-get install curl`
+`sudo apt-get install curl`
 
 ## csvtool
 
-1. `sudo apt-get install csvtool`. Handy command line tool for handling CSV files based on OCaml.
+`sudo apt-get install csvtool`
+
+Handy command line tool for handling CSV files based on OCaml.
 
 ## git
 
