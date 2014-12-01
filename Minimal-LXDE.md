@@ -41,6 +41,4 @@ Fix the keyring configurations by appending `LXDE`.
     2. Change `Exec=lxterminal` to `Exec=lxterminal --geometry=155x50`.
     3. Must reboot to see the effect.
 3. Environment
-
-LXTerminal is a _non-login_ shell. The start-up script is `~/.bashrc`, not `~/.bash_profile`.
-
+LXTerminal is a _non-login_ shell. The start-up script is `~/.bashrc`, not `~/.bash_profile`. The `PATH` variable should be modified in `.bashrc` (see the [Java](java) page for details).
