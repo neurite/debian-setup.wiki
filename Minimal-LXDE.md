@@ -45,12 +45,12 @@ LXTerminal is a _non-login_ shell. The start-up script is `~/.bashrc`, not `~/.b
 
 ```
     if [ -r ~/.profile ]; then
-        \. ~/.profile;
+        . ~/.profile;
     fi
     
-    \# More ~/.bash_profile script
+    # More ~/.bash_profile script
     
     if [ -r ~/.bashrc ]; then
-        \. ~/.bashrc;
+        . ~/.bashrc;
     fi
 ```
