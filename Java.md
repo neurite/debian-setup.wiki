@@ -58,24 +58,24 @@ Add the following to `~/.bashrc`:
     export ANT_HOME="$HOME/Applications/apache-ant-1.9.4"
     export PATH="$ANT_HOME/bin:$PATH"
     
-    export MAVEN_HOME="$HOME/Applications/apache-maven-3.2.1"
+    export MAVEN_HOME="$HOME/Applications/apache-maven-3.2.3"
     export PATH="$MAVEN_HOME/bin:$PATH"
     
-    export GRADLE_HOME="$HOME/Applications/gradle-1.12"
+    export GRADLE_HOME="$HOME/Applications/gradle-2.2.1"
     export PATH="$GRADLE_HOME/bin:$PATH"
     
-    export SCALA_HOME="$HOME/Applications/scala-2.11.0"
+    export SCALA_HOME="$HOME/Applications/scala-2.11.4"
     export PATH="$SCALA_HOME/bin:$PATH"
     
-    export SBT_HOME="$HOME/Applications/sbt-0.13.2"
+    export SBT_HOME="$HOME/Applications/sbt-0.13.7"
     export PATH="$SBT_HOME/bin:$PATH"
     
-    export PLAY_HOME="$HOME/Applications/play-2.2.3"
+    export PLAY_HOME="$HOME/Applications/play-2.2.6"
     export PATH="$PLAY_HOME:$PATH"
 
 ## Eclipse
 
-1. Download Eclipse Standard Edition, save it to `~/Packages`, unpack it in `~/Apps`.
+1. Download Eclipse Standard Edition, save it to `~/Packages`, unpack it in `~/Applications`.
 2. The unpacked Eclipse is in folder `eclipse`. I like to `mv` it to the full name of that of the downloaded package (e.g. eclipse-standard-kepler-SR2). This allows me to track the version of the eclipse. This also allows multiple Eclipse to coexist.
 3. `vim [eclipse-folder]\eclipse.ini`, add:
 
@@ -85,7 +85,7 @@ Add the following to `~/.bashrc`:
     -Xms1024m
     -Xmx4096m
     ```
-   On a Mac, this is located at `Eclipse.app/Contents/MacOS/eclipse.ini`.
+   Note, on a Mac, this is located at `Eclipse.app/Contents/MacOS/eclipse.ini`.
 
 4. Add the file `~/.local/share/applications/eclipse.desktop`. This should add the Eclipse apps to the desktop menu.
 
@@ -93,8 +93,8 @@ Add the following to `~/.bashrc`:
     [Desktop Entry]
     Name=Eclipse Java
     Comment=Java IDE
-    Exec=/home/<usr>/Apps/eclipse-standard-kepler-SR2/eclipse
-    Icon=/home/<usr>/Apps/eclipse-standard-kepler-SR2/icon.xpm
+    Exec=/home/<usr>/Applications/eclipse-standard-kepler-SR2/eclipse
+    Icon=/home/<usr>/Applications/eclipse-standard-kepler-SR2/icon.xpm
     Terminal=false
     Type=Application
     Categories=Development;Programming;IDE;
