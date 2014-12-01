@@ -7,5 +7,7 @@
 
 ## Vagrant
 
+`sudo dpkg -i Packages/vagrant_1.6.3_x86_64.deb`
+
 * Download the Debian package from the Vagrant website.
-* `sudo dpkg -i Packages/vagrant_1.6.3_x86_64.deb`.
+* `sudo dpkg -i Packages/vagrant_1.6.3_x86_64.deb`. Note the same command also upgrades the vagrant package.
