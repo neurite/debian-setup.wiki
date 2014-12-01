@@ -40,4 +40,7 @@ Fix the keyring configurations by appending `LXDE`.
     1. `sudo vi /usr/share/applications/lxterminal.desktop`.
     2. Change `Exec=lxterminal` to `Exec=lxterminal --geometry=155x50`.
     3. Must reboot to see the effect.
-3. Add `source /etc/profile` to `~/.bashrc`
+3. Environment
+
+LXTerminal is a _non-login_ shell. The start-up script is `~/.bashrc`, not `~/.bash_profile`.
+
