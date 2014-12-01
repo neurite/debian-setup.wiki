@@ -43,6 +43,7 @@ Fix the keyring configurations by appending `LXDE`.
 3. Environment
 LXTerminal is a _non-login_ shell. The start-up script is `~/.bashrc`, not `~/.bash_profile`. The `PATH` variable should be modified in `~/.bashrc` (see the [Java](java) page for details). However, to be consistent with the login shells, include `~/.bashrc` in `~/.bash_profile`.  Here is how `~/.bash_profile` looks like:
 
+```
     if [ -r ~/.profile ]; then
         \. ~/.profile;
     fi
@@ -52,3 +53,4 @@ LXTerminal is a _non-login_ shell. The start-up script is `~/.bashrc`, not `~/.b
     if [ -r ~/.bashrc ]; then
         \. ~/.bashrc;
     fi
+```
