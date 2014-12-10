@@ -8,6 +8,7 @@
 ## Vagrant
 
 `sudo apt-get install nfs-kernel-server nfs-common`
+
 `sudo dpkg -i Packages/vagrant_1.6.3_x86_64.deb`
 
 * Download the Debian package from the Vagrant website.
