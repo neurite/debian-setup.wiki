@@ -9,8 +9,8 @@
 
 `sudo apt-get install nfs-kernel-server nfs-common`
 
-`sudo dpkg -i Packages/vagrant_1.6.3_x86_64.deb`
+`sudo dpkg -i path/to/the/vagrant/deb/file`
 
 * Download the Debian package from the Vagrant website.
-* `sudo dpkg -i Packages/vagrant_1.6.3_x86_64.deb`. Note the same command also upgrades the vagrant package.
+* `sudo dpkg -i path/to/the/vagrant/deb/file`. Note the same command also upgrades the vagrant package.
 * If using NFS to share folders between host and client, the host needs to have the NFS server runing. Install the NFS server, `sudo apt-get install nfs-kernel-server nfs-common`.
