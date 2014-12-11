@@ -4,13 +4,13 @@
 
 DKMS is recommended for VirtualBox. "Ubuntu/Debian users might want to install the dkms package to ensure that the VirtualBox host kernel modules (vboxdrv, vboxnetflt and vboxnetadp) are properly updated if the linux kernel version changes during the next apt-get upgrade." It should have already been installed (also needed for installing the NVIDIA drivers).
 
-### Evince
+### Evince (optional)
 
 Basically needs to install a PDF viewer as required by the VirtualBox package sourced from virtualbox.org. By default, installing VirtualBox will pull in Zathura, which is not as stable as Evince. Run `sudo apt-get install evince` to install Evince. Another light-weight option is `xpdf`, which installs the same number of new packages as Evince.
 
 Note that if VirtualBox is installed from Debian, a PDF viewer is not needed.
 
-## VirtualBox Installation
+## VirtualBox
 
 `sudo apt-get -t wheezy-backports install virtualbox`
 
@@ -27,3 +27,13 @@ Or for the newest VirtualBox package, install it from virtualbox.org. Here are s
 7. Customize VirtualBox
     1. `mkdir ~/VirtualBoxVMs`
     2. Start VirtualBox. File -> Preferences -> General. Set the Default Machine Folder to `/home/<user>/VirtualBoxVMs`.
+
+## Vagrant
+
+`sudo apt-get install nfs-kernel-server nfs-common`
+
+`sudo dpkg -i path/to/the/vagrant/deb/file`
+
+* Download the Debian package from the Vagrant website.
+* `sudo dpkg -i path/to/the/vagrant/deb/file`. Note the same command also upgrades the vagrant package.
+* If using NFS to share folders between host and client, the host needs to have the NFS server runing. Install the NFS server, `sudo apt-get install nfs-kernel-server nfs-common`.
