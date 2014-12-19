@@ -30,10 +30,10 @@ Or for the newest VirtualBox package, install it from virtualbox.org. Here are s
 
 ## Vagrant
 
-`sudo apt-get install nfs-kernel-server nfs-common`
-
 `sudo dpkg -i path/to/the/vagrant/deb/file`
 
-* Download the Debian package from the Vagrant website.
-* `sudo dpkg -i path/to/the/vagrant/deb/file`. Note **the same command also upgrades the vagrant package**.
-* If using NFS to share folders between host and client, the host needs to have the NFS server runing. Install the NFS server, `sudo apt-get install nfs-kernel-server nfs-common`.
+`sudo apt-get install nfs-kernel-server nfs-common`
+
+1. [Download](https://www.google.com/?#q=vagrant+download) the Debian package from the Vagrant website.
+2. `sudo dpkg -i path/to/the/vagrant/deb/file`. Note **the same command also upgrades the vagrant package**.
+3. If using NFS to share folders between host and client, the host needs to have the NFS server runing. Install the NFS server, `sudo apt-get install nfs-kernel-server nfs-common`.
