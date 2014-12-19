@@ -35,7 +35,7 @@ Fix the keyring configurations by appending `LXDE`.
 1. LXTerminal preference on a 24" 1920 X 1200 monitor:
     * Droid Sans Mono 15
     * Background #000000, foreground #009900
-    * Hide menu bar, hide scroll bar (they can be enabled again by editing `~/.config/lxterminal/lxterminal.conf`)
+    * Hide menu bar, hide scroll bar. They can be enabled again by editing `~/.config/lxterminal/lxterminal.conf`.
 2. LXTerminal start-up size
     1. `sudo vi /usr/share/applications/lxterminal.desktop`.
     2. Change `Exec=lxterminal` to `Exec=lxterminal --geometry=155x50`.
