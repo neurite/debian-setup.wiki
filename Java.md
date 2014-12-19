@@ -48,7 +48,7 @@ Install the following Java apps following the above steps:
 
 ## bash Environment
 
-https://wiki.debian.org/EnvironmentVariables. But LXDE (or LighDM?) does not source `/etc/profile` or `~/.profile`. Let's edit `~/.bashrc`.
+https://wiki.debian.org/EnvironmentVariables.
 
 Add the following to `~/.bashrc`:
 
