@@ -6,9 +6,9 @@ DKMS is recommended for VirtualBox. "Ubuntu/Debian users might want to install t
 
 ### Evince (optional)
 
-Basically needs to install a PDF viewer as required by the VirtualBox package sourced from virtualbox.org. By default, installing VirtualBox will pull in Zathura, which is not as stable as Evince. Run `sudo apt-get install evince` to install Evince. Another light-weight option is `xpdf`, which installs the same number of new packages as Evince.
-
 Note that if VirtualBox is installed from Debian, a PDF viewer is not needed.
+
+Basically needs to install a PDF viewer as required by the VirtualBox package sourced from virtualbox.org. By default, installing VirtualBox will pull in Zathura, which is not as stable as Evince. Run `sudo apt-get install evince` to install Evince. Another light-weight option is `xpdf`, which installs the same number of new packages as Evince.
 
 ## VirtualBox
 
