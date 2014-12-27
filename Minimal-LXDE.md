@@ -30,7 +30,7 @@ Fix the keyring configurations by appending `LXDE`.
 2. Edit `OnlyShowIn=GNOME;Unity;` append `LXDE;`
 3. `sudo reboot` and make sure the daemon runs `ps aux | grep keyring`
 
-More work is needed to make gnome keyring work with git. See the git section of [Basic Development Setup on Debian].
+More work is needed to make gnome keyring work with git. See the git section of [[Basic Development Setup on Debian]].
 
 ## LXTerminal
 
