@@ -58,7 +58,7 @@ Add the following to `~/.bashrc`:
     export ANT_HOME="${HOME}/Applications/apache-ant-1.9.4"
     export PATH="${ANT_HOME}/bin:${PATH}"
     
-    export MAVEN_HOME="${HOME/}Applications/apache-maven-3.2.3"
+    export MAVEN_HOME="${HOME}/Applications/apache-maven-3.2.3"
     export PATH="${MAVEN_HOME}/bin:${PATH}"
     
     export GRADLE_HOME="${HOME}/Applications/gradle-2.2.1"
