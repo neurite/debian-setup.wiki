@@ -65,6 +65,11 @@ Git global configuration:
 
 Git credential helper based on gnome keyring
 
+1. `sudo apt-get -t wheezy-backports install libgnome-keyring-dev`
+2. `cd /usr/share/doc/git/contrib/credential/gnome-keyring/`
+3. `sudo make`
+4. `git config --global credential.helper /usr/share/git/credential/gnome-keyring/git-credential-gnome-keyring`
+
 ## The Workspace
 
 1. Remember that we already have a partition mounted at `/workspace`.
