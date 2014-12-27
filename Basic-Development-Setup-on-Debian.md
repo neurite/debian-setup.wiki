@@ -80,7 +80,7 @@ Git credential helper based on gnome keyring:
 3. Link it in the home directory
     * `cd ~`
     * `ln -s /workspace/<usr>/ Workspace`
-4. Create a hidden directory for per-project credentials, passwords, secrets
+4. Create a hidden directory for per-project credentials, passwords, secrets. They will be stored in `~/.workspace/<project>`. This directory is usually shared with the Vagrant box for the project
     * `cd ~`
     * `mkdir .workspace`
     * `chmod 500 .workspace`
