@@ -52,6 +52,7 @@ https://wiki.debian.org/EnvironmentVariables.
 
 Add the following to `~/.bashrc`:
 
+    ```bash
     export JAVA_HOME="/usr/lib/jvm/java-7-openjdk-amd64"
     export PATH="${JAVA_HOME}/bin:${PATH}"
     
@@ -72,6 +73,7 @@ Add the following to `~/.bashrc`:
     
     export PLAY_HOME="${HOME}/Applications/play-2.2.6"
     export PATH="${PLAY_HOME}:${PATH}"
+    ```
 
 ## Eclipse
 
