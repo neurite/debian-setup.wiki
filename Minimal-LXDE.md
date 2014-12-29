@@ -46,14 +46,14 @@ More work is needed to make gnome keyring work with git. See the git section of 
 3. Environment
     * LXTerminal is a _non-login_ shell. The start-up script is `~/.bashrc`, not `~/.bash_profile`. For example, the `PATH` variable should be modified in `~/.bashrc` (see the [Java](java) page for details). However, to be consistent with the login shells, include `~/.bashrc` in `~/.bash_profile`.  There is also `~/.profile`, which is for the generic shell `sh` (`bash` is a specific implementation of `sh`).  Also include `~/.profile` in `~/.bash_profile`.  Here is how `~/.bash_profile` looks like:
 
-    ```
-    if [ -r ~/.profile ]; then
-        . ~/.profile;
-    fi
-    
-    # More ~/.bash_profile script
-    
-    if [ -r ~/.bashrc ]; then
-        . ~/.bashrc;
-    fi
-    ```
+```bash
+if [ -r ~/.profile ]; then
+    . ~/.profile;
+fi
+
+# More ~/.bash_profile script
+
+if [ -r ~/.bashrc ]; then
+    . ~/.bashrc;
+fi
+```
