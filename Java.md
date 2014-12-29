@@ -5,14 +5,14 @@ https://wiki.debian.org/Java
 * `apt-cache search --names-only 'java.*runtime'` lists Java runtime packages.
 * `apt-cache search --names-only 'jdk'` lists the JDKs:
 
-    ```
-    openjdk-6-jdk
-    openjdk-6-source
-    openjdk-6-doc
-    openjdk-7-jdk
-    openjdk-7-source
-    openjdk-7-doc
-    ```
+```
+openjdk-6-jdk
+openjdk-6-source
+openjdk-6-doc
+openjdk-7-jdk
+openjdk-7-source
+openjdk-7-doc
+```
 
 1. `sudo apt-get -t wheezy-backports install openjdk-7-jdk`
     1. `which java`
@@ -53,26 +53,26 @@ https://wiki.debian.org/EnvironmentVariables.
 Add the following to `~/.bashrc`:
 
 ```bash
-    export JAVA_HOME="/usr/lib/jvm/java-7-openjdk-amd64"
-    export PATH="${JAVA_HOME}/bin:${PATH}"
-    
-    export ANT_HOME="${HOME}/Applications/apache-ant-1.9.4"
-    export PATH="${ANT_HOME}/bin:${PATH}"
-    
-    export MAVEN_HOME="${HOME}/Applications/apache-maven-3.2.3"
-    export PATH="${MAVEN_HOME}/bin:${PATH}"
-    
-    export GRADLE_HOME="${HOME}/Applications/gradle-2.2.1"
-    export PATH="${GRADLE_HOME}/bin:${PATH}"
-    
-    export SCALA_HOME="${HOME}/Applications/scala-2.11.4"
-    export PATH="${SCALA_HOME}/bin:${PATH}"
-    
-    export SBT_HOME="${HOME}/Applications/sbt-0.13.7"
-    export PATH="${SBT_HOME}/bin:${PATH}"
-    
-    export PLAY_HOME="${HOME}/Applications/play-2.2.6"
-    export PATH="${PLAY_HOME}:${PATH}"
+export JAVA_HOME="/usr/lib/jvm/java-7-openjdk-amd64"
+export PATH="${JAVA_HOME}/bin:${PATH}"
+
+export ANT_HOME="${HOME}/Applications/apache-ant-1.9.4"
+export PATH="${ANT_HOME}/bin:${PATH}"
+
+export MAVEN_HOME="${HOME}/Applications/apache-maven-3.2.3"
+export PATH="${MAVEN_HOME}/bin:${PATH}"
+
+export GRADLE_HOME="${HOME}/Applications/gradle-2.2.1"
+export PATH="${GRADLE_HOME}/bin:${PATH}"
+
+export SCALA_HOME="${HOME}/Applications/scala-2.11.4"
+export PATH="${SCALA_HOME}/bin:${PATH}"
+
+export SBT_HOME="${HOME}/Applications/sbt-0.13.7"
+export PATH="${SBT_HOME}/bin:${PATH}"
+
+export PLAY_HOME="${HOME}/Applications/play-2.2.6"
+export PATH="${PLAY_HOME}:${PATH}"
 ```
 
 ## Eclipse
