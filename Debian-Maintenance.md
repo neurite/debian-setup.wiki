@@ -10,7 +10,7 @@
 
 * `apt-get dist-upgrade`
 
-> dist-upgrade in addition to performing the function of upgrade, also intelligently handles changing dependencies with new versions of packages; apt-get has a "smart" conflict resolution system, and it will attempt to upgrade the most important packages at the expense of less important ones if necessary. The dist-upgrade command may therefore remove some packages. 
+> dist-upgrade in addition to performing the function of upgrade, also intelligently handles changing dependencies with new versions of packages; apt-get has a "smart" conflict resolution system, and it will attempt to upgrade the most important packages at the expense of less important ones if necessary. The dist-upgrade command may therefore remove some packages. Note when `upgrade` fails (when seeing packages been kept back), can try `dist-upgrade`.
 
 * `apt-get autoremove` \*
 
