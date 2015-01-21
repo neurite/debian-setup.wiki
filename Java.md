@@ -86,7 +86,9 @@ Remember to source `~/.bashrc` in `~/.bash_profile` if you haven't done so alrea
 ## Eclipse
 
 1. Download Eclipse Standard Edition, save it to `~/Packages`, unpack it in `~/Applications`.
-2. The unpacked Eclipse is in folder `eclipse`. Rename it to the full name of that of the downloaded package (e.g. eclipse-standard-kepler-SR2) so that a) we can track the version of the eclipse and b) This multiple distributions of Eclipse can coexist.
+
+2. The unpacked Eclipse is in folder `eclipse`. Rename it to the full name of that of the downloaded package, e.g. eclipse-standard-kepler-SR2, so that a) we can track the version of Eclipse and b) multiple distributions of Eclipse can coexist.
+
 3. `vim [eclipse-folder]\eclipse.ini`, add:
 
     ```
@@ -95,9 +97,10 @@ Remember to source `~/.bashrc` in `~/.bash_profile` if you haven't done so alrea
     -Xms1024m
     -Xmx4096m
     ```
-   Note, on a Mac, this is located at `Eclipse.app/Contents/MacOS/eclipse.ini`.
 
-4. Add the file `~/.local/share/applications/eclipse.desktop`. This should add the Eclipse apps to the desktop menu.
+Note, on a Mac, this is located at `Eclipse.app/Contents/MacOS/eclipse.ini`.
+
+4. Add the file `~/.local/share/applications/eclipse.desktop`. This should add the Eclipse app to the desktop menu.
 
     ```
     [Desktop Entry]
@@ -111,9 +114,9 @@ Remember to source `~/.bashrc` in `~/.bash_profile` if you haven't done so alrea
     StartupNotify=true
     ```
 
-5. Note we can install multiple copies of Eclipse. Just make a copy of the Eclipse folder at step 2 and give it a different configuration at step 4.
+5. Note we can install multiple distributions of Eclipse. We can even customize the same distribution of Eclipse and keep the customized copies for different purposes. For example, make a copy of the Eclipse folder at step 2 and give it a different configuration at step 4.
 
-6. Install the Gradle plugin
+6. Install the Gradle plugin (optional if you prefer the Gradle command-line)
     * [Eclipse Integration Gradle at GitHub](https://github.com/spring-projects/eclipse-integration-gradle/)
     * Eclipse update site: http://dist.springsource.com/release/TOOLS/gradle
     * Install only `Gradle IDE`
@@ -122,7 +125,7 @@ Remember to source `~/.bashrc` in `~/.bash_profile` if you haven't done so alrea
         2. Change Gradle User Home to the user's home (e.g. /home/<usr>).
         3. Change Java Home to that of the Workspace JRE
 
-7. Install the Scala plugin
+7. Install the Scala plugin (alternatively there is a customized distribution of Eclipse for Scala)
     * Eclipse update site: `http://download.scala-ide.org/sdk/helium/e38/scala211/stable/site`
     * Installed the following
         * Scala IDE for Eclipse
