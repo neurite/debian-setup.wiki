@@ -5,7 +5,7 @@ https://wiki.debian.org/Java
 * `apt-cache search --names-only 'java.*runtime'` lists Java runtime packages.
 * `apt-cache search --names-only 'jdk'` lists the JDKs:
 
-```
+```bash
 openjdk-6-jdk
 openjdk-6-source
 openjdk-6-doc
@@ -48,8 +48,6 @@ Install the following Java apps following the above steps:
 
 ## bash Environment
 
-https://wiki.debian.org/EnvironmentVariables.
-
 Add the following to `~/.bashrc`:
 
 ```bash
@@ -75,9 +73,10 @@ export PLAY_HOME="${HOME}/Applications/play-2.2.6"
 export PATH="${PLAY_HOME}:${PATH}"
 ```
 
-Remember to source `~/.bashrc` in `~/.bash_profile` if you haven't done so already:
+Remember to source `~/.bashrc` in `~/.bash_profile` if you haven't done so already (see 
+https://wiki.debian.org/EnvironmentVariables):
 
-```
+```bash
     if [ -r ~/.bashrc ]; then
         . ~/.bashrc;
     fi
@@ -91,7 +90,7 @@ Remember to source `~/.bashrc` in `~/.bash_profile` if you haven't done so alrea
 
 3. `vim [eclipse-folder]\eclipse.ini`, add:
 
-    ```
+    ```bash
     -XX:MaxPermSize=512m
     -Xss1m
     -Xms1024m
@@ -102,7 +101,7 @@ Remember to source `~/.bashrc` in `~/.bash_profile` if you haven't done so alrea
 
 4. Add the file `~/.local/share/applications/eclipse.desktop`. This should add the Eclipse app to the desktop menu.
 
-    ```
+    ```bash
     [Desktop Entry]
     Name=Eclipse Java
     Comment=Java IDE
