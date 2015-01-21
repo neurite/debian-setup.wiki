@@ -59,13 +59,13 @@ export PATH="${JAVA_HOME}/bin:${PATH}"
 export ANT_HOME="${HOME}/Applications/apache-ant-1.9.4"
 export PATH="${ANT_HOME}/bin:${PATH}"
 
-export MAVEN_HOME="${HOME}/Applications/apache-maven-3.2.3"
+export MAVEN_HOME="${HOME}/Applications/apache-maven-3.2.5"
 export PATH="${MAVEN_HOME}/bin:${PATH}"
 
 export GRADLE_HOME="${HOME}/Applications/gradle-2.2.1"
 export PATH="${GRADLE_HOME}/bin:${PATH}"
 
-export SCALA_HOME="${HOME}/Applications/scala-2.11.4"
+export SCALA_HOME="${HOME}/Applications/scala-2.11.5"
 export PATH="${SCALA_HOME}/bin:${PATH}"
 
 export SBT_HOME="${HOME}/Applications/sbt-0.13.7"
@@ -73,6 +73,14 @@ export PATH="${SBT_HOME}/bin:${PATH}"
 
 export PLAY_HOME="${HOME}/Applications/play-2.2.6"
 export PATH="${PLAY_HOME}:${PATH}"
+```
+
+Remember to source `~/.bashrc` in `~/.bash_profile` if you haven't done so already:
+
+```
+    if [ -r ~/.bashrc ]; then
+        . ~/.bashrc;
+    fi
 ```
 
 ## Eclipse
