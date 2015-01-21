@@ -5,7 +5,7 @@ https://wiki.debian.org/Java
 * `apt-cache search --names-only 'java.*runtime'` lists Java runtime packages.
 * `apt-cache search --names-only 'jdk'` lists the JDKs:
 
-```bash
+```
 openjdk-6-jdk
 openjdk-6-source
 openjdk-6-doc
@@ -90,7 +90,7 @@ https://wiki.debian.org/EnvironmentVariables):
 
 3. `vim [eclipse-folder]\eclipse.ini`, add:
 
-    ```bash
+    ```
     -XX:MaxPermSize=512m
     -Xss1m
     -Xms1024m
@@ -101,7 +101,7 @@ https://wiki.debian.org/EnvironmentVariables):
 
 4. Add the file `~/.local/share/applications/eclipse.desktop`. This should add the Eclipse app to the desktop menu.
 
-    ```bash
+    ```
     [Desktop Entry]
     Name=Eclipse Java
     Comment=Java IDE
