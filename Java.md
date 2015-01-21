@@ -86,7 +86,7 @@ Remember to source `~/.bashrc` in `~/.bash_profile` if you haven't done so alrea
 ## Eclipse
 
 1. Download Eclipse Standard Edition, save it to `~/Packages`, unpack it in `~/Applications`.
-2. The unpacked Eclipse is in folder `eclipse`. I like to `mv` it to the full name of that of the downloaded package (e.g. eclipse-standard-kepler-SR2). This allows me to track the version of the eclipse. This also allows multiple Eclipse to coexist.
+2. The unpacked Eclipse is in folder `eclipse`. Rename it to the full name of that of the downloaded package (e.g. eclipse-standard-kepler-SR2) so that a) we can track the version of the eclipse and b) This multiple distributions of Eclipse can coexist.
 3. `vim [eclipse-folder]\eclipse.ini`, add:
 
     ```
