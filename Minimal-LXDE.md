@@ -44,7 +44,7 @@ More work is needed to make gnome keyring work with git. See the git section of 
     3. Change `TryExec=lxterminal` to `TryExec=lxterminal --geometry=155x50`.
     3. Must reboot the computer to see the effect.
 3. Environment
-    * LXTerminal is a _non-login_ shell. The start-up script is `~/.bashrc`, not `~/.bash_profile`. For example, the `PATH` variable should be modified in `~/.bashrc` (see the [Java](java) page for details). However, to be consistent with the login shells, include `~/.bashrc` in `~/.bash_profile`.  There is also `~/.profile`, which is for the generic shell `sh` (`bash` is a specific implementation of `sh`).  Also include `~/.profile` in `~/.bash_profile`.  Here is how `~/.bash_profile` looks like:
+    * LXTerminal is a _non-login_ shell. The start-up script is `~/.bashrc`, not `~/.bash_profile`. For example, the `PATH` variable should be modified in `~/.bashrc` (see the [Java](java) page for examples). However, to be consistent with the login shells, include `~/.bashrc` in `~/.bash_profile`.  There is also `~/.profile`, which is for the generic shell `sh` (`bash` is a specific implementation of `sh`).  Also include `~/.profile` in `~/.bash_profile`.  Here is how `~/.bash_profile` looks like:
 
 ```bash
     if [ -r ~/.profile ]; then
