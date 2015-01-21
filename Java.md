@@ -59,6 +59,9 @@ export PATH="${ANT_HOME}/bin:${PATH}"
 export MAVEN_HOME="${HOME}/Applications/apache-maven-3.2.5"
 export PATH="${MAVEN_HOME}/bin:${PATH}"
 
+export GROOVY_HOME="{HOME}/Applications/groovy-2.4.0"
+export PATH="${GROOVY_HOME}/bin:${PATH}"
+
 export GRADLE_HOME="${HOME}/Applications/gradle-2.2.1"
 export PATH="${GRADLE_HOME}/bin:${PATH}"
 
