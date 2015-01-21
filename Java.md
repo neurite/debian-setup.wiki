@@ -98,7 +98,7 @@ Remember to source `~/.bashrc` in `~/.bash_profile` if you haven't done so alrea
     -Xmx4096m
     ```
 
-Note, on a Mac, this is located at `Eclipse.app/Contents/MacOS/eclipse.ini`.
+    Note, on a Mac, this is located at `Eclipse.app/Contents/MacOS/eclipse.ini`.
 
 4. Add the file `~/.local/share/applications/eclipse.desktop`. This should add the Eclipse app to the desktop menu.
 
