@@ -63,7 +63,7 @@ Git global configuration:
     git config --global core.editor vim
     git config --global merge.tool vimdiff
 
-Git credential helper based on gnome keyring:
+_Git credential helper based on gnome keyring_:
 
 1. `sudo apt-get -t wheezy-backports install libgnome-keyring-dev`
 2. `cd /usr/share/doc/git/contrib/credential/gnome-keyring/`
