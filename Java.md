@@ -115,7 +115,29 @@ https://wiki.debian.org/EnvironmentVariables):
     StartupNotify=true
     ```
 
-5. Note we can install multiple distributions of Eclipse. We can even customize the same distribution of Eclipse and keep the customized copies for different purposes. For example, make a copy of the Eclipse folder at step 2 and give it a different configuration at step 4.
+5. Note we can install multiple distributions of Eclipse. We can even customize the same distribution of Eclipse and keep the customized copies for different purposes. For example, make a copy of the Eclipse folder at step 2 and give it a different configuration at step 4. This is how I keep two Eclipse, one for Java, one for Scala.
+
+    ```
+    [Desktop Entry]
+    Name=Eclipse Java
+    Comment=Java IDE
+    Exec=/home/<usr>/Applications/eclipse-standard-kepler-SR2/eclipse
+    Icon=/home/<usr>/Applications/eclipse-standard-kepler-SR2/icon.xpm
+    Terminal=false
+    Type=Application
+    Categories=Development;Programming;IDE;
+    StartupNotify=true
+    
+    [Desktop Entry]
+    Name=Eclipse Scala
+    Comment=Scala IDE
+    Exec=/home/<usr>/Applications/eclipse-scala-SDK-4.0.0-vfinal-2.11/eclipse
+    Icon=/home/<usr>/Applications/eclipse-scala-SDK-4.0.0-vfinal-2.11/icon.xpm
+    Terminal=false
+    Type=Application
+    Categories=Development;Programming;IDE;
+    StartupNotify=true
+    ```
 
 6. Install the Gradle plugin (optional if you prefer the Gradle command-line)
     * [Eclipse Integration Gradle at GitHub](https://github.com/spring-projects/eclipse-integration-gradle/)
