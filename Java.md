@@ -101,7 +101,7 @@ https://wiki.debian.org/EnvironmentVariables):
 
     Note, on a Mac, this is located at `Eclipse.app/Contents/MacOS/eclipse.ini`.
 
-4. Add the file `~/.local/share/applications/eclipse.desktop`. This should add the Eclipse app to the desktop menu.
+4. Add the file `~/.local/share/applications/eclipse-java.desktop`. This should add the Eclipse app to the desktop menu.
 
     ```
     [Desktop Entry]
@@ -115,19 +115,9 @@ https://wiki.debian.org/EnvironmentVariables):
     StartupNotify=true
     ```
 
-5. Note we can install multiple distributions of Eclipse. We can even customize the same distribution of Eclipse and keep the customized copies for different purposes. For example, make a copy of the Eclipse folder at step 2 and give it a different configuration at step 4. This is how I keep two Eclipse, one for Java, one for Scala.
+5. Note we can install multiple distributions of Eclipse. We can even customize the same distribution of Eclipse and keep the customized copies for different purposes. For example, make a copy of the Eclipse folder at step 2 and give it a different configuration at step 4. This is how I keep two Eclipse, one for Java, one for Scala. Here is the Eclipse Scala desktop entry file (`~/.local/share/applications/eclipse-scala.desktop`):
 
     ```
-    [Desktop Entry]
-    Name=Eclipse Java
-    Comment=Java IDE
-    Exec=/home/<usr>/Applications/eclipse-standard-kepler-SR2/eclipse
-    Icon=/home/<usr>/Applications/eclipse-standard-kepler-SR2/icon.xpm
-    Terminal=false
-    Type=Application
-    Categories=Development;Programming;IDE;
-    StartupNotify=true
-    
     [Desktop Entry]
     Name=Eclipse Scala
     Comment=Scala IDE
