@@ -51,28 +51,28 @@ Add the following to `~/.bashrc`:
 
 ```bash
 export JAVA_HOME="/usr/lib/jvm/java-7-openjdk-amd64"
-export PATH="${JAVA_HOME}/bin:${PATH}"
+PATH="${JAVA_HOME}/bin:${PATH}"
 
 export ANT_HOME="${HOME}/Applications/apache-ant-1.9.4"
-export PATH="${ANT_HOME}/bin:${PATH}"
+PATH="${ANT_HOME}/bin:${PATH}"
 
 export MAVEN_HOME="${HOME}/Applications/apache-maven-3.2.5"
-export PATH="${MAVEN_HOME}/bin:${PATH}"
+PATH="${MAVEN_HOME}/bin:${PATH}"
 
 export GROOVY_HOME="{HOME}/Applications/groovy-2.4.0"
-export PATH="${GROOVY_HOME}/bin:${PATH}"
+PATH="${GROOVY_HOME}/bin:${PATH}"
 
 export GRADLE_HOME="${HOME}/Applications/gradle-2.2.1"
-export PATH="${GRADLE_HOME}/bin:${PATH}"
+PATH="${GRADLE_HOME}/bin:${PATH}"
 
 export SCALA_HOME="${HOME}/Applications/scala-2.11.5"
-export PATH="${SCALA_HOME}/bin:${PATH}"
+PATH="${SCALA_HOME}/bin:${PATH}"
 
 export SBT_HOME="${HOME}/Applications/sbt-0.13.7"
-export PATH="${SBT_HOME}/bin:${PATH}"
+PATH="${SBT_HOME}/bin:${PATH}"
 
 export PLAY_HOME="${HOME}/Applications/play-2.2.6"
-export PATH="${PLAY_HOME}:${PATH}"
+PATH="${PLAY_HOME}:${PATH}"
 ```
 
 Remember to source `~/.bashrc` in `~/.bash_profile` if you haven't done so already (see 
