@@ -99,6 +99,13 @@ https://wiki.debian.org/EnvironmentVariables):
     -Xmx4096m
     ```
 
+    Note, for Luna SR2 on Debian, also add the following lines in `eclipse.ini` before `launcher.appendVmargs`
+
+    ```
+    --launcher.GTK_version
+    2
+    ```
+
     Note, on a Mac, this is located at `Eclipse.app/Contents/MacOS/eclipse.ini`.
 
 4. Add the file `~/.local/share/applications/eclipse-java.desktop`. This should add the Eclipse app to the desktop menu.
