@@ -62,10 +62,10 @@ PATH="${MAVEN_HOME}/bin:${PATH}"
 export GROOVY_HOME="{HOME}/Applications/groovy-2.4.0"
 PATH="${GROOVY_HOME}/bin:${PATH}"
 
-export GRADLE_HOME="${HOME}/Applications/gradle-2.2.1"
+export GRADLE_HOME="${HOME}/Applications/gradle-2.3"
 PATH="${GRADLE_HOME}/bin:${PATH}"
 
-export SCALA_HOME="${HOME}/Applications/scala-2.11.5"
+export SCALA_HOME="${HOME}/Applications/scala-2.11.6"
 PATH="${SCALA_HOME}/bin:${PATH}"
 
 export SBT_HOME="${HOME}/Applications/sbt-0.13.7"
