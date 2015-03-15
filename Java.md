@@ -155,5 +155,5 @@ https://wiki.debian.org/EnvironmentVariables):
 
 8. Customization
     * Font: Window -> Preferences -> General > Appearance -> Colors and Fonts -> Basic -> Text Font. Choose `Droid Sans Mono`.
-    * If `Droid Sans Mono` is chosen as above, bold fonts mess up the spacing. Window -> Preferences -> Java -> Editor -> Syntax Coloring, uncheck all the bold fonts.
+    * If `Droid Sans Mono` is chosen as above, bold fonts can mess up the spacing. Window -> Preferences -> Java -> Editor -> Syntax Coloring, uncheck all the bold fonts.
     * Spaces-Only: Window -> Preferences -> Java -> Code Style -> Formatter.
