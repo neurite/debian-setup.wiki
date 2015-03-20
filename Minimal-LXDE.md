@@ -17,7 +17,7 @@
 
 1. Install LXDE (https://wiki.archlinux.org/index.php/LXDE)
     1. On the login screen, Ctrl-Alt-F1 to open `tty1`.
-    2. Install the LXDE core with the **minimum** set of features, `sudo apt-get install lxde-core`.
+    2. **Install the LXDE core with the minimum feature set**, `sudo apt-get install lxde-core`.
     3. Installs 134 new packages including desktop-file-utils, gksu, gnome-keyring, gvfs, lxde-common (for configuration), lxde-core, lxmenu-data, lxpanel, lxsession, lxterminal, openbox, pcmanfm, xscreensaver. Note missing lxtask as this point. LXDE uses Openbox as the default windows manager.
 2. `sudo reboot` and now should be able to login to the desktop.
 3. Once logged in, if I type Ctrl-Alt-Del, Openbox shows an error about missing `lxtask`. I have to manually install it `sudo apt-get install lxtask`.
