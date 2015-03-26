@@ -76,7 +76,7 @@
 15. `Select and install software`
   * Package usage survey: No
   * Should man and mandb be installed 'setuid man': No
-  * Only choose `standard system utilities`, which includes bzip2, dpkg, perl, python, openssl, etc.
+  * Choose only `standard system utilities`, which includes bzip2, dpkg, perl, python, openssl, etc.
 16. `Install the GRUB boot loader`
   * Install the GRUB boot loader to master boot record: Yes
 17. Finish and reboot
@@ -101,8 +101,11 @@
     1. Since we are not using iso images any more for updates, comment out the line that starts with `deb cdrom:[Debian GNU/Linux 7.0.0 _Wheezy_ ...`.
     2. Replace every 'ftp.us.debian.org' with the closest mirror (mine is `debian.mirror.frontiernet.net`).
     3. Note `deb http://security.debian.org/ wheezy/updates main contrib non-free` is for security updates. Keep it there.
-    4. Add backports `deb http://debian.mirror.frontiernet.net/debian wheezy-backports main contrib non-free`. For many of the packages we explicitly install, we will want newer versions.
-3. Time to run our first [maintenance](Debian-Maintenance).
+    4. Add backports `deb http://debian.mirror.frontiernet.net/debian/ wheezy-backports main contrib non-free`. For many of the packages we explicitly install, we will want newer versions.
+3. Upgrade kernel via backports
+    1. `sudo apt-get -t wheezy-backports update`.
+    2. `sudo apt-get -t wheezy-backports dist-upgrade`. Note this command should upgrade a package `linux-image-(blah, blah)-amd64` which is the kernel.
+4. Time to run our first [maintenance](Debian-Maintenance).
 
 ## Partitioning Notes
 
