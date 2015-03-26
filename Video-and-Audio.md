@@ -2,6 +2,8 @@
 
 * NVIDIA
 
+(Note the package `nvidia-kernel-dkms` is non-free and `nvidia-xconfig` is contrib.)
+
 1. `sudo apt-get -t wheezy-backports install nvidia-kernel-dkms` installs 290 MB, 90 packages and rebuilds the kernel
 2. During install, it prompts to reboot after the installation in order to disable nouveau
 3. `sudo apt-get -t wheezy-backports install nvidia-xconfig` and `sudo nvidia-xconfig`
