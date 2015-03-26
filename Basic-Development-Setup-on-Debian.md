@@ -24,6 +24,7 @@ From Ubuntu documentation, "This DKMS (Dynamic Kernel Module Support) package pr
 
 Edit `/etc/vim/vimrc` and enable or add the following lines:
 
+    ```bash
     syntax on
     set background=dark
     filetype plugin indent on
@@ -37,6 +38,10 @@ Edit `/etc/vim/vimrc` and enable or add the following lines:
     set mouse=a
     set number
     set ruler
+    set tabstop=4
+    set shiftwidth=4
+    set expandtab
+    ```
 
 Note this set up the global configuration for vim. To configure for the current user, edit `~/.vimrc`.
 
