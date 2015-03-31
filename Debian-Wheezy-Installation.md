@@ -37,18 +37,18 @@
     * `sda` (SSD, based on a 256 GB drive)
     ```
     [none]       EFIboot    512 MB    Bootable flag: on    (Is this mounted as /boot/efi automatically?)
-    /            ext4       75 GB     noatime              (This includes the /usr directory.)
-    /usr/local   ext4       75 GB     noatime, nodev       (Does the Hadoop deb install into /usr/local or /opt?)
-    /opt         ext4       75 GB     noatime, nodev
+    /            ext4       100 GB    noatime
+    /usr/local   ext4       15 GB     noatime, nodev       (Does the Hadoop deb install into /usr/local or /opt?)
+    /opt         ext4       15 GB     noatime, nodev
+    /home        ext4       120 GB    noatime, nodev, nosuid
     unallocated (reserved for future expansion and adjustment)
     ```
     * `sdb` (HDD, bashed on a 1 TB drive)
     ```
     swap         swap       64 GB
-    /var         ext4       128 GB    nodev, nosuid (which ignores both set-user-identifier and set-group-identifier.)
-    /tmp         ext4       128 GB    nodev, nosuid (also implies "nosgid".), noexec
-    /home        ext4       256 GB    nodev, nosuid (also implies "nosgid".)
-    /workspace   ext4       256 GB    nodev, nosuid (also implies "nosgid".)
+    /var         ext4       128 GB    nodev, nosuid
+    /tmp         ext4       128 GB    nodev, nosuid, noexec
+    /backup      ext4       512 GB    nodev, nosuid, noexec
     unallocated (reserved for future expansion and adjustment)
     ```
     * `RAID10` (RAID)
