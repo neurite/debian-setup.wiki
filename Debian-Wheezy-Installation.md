@@ -2,7 +2,7 @@
 
 1. Download [the latest, stable image file](http://www.debian.org/CD/http-ftp/#stable). Only the first iso is needed for installation with internet connection.
   * Or, if you have a reliable internet connection, download the [network install image](https://www.debian.org/distrib/netinst).
-  * **For new hardware, especially new laptops, you may need the "testing" Jessie** which is going to be next major release after Wheezy. Checkout the [Debian-Installer](https://www.debian.org/devel/debian-installer/). Download the latest release candidate.
+  * **For new hardware, especially new laptops, you may need the "testing" Jessie** which is going to be next major release after Wheezy. Wheezy's kernel is pretty old. to download Jessie, checkout [the Debian-Installer page](https://www.debian.org/devel/debian-installer/). Download the latest release candidate of Jessie.
 2. Write the image to a USB drive
   1. Make sure the drive is **not** mounted. Run `lsblk` and make sure there is no mount point for the device.
   2. Otherwise, must `umount` the drive first. For example, `umount /media/usb0` where `/media/usb0` is the mount point of the USB drive.
