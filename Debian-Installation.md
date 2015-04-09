@@ -45,26 +45,26 @@
         * Type: ext4
         * Size: 100 GB
         * Mount options:
-          * Wheezy: noatime
-          * Jessie: discard, relatime
+          * Wheezy: `noatime`
+          * Jessie: `discard`, `relatime`
       3. Mount point: `/usr/local`
         * Type: ext4
         * Size: 16 GB
         * Mount options:
-          * Wheezy: noatime, nodev
-          * Jessie: discard, relatime, nodev
+          * Wheezy: `noatime`, `nodev`
+          * Jessie: `discard`, `relatime`, `nodev`
       4. Mount point: `/opt`
         * Type: ext4
         * Size: 16 GB
         * Mount options:
-          * Wheezy: noatime, nodev
-          * Jessie: discard, relatime, nodev
+          * Wheezy: `noatime`, `nodev`
+          * Jessie: `discard`, `relatime`, `nodev`
       5. Mount point: `/home`
         * Type: ext4
         * Size: 100 GB
         * Mount options:
-          * Wheezy: noatime, nodev, nosuid
-          * Jessie: discard, relatime, nodev, nosuid
+          * Wheezy: `noatime`, `nodev`, `nosuid`
+          * Jessie: `discard`, `relatime`, `nodev`, `nosuid`
     * `sdb` (HDD, bashed on a 1 TB spinning drive)
       1. Mount point: [none]
         * Type: swap
@@ -73,24 +73,26 @@
         * Type: ext4
         * Size: 128 GB
         * Mount options:
-          * Wheezy: nodev, nosuid
-          * Jessie: relatime, nodev, nosuid
+          * Wheezy: `nodev`, `nosuid`
+          * Jessie: `relatime`, `nodev`, `nosuid`
       3. Mount point: `/tmp`
         * Type: ext4
         * Size: 128 GB
         * Mount options:
-          * Wheezy: nodev, nosuid, noexec
-          * Jessie: relatime, nodev, nosuid, noexec
+          * Wheezy: `nodev`, `nosuid`, `noexec`
+          * Jessie: `relatime`, `nodev`, `nosuid`, `noexec`
       4. Mount point: `/backup`
         * Type: ext4
         * Size: 512 GB
         * Mount options:
-          * Wheezy: nodev, nosuid, noexec
-          * Jessie: relatime, nodev, nosuid, noexec
+          * Wheezy: `nodev`, `nosuid`, `noexec`
+          * Jessie: `relatime`, `nodev`, `nosuid`, `noexec`
     * `RAID10` (RAID)
-    ```
-    /samba       ext4       4 TB      nodev, nosuid, noexec, set typical use to `largefile`
-    ```
+      1. Mount point: `/samba`
+        * Type: ext4
+        * Size: 4 TB
+        * Mount options: `relative`, `nodev`, `nosuid`, `noexec`
+        * Typical use: `largefile`
   4. Note that the SSD drive needs to be further tuned after the installation (See Post-Installation)
   5. Install over existing partitions
     * If we are installing over an existing system, it will show the existing partition as `do not use`.
