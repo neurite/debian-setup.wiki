@@ -65,15 +65,28 @@
         * Mount options:
           * Wheezy: noatime, nodev, nosuid
           * Jessie: discard, relatime, nodev, nosuid
-
-    * `sdb` (HDD, bashed on a 1 TB drive)
-    ```
-    swap         swap       64 GB
-    /var         ext4       128 GB    nodev, nosuid
-    /tmp         ext4       128 GB    nodev, nosuid, noexec
-    /backup      ext4       512 GB    nodev, nosuid, noexec
-    unallocated (reserved for future expansion and adjustment)
-    ```
+    * `sdb` (HDD, bashed on a 1 TB spinning drive)
+      1. Mount point: [none]
+        * Type: swap
+        * Size: 64 GB
+      2. Mount point: `/var`
+        * Type: ext4
+        * Size: 128 GB
+        * Mount options:
+          * Wheezy: nodev, nosuid
+          * Jessie: relatime, nodev, nosuid
+      3. Mount point: `/tmp`
+        * Type: ext4
+        * Size: 128 GB
+        * Mount options:
+          * Wheezy: nodev, nosuid, noexec
+          * Jessie: relatime, nodev, nosuid, noexec
+      4. Mount point: `/backup`
+        * Type: ext4
+        * Size: 512 GB
+        * Mount options:
+          * Wheezy: nodev, nosuid, noexec
+          * Jessie: relatime, nodev, nosuid, noexec
     * `RAID10` (RAID)
     ```
     /samba       ext4       4 TB      nodev, nosuid, noexec, set typical use to `largefile`
