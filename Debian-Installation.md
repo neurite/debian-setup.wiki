@@ -35,18 +35,37 @@
 12. `Partition disks`. Partitioning method: `Manual`
   1. Select the disk to partition. **Note that, if you have set up RAID in the BIOS and have correctly edited the command `Expert Install`, the RAID should appear here as a single disk.**
   2. Partition table type: **gpt**.
-    * `msdos`: Master Boot Record, legacy, commonly used to dual-boot Windows.
-    * `gpt`: GUID partition table, modern, for pure linux systems.
   3. Select the free space to set up the following partitions.
     * `sda` (SSD, based on a 256 GB drive)
-    ```
-    [none]       EFI       256 MB    Bootable flag: on    (Is this mounted as /boot/efi automatically?)
-    /            ext4       100 GB    noatime
-    /usr/local   ext4       16 GB     noatime, nodev       (Does the Hadoop deb install into /usr/local or /opt?)
-    /opt         ext4       16 GB     noatime, nodev
-    /home        ext4       120 GB    noatime, nodev, nosuid
-    unallocated (reserved for future expansion and adjustment)
-    ```
+      1. Mount point: [none]
+        * Type: EFI
+        * Size: 256 MB
+        * Bootable flag: on
+      2. Mount point: `/`
+        * Type: ext4
+        * Size: 100 GB
+        * Mount options:
+          * Wheezy: noatime
+          * Jessie: discard, relatime
+      3. Mount point: `/usr/local`
+        * Type: ext4
+        * Size: 16 GB
+        * Mount options:
+          * Wheezy: noatime, nodev
+          * Jessie: discard, relatime, nodev
+      4. Mount point: `/opt`
+        * Type: ext4
+        * Size: 16 GB
+        * Mount options:
+          * Wheezy: noatime, nodev
+          * Jessie: discard, relatime, nodev
+      5. Mount point: `/home`
+        * Type: ext4
+        * Size: 100 GB
+        * Mount options:
+          * Wheezy: noatime, nodev, nosuid
+          * Jessie: discard, relatime, nodev, nosuid
+
     * `sdb` (HDD, bashed on a 1 TB drive)
     ```
     swap         swap       64 GB
