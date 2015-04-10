@@ -1,6 +1,6 @@
 ## Goals
 
-1. Customized installation to avoid a overloaded desktop environment
+1. Customize the installation to avoid an overloaded desktop environment
 2. Set up a partition around hardware RAID
 3. Optimize the performance for SSD
 
