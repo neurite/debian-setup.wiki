@@ -1,4 +1,4 @@
-Before you start, **make sure you don't already have a desktop installed**. Follow instructions on [Debian Installation](../Debian-Installation). There, when you choose "Expert Install", you will be given the option to not to install any desktop.
+Before you start, **make sure you don't already have a desktop installed**. Follow instructions on [[Debian Installation]]. There, when you choose "Expert Install", you will have the option to not to install any desktop. This allows us to install a vanilla desktop here.
 
 ## Display Manager
 
@@ -17,7 +17,7 @@ Before you start, **make sure you don't already have a desktop installed**. Foll
 
 `sudo apt-get install lxde-core lxtask`
 
-1. Install LXDE (https://wiki.archlinux.org/index.php/LXDE)
+1. Install [LXDE](https://wiki.archlinux.org/index.php/LXDE)
     1. On the login screen, Ctrl-Alt-F1 to open `tty1`.
     2. **Install the LXDE core with the minimum feature set**, `sudo apt-get install lxde-core`.
     3. Installs 134 new packages including desktop-file-utils, gksu, gnome-keyring, gvfs, lxde-common (for configuration), lxde-core, lxmenu-data, lxpanel, lxsession, lxterminal, openbox, pcmanfm, xscreensaver. Note missing lxtask as this point. LXDE uses Openbox as the default windows manager.
