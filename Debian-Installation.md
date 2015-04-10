@@ -115,6 +115,7 @@
   * Package usage survey: No
   * Should man and mandb be installed 'setuid man': No
   * Choose only `standard system utilities`, which includes bzip2, dpkg, perl, python, openssl, etc.
+  * If you want to install a minimal desktop, make sure do not select any desktop environment. We will install a [[Minimal LXDE]] at a later stage.
 16. `Install the GRUB boot loader`
   * Install the GRUB boot loader to master boot record: Yes
 17. Finish and reboot
