@@ -1,3 +1,5 @@
+Before you start, **make sure you don't already have a desktop installed**. Follow instructions on [Debian Installation](../Debian-Installation). There, when you choose "Expert Install", you will be given the option to not to install any desktop.
+
 ## Display Manager
 
 `sudo apt-get install lightdm`
