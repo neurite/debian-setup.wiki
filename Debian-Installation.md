@@ -14,9 +14,8 @@
   2. Otherwise, must `umount` the drive first. For example, `umount /media/usb0` where `/media/usb0` is the mount point of the USB drive.
   3. Write the image `dd if=/path/to/iso of=/dev/sdx bs=4096`. `/dev/sdx` is the USB drive where `x` can be any letter. **Double check you are writing to the correct drive**.
   4. If the USB drive needs to be restored for normal use after the installation, run `dd if=/dev/zero of=/dev/sdx bs=512 count=1` to zero out the first block.
-3. On Mac OS X, the command to list block devices is `diskutil list`, the mounted volumes are in `/Volumes`, and the command to unmount is `diskutil unmountDisk`. To eject, use `diskutil eject`.
-4. Some of the non-free firmware may be needed during installation. Debian has a [firmware wiki](https://wiki.debian.org/Firmware) with detailed instructions. Basically you can [download](http://cdimage.debian.org/cdimage/unofficial/non-free/firmware/) and unpack the firmware onto a removable media (USB drive).
-5. Download [Chrome](https://www.google.com/chrome/browser/desktop/) and save the `deb` file onto the same USB drive that also has the firmware.
+  5. On Mac OS X, the command to list block devices is `diskutil list`, the mounted volumes are in `/Volumes`, and the command to unmount is `diskutil unmountDisk`. To eject, use `diskutil eject`.
+3. Some of the non-free firmware may be needed during installation. Debian has a [firmware wiki](https://wiki.debian.org/Firmware) with detailed instructions. Basically you can [download](http://cdimage.debian.org/cdimage/unofficial/non-free/firmware/) and unpack the firmware onto a removable media (USB drive). Download [Chrome](https://www.google.com/chrome/browser/desktop/) and save the `deb` file onto the same USB drive that also has the firmware.
 
 ## Installation
 
