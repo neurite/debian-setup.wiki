@@ -62,6 +62,6 @@ More work is needed to make gnome keyring work with git. See the git section of 
 
 ## Dual Monitors
 
-`sudo apt-get install arandr`
+`sudo apt-get install lxrandr`
 
-A desktop app for managing multiple displays. Helpful if the external monitors are not fixed (e.g. a laptop).
+A desktop app for managing multiple displays. Helpful if the external monitors are not fixed (e.g. on a laptop).
