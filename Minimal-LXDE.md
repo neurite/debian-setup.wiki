@@ -59,3 +59,9 @@ More work is needed to make gnome keyring work with git. See the git section of 
         . ~/.bashrc;
     fi
 ```
+
+## Dual Monitors
+
+`sudo apt-get install arandr`
+
+A desktop app for managing multiple displays. Helpful if the external monitors are not fixed (e.g. a laptop).
