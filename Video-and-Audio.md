@@ -23,4 +23,4 @@
 
 Optional, if a vanilla ALSA does not work for you.
 
-`sudo apt-get install pulseaudio`
+`sudo apt-get install pulseaudio pavucontrol`
