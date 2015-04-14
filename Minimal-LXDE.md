@@ -1,4 +1,4 @@
-Before you start, **make sure you don't already have a desktop installed**. Follow instructions on [[Debian Installation]]. There, when you choose "Expert Install", you will have the option to not to install any desktop. This allows us to install a bare minimum desktop based on LXDE.
+Before you start, **make sure you don't already have a desktop installed**. Follow instructions on [[Debian Installation]]. There, when you choose "Expert Install", you will have the option to not to install any desktop. This allows us to install a bare minimum desktop based on LXDE here.
 
 ## Display Manager
 
