@@ -1,8 +1,9 @@
 ## Goals
 
-1. Customize the installation to avoid an overloaded desktop environment
-2. Set up a partition around hardware RAID
+1. Customize the installation to avoid an overbloated desktop environment
+2. Have a lean, efficient system for software development
 3. Optimize the performance for SSD
+4. Set up a partition around hardware RAID
 
 ## Preparation
 
