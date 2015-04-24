@@ -9,14 +9,16 @@
 
 1. Download [the latest, stable image file](http://www.debian.org/CD/http-ftp/#stable). Only the first iso is needed for installation with internet connection.
   * Or, if you have a reliable internet connection, download the much smaller [network install image](https://www.debian.org/distrib/netinst).
-  * **For new hardware, especially new laptops, you may need the "testing" Debian** which currently is Jessie, the next major release after Wheezy. To download Jessie, check out [the Debian-Installer page](https://www.debian.org/devel/debian-installer/). Download the latest release candidate of Jessie.
+  * **For newer hardware, especially new laptops, you may need the "testing" Debian** which currently is Jessie, the next major release after Wheezy. To download Jessie, check out [the Debian-Installer page](https://www.debian.org/devel/debian-installer/). Download the latest release candidate of Jessie.
 2. Write the image to a USB drive
   1. Make sure the drive is **not** mounted. Run `lsblk` and make sure there is no mount point for the device.
   2. Otherwise, must `umount` the drive first. For example, `umount /media/usb0` where `/media/usb0` is the mount point of the USB drive.
   3. Write the image `dd if=/path/to/iso of=/dev/sdx bs=4096`. `/dev/sdx` is the USB drive where `x` can be any letter. **Double check you are writing to the correct drive**.
   4. If the USB drive needs to be restored for normal use after the installation, run `dd if=/dev/zero of=/dev/sdx bs=512 count=1` to zero out the first block.
   5. On Mac OS X, the command to list block devices is `diskutil list`, the mounted volumes are in `/Volumes`, and the command to unmount is `diskutil unmountDisk`. To eject, use `diskutil eject`.
-3. Some of the non-free firmware may be needed during installation. Debian has a [firmware wiki](https://wiki.debian.org/Firmware) with detailed instructions. Basically you can [download](http://cdimage.debian.org/cdimage/unofficial/non-free/firmware/) and unpack the firmware onto a removable media (USB drive). Download [Chrome](https://www.google.com/chrome/browser/desktop/) and save the `deb` file onto the same USB drive that also has the firmware.
+3. Some of the non-free firmware may be needed during installation.
+  * Debian has a [firmware wiki](https://wiki.debian.org/Firmware) with detailed instructions. Basically you can [download](http://cdimage.debian.org/cdimage/unofficial/non-free/firmware/) and unpack the firmware onto a removable media (USB drive).
+  * Download [Chrome](https://www.google.com/chrome/browser/desktop/) and save the `deb` file onto the same USB drive that also has the firmware.
 
 ## Installation
 
