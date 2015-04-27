@@ -95,7 +95,7 @@ _Git credential helper based on gnome keyring_:
 
 1. `sudo apt-get -t wheezy-backports install python3`
 2. `sudo apt-get -t wheezy-backports install python3-pip`. Note the command is to run pip is `pip-3.2`.
-3. `sudo pip-3.2 install --upgrade pip` upgrades pip. The commands after the upgrade is `pip`, `pip3`, and `pip3.2`. They all point at the same pip program.  **Warning**: This would overwrite the pip for Python 2 if one is installed.
+3. `sudo pip-3.2 install --upgrade pip` upgrades pip. The commands after the upgrade is `pip`, `pip3`, and `pip3.2`. They all point at the same pip program.  **Warning**: This would overwrite the pip for Python 2 if one is installed.  Alternatively leave to Debian to manage the pip packages.
 4. `sudo pip list` lists the packages managed by pip. Upgrade them one by one.
 5. `sudo pip install virtualenv`
 
