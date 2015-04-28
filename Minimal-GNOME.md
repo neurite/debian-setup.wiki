@@ -1,3 +1,3 @@
 `sudo apt-get install gnome-core`
 
-Good if you want a typical yet very basic desktop based on the popular GNOME.
+Good if you want a typical yet basic desktop based on the very popular GNOME.
