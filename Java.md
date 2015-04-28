@@ -14,12 +14,12 @@ openjdk-7-source
 openjdk-7-doc
 ```
 
-1. `sudo apt-get -t wheezy-backports install openjdk-7-jdk`
+1. `sudo apt-get -t jessie-backports install openjdk-7-jdk`
     1. `which java`
     2. `java -version`
-2. `sudo apt-get -t wheezy-backports install openjdk-7-source`
+2. `sudo apt-get -t jessie-backports install openjdk-7-source`
     * Installs at `/usr/lib/jvm/java-7-openjdk-amd64/src.zip`. In rare cases, you will need to look at the source code of the exact same version to help debugging.
-3. `sudo apt-get -t wheezy-backports install openjdk-7-doc`.  Docs can be found at:
+3. `sudo apt-get -t jessie-backports install openjdk-7-doc`.  Docs can be found at:
     * `file:///usr/share/doc/openjdk-7-doc/api/index.html` or
     * `file:///usr/share/doc/openjdk-7-jdk/api/index.html`
 4. Can install multiple versions of Java. Install Java 6, if needed, following the above steps. Run `sudo update-alternatives --config java` to set the default Java.
