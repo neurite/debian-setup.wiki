@@ -77,10 +77,10 @@
   * User network mirror: Yes
   * Protocol: http
   * Country: US
-  * Mirror: (choose the closest, e.g. `debian.mirror.frontiernet.net`)
+  * Mirror: (choose the closest, e.g. `mirrors.ocf.berkeley.edu`)
   * Use non-free software: Yes (which implies also using contrib software and can skip the next one)
   * Use contrib software: Yes
-  * Services to use: `security updates` and `release updates`
+  * Services to use: `security updates`, `release updates`, and also check `backported software`
 15. `Select and install software`
   * Package usage survey: No
   * Should man and mandb be installed 'setuid man': No
