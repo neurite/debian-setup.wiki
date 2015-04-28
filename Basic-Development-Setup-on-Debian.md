@@ -100,5 +100,6 @@ _Git credential helper based on gnome keyring_:
 
 Install and run the PostgreSQL server from a virtual machine via Docker or Vagrant.
 
+## Next Step
 
-Now it is time to set up a desktop, either [[Minimal LXDE]] or [[Minimal GNOME]].
+Now it is time to install a desktop, either [[Minimal LXDE]] or [[Minimal GNOME]]. Even though both install the basic version of each, keep in mind that LXDE is much lighter than GNOME. Choose LXDE if you want to manually install additional packages on top of LXDE and you don't care much about the visual appeal. On the other hand, GNOME provides many of the packages such as pulse audio, a display manager, a wireless network manager, a PDF viewer right out of the box.  You will find that most of them will be needed at some point and need to be installed anyways.
