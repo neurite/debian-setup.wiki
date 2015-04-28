@@ -106,7 +106,7 @@
     1. Since we are not using iso images any more for updates, comment out the line that starts with `deb cdrom:[Debian GNU/Linux ...`.
     2. Add backports if desired `deb http://mirrors.ocf.berkeley.edu/debian/ jessie-backports main contrib non-free`. For some of the packages we explicitly install, we will want newer versions from backports.
 3. Upgrade kernel via backports (optional)
-    1. `sudo apt-get -t jessie-backports update`.
+    1. `sudo apt-get update`.
     2. `sudo apt-get -t jessie-backports dist-upgrade`. Note this command should upgrade a package `linux-image-(blah, blah)-amd64` which is the kernel.
 
 Now it's time to move on to [[Basic Development Setup on Debian]].
