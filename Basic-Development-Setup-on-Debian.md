@@ -99,3 +99,6 @@ _Git credential helper based on gnome keyring_:
 `sudo apt-get -t jessie-backports install postgresql-client`
 
 Install and run the PostgreSQL server from a virtual machine via Docker or Vagrant.
+
+
+Now it is time to set up a desktop, either [[Minimal LXDE]] or [[Minimal GNOME]].
