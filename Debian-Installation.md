@@ -109,7 +109,7 @@
     1. `sudo apt-get -t jessie-backports update`.
     2. `sudo apt-get -t jessie-backports dist-upgrade`. Note this command should upgrade a package `linux-image-(blah, blah)-amd64` which is the kernel.
 
-Now it's time to move on to [[Basic Development Setup]].
+Now it's time to move on to [[Basic Development Setup on Debian]].
 
 ## Partitioning Notes
 
