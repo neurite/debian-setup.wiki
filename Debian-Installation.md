@@ -41,7 +41,7 @@
   3. Select the free space to set up the following partitions.
     * `sda` (256 GB SSD)
 
-      | Mount Point | Type | Size   | Mounting Options                 | Other    |
+      | Mount Point | Type | Size   | Mount Options                    | Other    |
       |-------------|------|--------|----------------------------------|----------|
       |             | EFI  | 256 MB |                                  | Bootable |
       | /           | EXT4 | 100 GB | discard, relatime                |          |
@@ -51,7 +51,7 @@
 
     * `sdb` (1 TB spinning drive)
 
-      | Mount Point | Type | Size   | Mounting Options                 | Other    |
+      | Mount Point | Type | Size   | Mount Options                    | Other    |
       |-------------|------|--------|----------------------------------|----------|
       |             | SWAP | 64 GB  |                                  |          |
       | /var        | EXT4 | 128 GB | relatime, nodev, nosuid          |          |
@@ -60,15 +60,15 @@
 
     * `RAID10` (RAID)
 
-      | Mount Point | Type | Size   | Mounting Options                 | Other     |
+      | Mount Point | Type | Size   | Mount Options                    | Other     |
       |-------------|------|--------|----------------------------------|-----------|
       | /samba      | EXT4 | 4 TB   | relatime, nodev, nosuid, noexec  | largefile |
 
   4. Installing over existing partitions
     * If we are installing over an existing system, it will show the existing partition as `do not use`.
     * Change `do not use` to the correct file system (e.g. `ext4`), an option will show up `Format the partition`.
-    * You can choose to either `format it` or `no, keep existing data` depending on the planned use of the partition.
-    * Even if we keep the existing data, we still need to set the mount point and mount options (see the above table).
+    * You can choose to either `yes, format it` or `no, keep existing data` depending on the planned use of the partition.
+    * Even if we keep the existing data, we still need to mount the partition and set the mount options (see the above tables).
     * The exception is the swap partition. It is already marked as `F` (format it) and nothing needs to be done for it.
 13. `Install the base system`
   * kernel: `linux-image-amd-64` (this installs the same version but free to upgrade to newer kernel versions)
