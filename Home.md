@@ -1,6 +1,6 @@
 Welcome to the debian-setup wiki!
 
-1. [Debian Wheezy Installation](Debian Wheezy Installation)
+1. [Debian Installation](Debian Installation)
 2. [Basic Development Setup on Debian](Basic Development Setup on Debian)
 3. [Debian Maintenance](Debian Maintenance)
 4. [Minimal LXDE](Minimal LXDE)
