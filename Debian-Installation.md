@@ -49,27 +49,19 @@
       2. Mount point: `/`
         * Type: ext4
         * Size: 100 GB
-        * Mount options:
-          * Wheezy: `noatime`
-          * Jessie: `discard`, `relatime`
+        * Mount options: `discard`, `relatime`
       3. Mount point: `/usr/local`
         * Type: ext4
         * Size: 16 GB
-        * Mount options:
-          * Wheezy: `noatime`, `nodev`
-          * Jessie: `discard`, `relatime`, `nodev`
+        * Mount options: `discard`, `relatime`, `nodev`
       4. Mount point: `/opt`
         * Type: ext4
         * Size: 16 GB
-        * Mount options:
-          * Wheezy: `noatime`, `nodev`
-          * Jessie: `discard`, `relatime`, `nodev`
+        * Mount options: `discard`, `relatime`, `nodev`
       5. Mount point: `/home`
         * Type: ext4
         * Size: 100 GB
-        * Mount options:
-          * Wheezy: `noatime`, `nodev`, `nosuid`
-          * Jessie: `discard`, `relatime`, `nodev`, `nosuid`
+        * Mount options: `discard`, `relatime`, `nodev`, `nosuid`
     * `sdb` (HDD, bashed on a 1 TB spinning drive)
       1. Mount point: [none]
         * Type: swap
@@ -77,21 +69,15 @@
       2. Mount point: `/var`
         * Type: ext4
         * Size: 128 GB
-        * Mount options:
-          * Wheezy: `nodev`, `nosuid`
-          * Jessie: `relatime`, `nodev`, `nosuid`
+        * Mount options: `relatime`, `nodev`, `nosuid`
       3. Mount point: `/tmp`
         * Type: ext4
         * Size: 128 GB
-        * Mount options:
-          * Wheezy: `nodev`, `nosuid`, `noexec`
-          * Jessie: `relatime`, `nodev`, `nosuid`, `noexec`
+        * Mount options: `relatime`, `nodev`, `nosuid`, `noexec`
       4. Mount point: `/backup`
         * Type: ext4
         * Size: 512 GB
-        * Mount options:
-          * Wheezy: `nodev`, `nosuid`, `noexec`
-          * Jessie: `relatime`, `nodev`, `nosuid`, `noexec`
+        * Mount options: `relatime`, `nodev`, `nosuid`, `noexec`
     * `RAID10` (RAID)
       1. Mount point: `/samba`
         * Type: ext4
@@ -130,9 +116,6 @@
 ## Post-Installation
 
 1. Tune SSD
-  * Mount flags
-    1. `sudo vi /etc/fstab`
-    2. Add `noatime` (to reduce writes) and `discard` (to enable TRIM) to the SSD partitions including the EFIBoot partition
   * I/O scheduler
     1. `cat /sys/block/sda/queue/scheduler` should show `CFQ` as the scheduler
     2. `sudo vi /etc/rc.local` and add this line `echo noop > /sys/block/sda/queue/scheduler`
@@ -142,14 +125,11 @@
     3. Edit `/etc/sysctl.conf` and set `vm.swappiness=30` and `vm.vfs_cache_pressure=50`
   * Reboot and verify the changes
 2. Package sources `sudo vi /etc/apt/sources.list`
-    1. Since we are not using iso images any more for updates, comment out the line that starts with `deb cdrom:[Debian GNU/Linux 7.0.0 _Wheezy_ ...`.
-    2. Replace every 'ftp.us.debian.org' with the closest mirror (mine is `debian.mirror.frontiernet.net`).
-    3. Note `deb http://security.debian.org/ wheezy/updates main contrib non-free` is for security updates. Keep it there.
-    4. Add backports `deb http://debian.mirror.frontiernet.net/debian/ wheezy-backports main contrib non-free`. For many of the packages we explicitly install, we will want newer versions.
-3. Upgrade kernel via backports
-    1. `sudo apt-get -t wheezy-backports update`.
-    2. `sudo apt-get -t wheezy-backports dist-upgrade`. Note this command should upgrade a package `linux-image-(blah, blah)-amd64` which is the kernel.
-4. Time to run our first [maintenance](Debian-Maintenance).
+    1. Since we are not using iso images any more for updates, comment out the line that starts with `deb cdrom:[Debian ...`.
+    2. Add backports if desired `deb http://debian.mirror.frontiernet.net/debian/ jessie-backports main contrib non-free`. For some of the packages we explicitly install, we will want newer versions.
+3. Upgrade kernel via backports (optional)
+    1. `sudo apt-get -t jessie-backports update`.
+    2. `sudo apt-get -t jessie-backports dist-upgrade`. Note this command should upgrade a package `linux-image-(blah, blah)-amd64` which is the kernel.
 
 ## Partitioning Notes
 
