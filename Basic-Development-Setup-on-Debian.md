@@ -16,10 +16,7 @@
 
 `sudo apt-get install libblas3 libblas-dev liblapack3 liblapack-dev`
 
-Linear algebra package that are needed by scipy.
-
-`sudo apt-get install gcc g++ gfortran make check`
-
+Linear algebra package needed by scipy.
 
 ## DKMS
 
