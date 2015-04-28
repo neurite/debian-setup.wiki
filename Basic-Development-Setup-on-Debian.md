@@ -63,9 +63,9 @@ Handy command line tool for handling CSV files based on OCaml.
 
 ## git
 
-`sudo apt-get -t wheezy-backports install git` or
+`sudo apt-get -t jessie-backports install git` or
 
-`sudo apt-get -t wheezy-backports upgrade git` if already installed
+`sudo apt-get -t jessie-backports upgrade git` if already installed
 
 Git global configuration:
 
@@ -82,25 +82,10 @@ _Git credential helper based on gnome keyring_:
 4. `git config --global credential.helper /usr/share/doc/git/contrib/credential/gnome-keyring/git-credential-gnome-keyring`
 5. `sudo mv /etc/pkcs11/modules/gnome-keyring-module /etc/pkcs11/modules/gnome-keyring.module` (see [bug](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=687953))
 
-## The Workspace
-
-1. Remember that we already have a partition mounted at `/workspace`.
-2. Create a user directory in `/workspace`
-    * `cd /workspace`
-    * `sudo mkdir <usr>`
-    * `sudo chown <usr>:<usr> <usr>/`
-3. Link it in the home directory
-    * `cd ~`
-    * `ln -s /workspace/<usr>/ Workspace`
-4. Create a hidden directory for per-project credentials, passwords, secrets. They will be stored in `~/.workspace/<project>`. This directory is usually shared with the Vagrant box for the project
-    * `cd ~`
-    * `mkdir .workspace`
-    * `chmod 500 .workspace`
-
 ## Python
 
-1. `sudo apt-get -t wheezy-backports install python python3`
-2. `sudo apt-get -t wheezy-backports install python-pip python3-pip`. Note the command is to run pip is `pip` and `pip3`.
+1. `sudo apt-get -t jessie-backports install python python3`
+2. `sudo apt-get -t jessie-backports install python-pip python3-pip`. Note the command is to run pip is `pip` and `pip3`.
 3. `sudo pip-3.2 install --upgrade pip` upgrades pip. The commands after the upgrade is `pip`, `pip3`, and `pip3.2`. They all point at the same pip program.  **Warning**: This would overwrite the pip for Python 2 if one is installed.  Alternatively leave to Debian to manage the pip packages.
 4. `sudo pip list` lists the packages managed by pip. Upgrade them one by one.
 5. `sudo pip install virtualenv`
@@ -111,6 +96,6 @@ _Git credential helper based on gnome keyring_:
 
 ## PostgreSQL
 
-`sudo apt-get install postgresql-client`
+`sudo apt-get -t jessie-backports install postgresql-client`
 
 Install and run the PostgreSQL server from a virtual machine via Docker or Vagrant.
