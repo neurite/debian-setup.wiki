@@ -39,51 +39,32 @@
   1. Select the disk to partition. **Note that, if you have set up RAID in the BIOS and have correctly edited the command `Expert Install`, the RAID should appear here as a single disk.**
   2. Partition table type: **gpt**.
   3. Select the free space to set up the following partitions.
-    * `sda` (SSD, based on a 256 GB drive)
-      1. Mount point: [none]
-        * Type: EFI
-        * Size: 256 MB
-        * Bootable flag: on
-      2. Mount point: `/`
-        * Type: ext4
-        * Size: 100 GB
-        * Mount options: `discard`, `relatime`
-      3. Mount point: `/usr/local`
-        * Type: ext4
-        * Size: 16 GB
-        * Mount options: `discard`, `relatime`, `nodev`
-      4. Mount point: `/opt`
-        * Type: ext4
-        * Size: 16 GB
-        * Mount options: `discard`, `relatime`, `nodev`
-      5. Mount point: `/home`
-        * Type: ext4
-        * Size: 100 GB
-        * Mount options: `discard`, `relatime`, `nodev`, `nosuid`
-    * `sdb` (HDD, bashed on a 1 TB spinning drive)
-      1. Mount point: [none]
-        * Type: swap
-        * Size: 64 GB
-      2. Mount point: `/var`
-        * Type: ext4
-        * Size: 128 GB
-        * Mount options: `relatime`, `nodev`, `nosuid`
-      3. Mount point: `/tmp`
-        * Type: ext4
-        * Size: 128 GB
-        * Mount options: `relatime`, `nodev`, `nosuid`, `noexec`
-      4. Mount point: `/backup`
-        * Type: ext4
-        * Size: 512 GB
-        * Mount options: `relatime`, `nodev`, `nosuid`, `noexec`
+    * `sda` (256 GB SSD)
+
+      | Mount Point | Type | Size   | Mounting Options                 | Other    |
+      |-------------|------|--------|----------------------------------|----------|
+      |             | EFI  | 256 MB |                                  | Bootable |
+      | /           | EXT4 | 100 GB | discard, relatime                |          |
+      | /usr/local  | EXT4 | 16 GB  | discard, relatime, nodev         |          |
+      | /opt        | EXT4 | 16 GB  | discard, relatime, nodev         |          |
+      | /home       | EXT4 | 100 GB | discard, relatime, nodev, nosuid |          |
+
+    * `sdb` (1 TB spinning drive)
+
+      | Mount Point | Type | Size   | Mounting Options                 | Other    |
+      |-------------|------|--------|----------------------------------|----------|
+      |             | SWAP | 64 GB  |                                  |          |
+      | /var        | EXT4 | 128 GB | relatime, nodev, nosuid          |          |
+      | /tmp        | EXT4 | 128 GB | relatime, nodev, nosuid, noexec  |          |
+      | /stash      | EXT4 | 512 GB | relatime, nodev, nosuid, noexec  |          |
+
     * `RAID10` (RAID)
-      1. Mount point: `/samba`
-        * Type: ext4
-        * Size: 4 TB
-        * Mount options: `relative`, `nodev`, `nosuid`, `noexec`
-        * Typical use: `largefile`
-  4. Note that the SSD drive needs to be further tuned after the installation (See Post-Installation)
-  5. Install over existing partitions
+
+      | Mount Point | Type | Size   | Mounting Options                 | Other     |
+      |-------------|------|--------|----------------------------------|-----------|
+      | /samba      | EXT4 | 4 TB   | relatime, nodev, nosuid, noexec  | largefile |
+
+  4. Installing over existing partitions
     * If we are installing over an existing system, it will show the existing partition as `do not use`.
     * Change `do not use` to the correct file system (e.g. `ext4`), an option will show up `Format the partition`.
     * You can choose to either `format it` or `no, keep existing data` depending on the planned use of the partition.
