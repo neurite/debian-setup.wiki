@@ -12,6 +12,15 @@
 * `make` GNU Make.
 * `check` Check features a simple interface for defining unit tests.
 
+## libblas3, libblas-dev, liblapack3, liblapack-dev
+
+`sudo apt-get install libblas3 libblas-dev liblapack3 liblapack-dev`
+
+Linear algebra package that are needed by scipy.
+
+`sudo apt-get install gcc g++ gfortran make check`
+
+
 ## DKMS
 
 `sudo apt-get install dkms`
