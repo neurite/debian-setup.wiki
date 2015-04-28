@@ -95,20 +95,21 @@
 ## Post-Installation
 
 1. Tune SSD
-  * I/O scheduler
+  * I/O scheduler (optional, especially the hard disk letter sequence `sdx` is not 100% reliable)
     1. `cat /sys/block/sda/queue/scheduler` should show `CFQ` as the scheduler
     2. `sudo vi /etc/rc.local` and add this line `echo noop > /sys/block/sda/queue/scheduler`
   * swappiness (only if we are swapping on the SSD; even better set up the swap on a spinning disk)
     1. `cat /proc/sys/vm/swappiness` should show the default value of 60
     2. `cat /proc/sys/vm/vfs_cache_pressure` should show the default value of 100
     3. Edit `/etc/sysctl.conf` and set `vm.swappiness=30` and `vm.vfs_cache_pressure=50`
-  * Reboot and verify the changes
 2. Package sources `sudo vi /etc/apt/sources.list`
-    1. Since we are not using iso images any more for updates, comment out the line that starts with `deb cdrom:[Debian ...`.
-    2. Add backports if desired `deb http://debian.mirror.frontiernet.net/debian/ jessie-backports main contrib non-free`. For some of the packages we explicitly install, we will want newer versions.
+    1. Since we are not using iso images any more for updates, comment out the line that starts with `deb cdrom:[Debian GNU/Linux ...`.
+    2. Add backports if desired `deb http://mirrors.ocf.berkeley.edu/debian/ jessie-backports main contrib non-free`. For some of the packages we explicitly install, we will want newer versions from backports.
 3. Upgrade kernel via backports (optional)
     1. `sudo apt-get -t jessie-backports update`.
     2. `sudo apt-get -t jessie-backports dist-upgrade`. Note this command should upgrade a package `linux-image-(blah, blah)-amd64` which is the kernel.
+
+Now it's time to move on to [[Basic Development Setup]].
 
 ## Partitioning Notes
 
