@@ -74,9 +74,7 @@ Git global configuration:
     git config --global core.editor vim
     git config --global merge.tool vimdiff
 
-_Git credential helper based on gnome keyring_:
-
-Note this applies to both LXDE and GNOME.
+Git credential helper based on gnome keyring (note this applies to both LXDE and GNOME):
 
 1. `sudo apt-get -t wheezy-backports install libgnome-keyring-dev`
 2. `cd /usr/share/doc/git/contrib/credential/gnome-keyring/`
