@@ -24,6 +24,12 @@ Before you start, **make sure you don't already have a desktop installed**. Foll
 2. `sudo reboot` and now should be able to login to the desktop.
 3. Once logged in, if I type Ctrl-Alt-Del, Openbox shows an error about missing `lxtask`. I have to manually install it `sudo apt-get install lxtask`.
 
+## Multiple Displays
+
+`sudo apt-get install lxrandr`
+
+A very simple desktop GUI for managing multiple displays. Helpful if the external monitors are not fixed (e.g. on a laptop).
+
 ## gnome-keyring
 
 Fix the keyring configurations by appending `LXDE`.
@@ -59,9 +65,3 @@ More work is needed to make gnome keyring work with git. See the git section of 
         . ~/.bashrc;
     fi
 ```
-
-## Multiple Displays
-
-`sudo apt-get install lxrandr`
-
-A very simple desktop GUI for managing multiple displays. Helpful if the external monitors are not fixed (e.g. on a laptop).
