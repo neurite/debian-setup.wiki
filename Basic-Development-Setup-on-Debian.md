@@ -76,11 +76,12 @@ Git global configuration:
 
 _Git credential helper based on gnome keyring_:
 
+Note this applies to both LXDE and GNOME.
+
 1. `sudo apt-get -t wheezy-backports install libgnome-keyring-dev`
 2. `cd /usr/share/doc/git/contrib/credential/gnome-keyring/`
 3. `sudo make`
 4. `git config --global credential.helper /usr/share/doc/git/contrib/credential/gnome-keyring/git-credential-gnome-keyring`
-5. `sudo mv /etc/pkcs11/modules/gnome-keyring-module /etc/pkcs11/modules/gnome-keyring.module` (see [bug](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=687953))
 
 ## Python
 
