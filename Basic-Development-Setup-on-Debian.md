@@ -91,7 +91,7 @@ Git credential helper based on gnome keyring (note this applies to both LXDE and
 
 ## Ruby
 
-`sudo apt-get -t jessie-backports install ruby`
+`sudo apt-get -t jessie-backports install ruby ruby-dev`
 
 ## PostgreSQL
 
