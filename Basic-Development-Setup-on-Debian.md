@@ -18,6 +18,12 @@
 
 Linear algebra package needed by scipy.
 
+##
+
+`sudo apt-get install libfreetype6 libfreetype6-dev`
+
+FreeType libraries needed by matplotlib.
+
 ## DKMS
 
 `sudo apt-get install dkms`
