@@ -12,7 +12,7 @@
 * `make` GNU Make.
 * `check` Check features a simple interface for defining unit tests.
 
-## libblas3, libblas-dev, liblapack3, liblapack-dev, libfreetype6 libfreetype6-dev (optional)
+## libblas3, libblas-dev, liblapack3, liblapack-dev, libfreetype6, libfreetype6-dev (optional)
 
 `sudo apt-get install libblas3 libblas-dev liblapack3 liblapack-dev`
 
