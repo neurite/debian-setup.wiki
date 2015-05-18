@@ -92,6 +92,14 @@ Git credential helper based on gnome keyring (note this applies to both LXDE and
     * For example, `virtualenv --python=python3 data-analysis` would create a virtual environment for doing data analysis. Note that we should not `sudo` it.
     * `source data-analysis/bin/activate` would activate the virtual environment.
     * `pip` can then be used to install packages within this virtual environment. In this virtual environment, both `pip` and `pip3` points to the same binary which is Python 3 based. This is because, when we created this virtual environment, we specifically asked for Python 3.
+        * `pip install --upgrade pip`
+        * `pip lists` and then upgrade each and every package
+        * `pip install numpy`
+        * `pip install scipy`
+        * `pip install matplotlib`
+        * `pip install ipython[all]`
+        * `pip install pandas`
+        * `pip install sympy`
     * When done, `deactivate` to exit the virtual environment.
 
 ## Ruby
