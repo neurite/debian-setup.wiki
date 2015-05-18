@@ -88,7 +88,7 @@ Git credential helper based on gnome keyring (note this applies to both LXDE and
     * `sudo pip list`
     * `sudo pip install <pkg>`
     * `sudo pip install --upgrade <pkg>`
-3. `sudo apt-get -t jessie-backports install python-virtualenv python3-virtualenv`.
+3. `sudo apt-get -t jessie-backports install virtualenv`.  This installs `virtualenv` that is based on Python 3. Use it to create Python virtual environments that either Python 2 or Python 3.  Note the default is Python 3.
 
 ## Ruby
 
