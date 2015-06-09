@@ -9,3 +9,11 @@ Good if you want a typical yet basic desktop based on the very popular GNOME.
 `sudo apt-get install network-manager-openvpn network-manager-openvpn-gnome`
 
 Note installing `gnome-core` should have already installed network manager.
+
+### Network Manager
+
+To let Network Manager also manager wired connections, edit `/etc/NetworkManager/NetworkManager.conf`. Change to `true`:
+```
+[ifupdown]
+managed=true
+```
