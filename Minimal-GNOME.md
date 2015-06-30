@@ -17,3 +17,10 @@ To let Network Manager also manager wired connections, edit `/etc/NetworkManager
 [ifupdown]
 managed=true
 ```
+
+Wireless has no internet connection. Again edit `/etc/NetworkManager/NetworkManager.conf` and comment out the following like so:
+```
+# The primary network interface
+# allow-hotplug eth0
+# iface eth0 inet dhcp
+```
