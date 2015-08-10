@@ -22,7 +22,7 @@ Linear algebra package needed by scipy.
 
 FreeType libraries needed by matplotlib.
 
-## Python cryptography dependencies
+## Python cryptography dependencies (optional)
 
 `sudo apt-get install libffi-dev libssl-dev`
 
