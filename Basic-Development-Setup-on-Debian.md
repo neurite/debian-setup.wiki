@@ -88,7 +88,7 @@ Git credential helper based on gnome keyring (note this applies to both LXDE and
 ## Python
 
 1. `sudo apt-get -t jessie-backports install python python3`
-2. Optionally `sudo apt-get -t jessie-backports install python-pip python3-pip`.  It installs different pip binaries for Python 2 and Python 3 respectively.  The commands to run pip are `pip` and `pip3` correspondingly. Warning `pip` installs and upgrades Python packages including itself.  However, this can easily lead to a mess.  **Instead we let Debian manage Python at the parent OS level and use `pip` only in virtual environments.**  Commonly used `pip` commands:
+2. Optionally `sudo apt-get -t jessie-backports install python-pip python3-pip` which installs different pip binaries for Python 2 and Python 3 respectively.  The commands to run pip are `pip` and `pip3` correspondingly.  Warning `pip` installs and upgrades Python packages including itself.  However, using `pip` directly in Debian can easily lead to a mess.  Instead **we let Debian manage Python at the parent OS level and use `pip` only in virtual environments.**  Commonly used `pip` commands:
     * `sudo pip list`
     * `sudo pip install <pkg>`
     * `sudo pip install --upgrade <pkg>`
