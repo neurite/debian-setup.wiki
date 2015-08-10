@@ -97,7 +97,7 @@ Git credential helper based on gnome keyring (note this applies to both LXDE and
     * `source data-analysis/bin/activate` would activate the virtual environment.
     * `pip` can then be used to install packages within this virtual environment. In this virtual environment, both `pip` and `pip3` points to the same binary which is Python 3 based. This is because, when we created this virtual environment, we specifically asked for Python 3.
         * `pip install --upgrade pip`
-        * `pip lists` and then upgrade each and every package
+        * `pip list` and then upgrade each and every package
         * `pip install numpy`
         * `pip install scipy`
         * `pip install matplotlib`
