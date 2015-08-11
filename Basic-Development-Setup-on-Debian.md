@@ -12,20 +12,6 @@
 * `make` GNU Make.
 * `check` Check features a simple interface for defining unit tests.
 
-## Python dependencies (optional)
-
-`sudo apt-get install libblas3 libblas-dev liblapack3 liblapack-dev`
-
-Linear algebra package needed by scipy.
-
-`sudo apt-get install libfreetype6 libfreetype6-dev`
-
-FreeType libraries needed by matplotlib.
-
-`sudo apt-get install libffi-dev libssl-dev`
-
-Both are required by the cryptography package.
-
 ## DKMS
 
 `sudo apt-get install dkms`
@@ -91,12 +77,27 @@ Git credential helper based on gnome keyring (note this applies to both LXDE and
 
 ## Python
 
-1. `sudo apt-get -t jessie-backports install python python3`
-2. Optionally `sudo apt-get -t jessie-backports install python-pip python3-pip` which installs different pip binaries for Python 2 and Python 3 respectively.  The commands to run pip are `pip` and `pip3` correspondingly.  Warning `pip` installs and upgrades Python packages including itself.  However, using `pip` directly in Debian can easily lead to a mess.  Instead **we let Debian manage Python at the parent OS level and use `pip` only in virtual environments.**  Commonly used `pip` commands:
+1. Python dependencies (required by certain Python packages)
+
+    ```bash
+    # Linear algebra package needed by scipy
+    sudo apt-get install libblas3 libblas-dev liblapack3 liblapack-dev
+    
+    # FreeType libraries needed by matplotlib
+    sudo apt-get install libfreetype6 libfreetype6-dev
+
+    # Dependencies needed by cryptography
+    sudo apt-get install libffi-dev libssl-dev
+    ```
+
+2. `sudo apt-get -t jessie-backports install python python3`
+
+3. Optionally `sudo apt-get -t jessie-backports install python-pip python3-pip` which installs different pip binaries for Python 2 and Python 3 respectively.  The commands to run pip are `pip` and `pip3` correspondingly.  Warning `pip` installs and upgrades Python packages including itself.  However, using `pip` directly in Debian can easily lead to a mess.  Instead **we let Debian manage Python at the parent OS level and use `pip` only in virtual environments.**  Commonly used `pip` commands:
     * `sudo pip list`
     * `sudo pip install <pkg>`
     * `sudo pip install --upgrade <pkg>`
-3. `sudo apt-get -t jessie-backports install virtualenv`.  This installs `virtualenv` that is based on Python 3. Use it to create Python virtual environments that either Python 2 or Python 3.  Note the default is Python 3.
+
+4. `sudo apt-get -t jessie-backports install virtualenv`.  This installs `virtualenv` that is based on Python 3. Use it to create Python virtual environments that either Python 2 or Python 3.  Note the default is Python 3.
     * For example, `virtualenv --python=python3 data-analysis` would create a virtual environment for doing data analysis. Note that we should not `sudo` it.
     * `source data-analysis/bin/activate` would activate the virtual environment.
     * `pip` can then be used to install packages within this virtual environment. In this virtual environment, both `pip` and `pip3` points to the same binary which is Python 3 based. This is because, when we created this virtual environment, we specifically asked for Python 3.
