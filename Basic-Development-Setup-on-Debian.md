@@ -80,6 +80,10 @@ Git credential helper based on gnome keyring (note this applies to both LXDE and
 1. Python dependencies (required by certain Python packages)
 
     ```bash
+    
+    # Python header files
+    sudo apt-get install python-dev python3-dev
+    
     # Linear algebra package needed by scipy
     sudo apt-get install libblas3 libblas-dev liblapack3 liblapack-dev
     
