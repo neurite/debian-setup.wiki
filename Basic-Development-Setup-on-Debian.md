@@ -12,7 +12,7 @@
 * `make` GNU Make.
 * `check` Check features a simple interface for defining unit tests.
 
-## libblas3, libblas-dev, liblapack3, liblapack-dev, libfreetype6, libfreetype6-dev (optional)
+## Python dependencies (optional)
 
 `sudo apt-get install libblas3 libblas-dev liblapack3 liblapack-dev`
 
@@ -22,11 +22,9 @@ Linear algebra package needed by scipy.
 
 FreeType libraries needed by matplotlib.
 
-## Python cryptography dependencies (optional)
-
 `sudo apt-get install libffi-dev libssl-dev`
 
-Both are required by the Python `cryptography` package.
+Both are required by the cryptography package.
 
 ## DKMS
 
