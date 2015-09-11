@@ -1,6 +1,6 @@
 ## Goals
 
-1. Customize the installation to avoid an overbloated desktop environment
+1. Customize the installation to avoid an overbloated desktop
 2. Have a lean, efficient system for software development
 3. Optimize the performance for SSD
 4. Set up a partition around hardware RAID
@@ -13,7 +13,7 @@
   2. Write the image `dd if=/path/to/iso of=/dev/sdx bs=4096`. `/dev/sdx` is the USB drive where `x` can be any letter. **Double check you are writing to the correct drive**.
   3. When done (may take > 30 min), `eject /dev/sdx`.
   4. On Mac OS X, the command to list block devices is `diskutil list`, the mounted volumes are in `/Volumes`, and the command to unmount is `diskutil unmountDisk`. To eject, use `diskutil eject`.
-3. Some of the non-free firmware may be needed during installation. Debian has a [firmware wiki](https://wiki.debian.org/Firmware) with detailed instructions. Basically you [download](http://cdimage.debian.org/cdimage/unofficial/non-free/firmware/) and unpack the non-free firmware in a `firmware` folder on a removable media (e.g. a USB drive).
+3. Some of the non-free firmware may be needed during installation. Debian has a [firmware wiki](https://wiki.debian.org/Firmware) with detailed instructions. You can [download](http://cdimage.debian.org/cdimage/unofficial/non-free/firmware/) and unpack the non-free firmware in a `firmware` folder on a separate USB drive.
 
 ## Installation
 
