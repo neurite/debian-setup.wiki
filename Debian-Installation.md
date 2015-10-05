@@ -7,7 +7,7 @@
 
 ## Preparation
 
-1. Download [the latest, stable image file](http://www.debian.org/CD/http-ftp/#stable). Only the first iso is needed for installation with internet connection. Or, if you have a reliable internet connection, download the much smaller [network install image](https://www.debian.org/distrib/netinst).
+1. Download [the latest, stable image file](http://www.debian.org/CD/http-ftp/#stable). Only the first ISO is needed for installation with internet connection. Or, if you have a fast internet connection, download the much smaller [network install image](https://www.debian.org/distrib/netinst).
 2. Write the image to a USB drive
   1. Make sure the drive is _not_ mounted. Run `lsblk` and make sure there is no mount point for the device. Otherwise, must `umount` the drive first. For example, `umount /media/usb0` where `/media/usb0` is the mount point of the USB drive.
   2. Write the image `dd if=/path/to/iso of=/dev/sdx bs=4096`. `/dev/sdx` is the USB drive where `x` can be any letter. **Double check you are writing to the correct drive**.
