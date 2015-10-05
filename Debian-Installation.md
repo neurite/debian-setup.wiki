@@ -19,7 +19,7 @@
 
 0. On the motherboard setup, make sure **CSM (or BIOS legacy mode) is disabled in UEFI**. This is to guarantee it boots into the UEFI mode.
 1. Boot to the USB disk. The screen should display "UEFI Installer" in the title; otherwise revisit the UEFI settings of the motherboard.
-2. `Advanced options`, then move to `Expert Install`, but **do not hit Enter yet if you want to set up RAID**
+2. `Advanced options`, then `Expert Install`, but **do not hit Enter yet if you want to set up RAID**
   1. To recognize BIOS RAID, `TAB` (or type `E`) to edit `Expert Install`.
   2. Append `dmraid=true` to the end of the line `linux /install... -- `.
   3. `Ctrl+X` or `F10` to execute the modified command.
