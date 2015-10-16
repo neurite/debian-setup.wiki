@@ -94,12 +94,17 @@ Git credential helper based on gnome keyring (note this applies to both LXDE and
     sudo apt-get install libffi-dev libssl-dev
     ```
 
-2. `sudo apt-get -t jessie-backports install python python3`
+2. `sudo apt-get install python python3`
 
-3. Optionally `sudo apt-get -t jessie-backports install python-pip python3-pip` which installs different pip binaries for Python 2 and Python 3 respectively.  The commands to run pip are `pip` and `pip3` correspondingly.  Warning `pip` installs and upgrades Python packages including itself.  However, using `pip` directly in Debian can easily lead to a mess.  Instead **we let Debian manage Python at the parent OS level and use `pip` only in virtual environments.**  Commonly used `pip` commands:
-    * `sudo pip list`
-    * `sudo pip install <pkg>`
-    * `sudo pip install --upgrade <pkg>`
+3. Core Python packages
+
+    ```bash
+    sudo apt-get install python-pip python3-pip
+    sudo apt-get install python-virtualenv python3-virtualenv
+    sudo apt-get install ipython ipython3
+    sudo apt-get install ipython-notebook ipython3-notebook
+    ```
+    Note that we singled out these packages as core Python packages. We let Debian manage these packages. `pip` can be used to install package. However, using `pip` directly in Debian easily leads to a mess. Instead, we only use `pip` in virtual environments created by `virtualenv`.
 
 4. `sudo apt-get -t jessie-backports install virtualenv`.  This installs `virtualenv` that is based on Python 3. Use it to create Python virtual environments that either Python 2 or Python 3.  Note the default is Python 3.
     * For example, `virtualenv --python=python3 data-analysis` would create a virtual environment for doing data analysis. Note that we should not `sudo` it.
