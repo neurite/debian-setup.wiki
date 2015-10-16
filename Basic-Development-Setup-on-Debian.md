@@ -47,7 +47,7 @@ Note this set up the global configuration for vim. To configure for the current 
 
 ## curl
 
-`sudo apt-get install curl`
+`sudo apt-get install curl wget`
 
 ## csvtool
 
@@ -70,7 +70,7 @@ Git global configuration:
 
 Git credential helper based on gnome keyring (note this applies to both LXDE and GNOME):
 
-1. `sudo apt-get -t wheezy-backports install libgnome-keyring-dev`
+1. `sudo apt-get install libgnome-keyring-dev`
 2. `cd /usr/share/doc/git/contrib/credential/gnome-keyring/`
 3. `sudo make`
 4. `git config --global credential.helper /usr/share/doc/git/contrib/credential/gnome-keyring/git-credential-gnome-keyring`
