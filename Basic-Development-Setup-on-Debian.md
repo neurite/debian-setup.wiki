@@ -117,16 +117,16 @@ Git credential helper based on gnome keyring (note this applies to both LXDE and
     | Python3    | ipython3           | `ipython3`         |
     | Python3    | ipython3-notebook  | `ipython3 notebook`|
 
-4. `sudo apt-get -t jessie-backports install virtualenv`.  This installs `virtualenv` that is based on Python 3. Use it to create Python virtual environments that either Python 2 or Python 3.  Note the default is Python 3.
-    * For example, `virtualenv --python=python3 data-analysis` would create a virtual environment for doing data analysis. Note that we should not `sudo` it.
-    * `source data-analysis/bin/activate` would activate the virtual environment.
-    * `pip` can then be used to install packages within this virtual environment. In this virtual environment, both `pip` and `pip3` points to the same binary which is Python 3 based. This is because, when we created this virtual environment, we specifically asked for Python 3.
+4. Python virtual environments
+    * Go to the directory where the Python virtual environment is deployed. Mine is `~/Applications`.
+    * For example, `virtualenv --python=python3 pyda` would create a python3-based virtual environment for doing data analysis. **Note that we should not `sudo` it**.
+    * Go to the work directory or anywhere, `source data-analysis/bin/activate` would activate the virtual environment.
+    * `pip` can then be used to install packages within this virtual environment. In the example above, both `pip` and `pip3` points to the same binary which is Python 3 based. This is because, when we created this virtual environment, we specifically asked for Python 3.
         * `pip install --upgrade pip`
         * `pip list` and then upgrade each and every package
         * `pip install numpy`
         * `pip install scipy`
         * `pip install matplotlib`
-        * `pip install ipython[all]`
         * `pip install pandas`
         * `pip install sympy`
     * When done, `deactivate` to exit the virtual environment.
@@ -134,12 +134,6 @@ Git credential helper based on gnome keyring (note this applies to both LXDE and
 ## Ruby
 
 `sudo apt-get -t jessie-backports install ruby ruby-dev`
-
-## PostgreSQL
-
-`sudo apt-get -t jessie-backports install postgresql-client`
-
-Install and run the PostgreSQL server from a virtual machine via Docker or Vagrant.
 
 ## Next Step
 
