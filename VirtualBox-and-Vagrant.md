@@ -28,6 +28,12 @@ Or for the newest VirtualBox package, install it from virtualbox.org. Here are s
     1. `mkdir ~/VirtualBoxVMs`
     2. Start VirtualBox. File -> Preferences -> General. Set the Default Machine Folder to `/home/<user>/VirtualBoxVMs`.
 
+## Debian as a Guest System on VirtualBox
+
+Make sure to install the guest additions for better screen resolution
+
+`sudo apt-get install virtualbox-guest-dkms virtualbox-guest-x11`
+
 ## Vagrant
 
 `sudo dpkg -i path/to/the/vagrant/deb/file`
