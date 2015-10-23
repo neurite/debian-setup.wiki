@@ -131,7 +131,7 @@ Git credential helper based on gnome keyring (note this applies to both LXDE and
 
 ## Ruby
 
-`sudo apt-get -t jessie-backports install ruby ruby-dev`
+`sudo apt-get install ruby ruby-dev`
 
 ## Next Step
 
