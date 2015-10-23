@@ -57,9 +57,7 @@ Handy command line tool for handling CSV files based on OCaml.
 
 ## git
 
-`sudo apt-get install git` or
-
-`sudo apt-get upgrade git` if already installed
+`sudo apt-get install git` or `sudo apt-get upgrade git` if already installed
 
 Git global configuration:
 
