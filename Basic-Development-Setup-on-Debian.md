@@ -10,7 +10,7 @@
 * `g++` This is the GNU C++ compiler, a fairly portable optimizing compiler for C++.
 * `gfortran` The GNU Fortran 95 compiler.
 * `make` GNU Make.
-* `check` Check features a simple interface for defining unit tests.
+* `check` A simple interface for defining unit tests.
 
 ## DKMS
 
@@ -82,7 +82,7 @@ Git credential helper based on gnome keyring (note this applies to both LXDE and
     # Python header files
     sudo apt-get install python-dev python3-dev
     
-    # Linear algebra package needed by scipy
+    # Linear algebra packages needed by scipy
     sudo apt-get install libblas3 libblas-dev liblapack3 liblapack-dev
     
     # FreeType libraries needed by matplotlib
