@@ -57,9 +57,9 @@ Handy command line tool for handling CSV files based on OCaml.
 
 ## git
 
-`sudo apt-get -t jessie-backports install git` or
+`sudo apt-get install git` or
 
-`sudo apt-get -t jessie-backports upgrade git` if already installed
+`sudo apt-get upgrade git` if already installed
 
 Git global configuration:
 
