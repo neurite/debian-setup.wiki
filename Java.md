@@ -54,13 +54,13 @@ PATH="${JAVA_HOME}/bin:${PATH}"
 export ANT_HOME="${HOME}/Applications/apache-ant-1.9.4"
 PATH="${ANT_HOME}/bin:${PATH}"
 
-export MAVEN_HOME="${HOME}/Applications/apache-maven-3.2.5"
+export MAVEN_HOME="${HOME}/Applications/apache-maven-3.3.3"
 PATH="${MAVEN_HOME}/bin:${PATH}"
 
 export GROOVY_HOME="{HOME}/Applications/groovy-2.4.0"
 PATH="${GROOVY_HOME}/bin:${PATH}"
 
-export GRADLE_HOME="${HOME}/Applications/gradle-2.3"
+export GRADLE_HOME="${HOME}/Applications/gradle-2.8"
 PATH="${GRADLE_HOME}/bin:${PATH}"
 
 export SCALA_HOME="${HOME}/Applications/scala-2.11.6"
