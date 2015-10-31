@@ -42,28 +42,28 @@
   3. Select the free space to set up the following partitions.
     * `sda` (256 GB SSD)
 
-      | Mount Point | Type | Size   | Mount Options                    | Other    |
-      |-------------|------|--------|----------------------------------|----------|
-      |             | EFI  | 256 MB |                                  | Bootable |
-      | /           | EXT4 | 100 GB | discard, relatime                |          |
-      | /usr/local  | EXT4 | 16 GB  | discard, relatime, nodev         |          |
-      | /opt        | EXT4 | 16 GB  | discard, relatime, nodev         |          |
-      | /home       | EXT4 | 100 GB | discard, relatime, nodev, nosuid |          |
+    | Mount Point | Type | Size   | Mount Options                    | Other    |
+    |-------------|------|--------|----------------------------------|----------|
+    |             | EFI  | 256 MB |                                  | Bootable |
+    | /           | EXT4 | 90 GB  | discard, relatime                |          |
+    | /usr/local  | EXT4 | 25 GB  | discard, relatime, nodev         |          |
+    | /opt        | EXT4 | 25 GB  | discard, relatime, nodev         |          |
+    | /home       | EXT4 | 100 GB | discard, relatime, nodev, nosuid |          |
 
     * `sdb` (1 TB spinning drive)
 
-      | Mount Point | Type | Size   | Mount Options                    | Other    |
-      |-------------|------|--------|----------------------------------|----------|
-      |             | SWAP | 64 GB  |                                  |          |
-      | /var        | EXT4 | 128 GB | relatime, nodev, nosuid          |          |
-      | /tmp        | EXT4 | 128 GB | relatime, nodev, nosuid, noexec  |          |
-      | /stash      | EXT4 | 512 GB | relatime, nodev, nosuid, noexec  |          |
+    | Mount Point | Type | Size   | Mount Options                    | Other    |
+    |-------------|------|--------|----------------------------------|----------|
+    |             | SWAP | 64 GB  |                                  |          |
+    | /var        | EXT4 | 128 GB | relatime, nodev, nosuid          |          |
+    | /tmp        | EXT4 | 128 GB | relatime, nodev, nosuid, noexec  |          |
+    | /stash      | EXT4 | 512 GB | relatime, nodev, nosuid, noexec  |          |
 
     * `RAID10` (RAID)
 
-      | Mount Point | Type | Size   | Mount Options                    | Other     |
-      |-------------|------|--------|----------------------------------|-----------|
-      | /samba      | EXT4 | 4 TB   | relatime, nodev, nosuid, noexec  | largefile |
+    | Mount Point | Type | Size   | Mount Options                    | Other     |
+    |-------------|------|--------|----------------------------------|-----------|
+    | /samba      | EXT4 | 4 TB   | relatime, nodev, nosuid, noexec  | largefile |
 
   4. Installing over existing partitions
     * If we are installing over an existing system, it will show the existing partition as `do not use`.
