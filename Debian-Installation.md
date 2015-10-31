@@ -46,8 +46,8 @@
     |-------------|------|--------|----------------------------------|----------|
     |             | EFI  | 256 MB |                                  | Bootable |
     | /           | EXT4 | 90 GB  | discard, relatime                |          |
-    | /usr/local  | EXT4 | 25 GB  | discard, relatime, nodev         |          |
-    | /opt        | EXT4 | 25 GB  | discard, relatime, nodev         |          |
+    | /usr/local  | EXT4 | 30 GB  | discard, relatime, nodev         |          |
+    | /opt        | EXT4 | 30 GB  | discard, relatime, nodev         |          |
     | /home       | EXT4 | 100 GB | discard, relatime, nodev, nosuid |          |
 
     * `sdb` (1 TB spinning drive)
