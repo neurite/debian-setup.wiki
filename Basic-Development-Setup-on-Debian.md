@@ -99,10 +99,15 @@ Git credential helper based on gnome keyring (note this applies to both LXDE and
     ```bash
     sudo apt-get install python-pip python3-pip
     sudo apt-get install python-virtualenv python3-virtualenv
+    ```
+    Notes: 1) These packages are singled out as core Python packages. We let Debian manage these packages. Alternatively `pip` can be used to install Python packages. However, using `pip` directly in Debian easily leads to a mess. Instead, use `pip` only in virtual environments. You can create virtual environments using `virtualenv`. 2) You can install `ipython` as a Debian package and run it directly. But within a virtual environment, `ipython` needs to be installed explicitly using `pip`.
+
+    ```bash
     sudo apt-get install ipython ipython3
     sudo apt-get install ipython-notebook ipython3-notebook
     ```
-    Notes: 1) These packages are singled out as core Python packages. We let Debian manage these packages. Alternatively `pip` can be used to install Python packages. However, using `pip` directly in Debian easily leads to a mess. Instead, use `pip` only in virtual environments. You can create virtual environments using `virtualenv`. 2) The package name and command sometimes are not the same:
+
+    The package name and the command sometimes are not the same:
 
     | Python     | Package Name       | Command            |
     |------------|--------------------|--------------------|
@@ -122,6 +127,7 @@ Git credential helper based on gnome keyring (note this applies to both LXDE and
     * `pip` can then be used to install packages within this virtual environment. In the example above, both `pip` and `pip3` points to the same binary which is Python 3 based. This is because, when we created this virtual environment, we specifically asked for Python 3.
         * `pip install --upgrade pip` upgrades only the pip within this virtual environment
         * `pip list` and then upgrade each and every package
+        * `pip install ipython[all]` # Must install ipython explicitly within the virtual env
         * `pip install numpy`
         * `pip install scipy`
         * `pip install matplotlib`
