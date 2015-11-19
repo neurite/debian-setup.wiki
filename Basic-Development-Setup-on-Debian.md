@@ -90,9 +90,6 @@ Git credential helper based on gnome keyring (note this applies to both LXDE and
 
     # Dependencies needed by cryptography
     sudo apt-get install libffi-dev libssl-dev
-
-    # Qt, PyQt, IPython Notebook
-    sudo apt-get install libcanberra-gtk-module
     ```
 
 2. `sudo apt-get install python python3`
@@ -102,6 +99,8 @@ Git credential helper based on gnome keyring (note this applies to both LXDE and
     ```bash
     sudo apt-get install python-pip python3-pip
     sudo apt-get install python-virtualenv python3-virtualenv
+    sudo apt-get install ipython ipython3
+    sudo apt-get install ipython-notebook ipython3-notebook
     ```
     Notes: 1) These packages are singled out as core Python packages. We let Debian manage these packages. Alternatively `pip` can be used to install Python packages. However, using `pip` directly in Debian easily leads to a mess. Instead, use `pip` only in virtual environments. You can create virtual environments using `virtualenv`. 2) The package name and command sometimes are not the same:
 
@@ -109,8 +108,12 @@ Git credential helper based on gnome keyring (note this applies to both LXDE and
     |------------|--------------------|--------------------|
     | Python2    | python-pip         | `pip`              |
     | Python2    | python-virtualenv  | ?                  |
+    | Python2    | ipython            | `ipython`          |
+    | Python2    | ipython-notebook   | `ipython notebook` |
     | Python3    | python-pip3        | `pip3`             |
     | Python3    | python3-virtualenv | `virutalenv`       |
+    | Python3    | ipython3           | `ipython3`         |
+    | Python3    | ipython3-notebook  | `ipython3 notebook`|
 
 4. Python virtual environments
     * Go to the directory where the Python virtual environment is deployed. Mine is `~/Applications`.
@@ -119,7 +122,6 @@ Git credential helper based on gnome keyring (note this applies to both LXDE and
     * `pip` can then be used to install packages within this virtual environment. In the example above, both `pip` and `pip3` points to the same binary which is Python 3 based. This is because, when we created this virtual environment, we specifically asked for Python 3.
         * `pip install --upgrade pip` upgrades only the pip within this virtual environment
         * `pip list` and then upgrade each and every package
-        * `pip install ipython[notebook]`
         * `pip install numpy`
         * `pip install scipy`
         * `pip install matplotlib`
