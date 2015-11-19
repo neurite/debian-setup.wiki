@@ -127,7 +127,7 @@ Git credential helper based on gnome keyring (note this applies to both LXDE and
     * `pip` can then be used to install packages within this virtual environment. In the example above, both `pip` and `pip3` points to the same binary which is Python 3 based. This is because, when we created this virtual environment, we specifically asked for Python 3.
         * `pip install --upgrade pip` upgrades only the pip within this virtual environment
         * `pip list` and then upgrade each and every package
-        * `pip install ipython[all]` # Must install ipython explicitly within the virtual env
+        * `pip install ipython[all]`
         * `pip install numpy`
         * `pip install scipy`
         * `pip install matplotlib`
