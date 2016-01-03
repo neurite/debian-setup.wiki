@@ -73,7 +73,7 @@
     * The exception is the swap partition. It is already marked as `F` (format it) and nothing needs to be done for it.
 13. `Install the base system`
   * kernel: `linux-image-amd-64` (this installs the same version but free to upgrade to newer kernel versions)
-  * initrd (initial ram disk): targeted drivers
+  * initrd (initial ram disk): generic (all available drivers)
 14. `Configure the package manager`
   * User network mirror: Yes
   * Protocol: http
@@ -88,10 +88,26 @@
   * Choose only `standard system utilities`, which includes bzip2, dpkg, perl, python, openssl, etc.
   * If you want to install a minimal desktop, make sure do not select any desktop environment. We will install a [[Minimal LXDE]] or a [[Minimal GNOME]] at a later stage.
 16. `Install the GRUB boot loader`
-  * Install the GRUB boot loader to master boot record: Yes
+  * Force GRUB installation to the EFI removable media path: yes
 17. Finish and reboot
   * Set the system clock to UTC: Yes
-  * Remove the USB disk and reboot
+  * Reboot
+18. Notes
+  * Errors like "module dm-raid45" not found can be safely ignored
+19. Nvidia problem
+  1. Boot hangs on normal startup.
+  2. Reboot the system. On the Debian boot screen, choose `Advanced Options` --> `Recovery Mode`. The last output on the screen is "fb: switching to nouveaufb from simple" indicating a problem with nouveau.
+  3. Reboot the system from the USB drive. `Advanced options ...` --> `Rescue mode`.
+  4. After the initial setup of the rescue mode, choose the root file system `/dev/sda2`. Execute a shell there as the root.
+  5. (Re)move `/etc/modprobe.conf`, if present.
+  6. `vi /etc/modprobe.d/nouveau.conf` and add the following 2 lines:
+
+    ```bash
+    blacklist nouveau
+    blacklist lbm-nouveau
+    ```
+
+  7. Exit and reboot from the hard disk.
 
 ## Post-Installation
 
@@ -104,9 +120,8 @@
     2. `cat /proc/sys/vm/vfs_cache_pressure` should show the default value of 100
     3. Edit `/etc/sysctl.conf` and set `vm.swappiness=30` and `vm.vfs_cache_pressure=50`
 2. Package sources `sudo vi /etc/apt/sources.list`
-    1. Since we are not using iso images any more for updates, comment out the line that starts with `deb cdrom:[Debian GNU/Linux ...`.
-    2. Add backports if desired `deb http://mirrors.ocf.berkeley.edu/debian/ jessie-backports main contrib non-free`. For some of the packages we explicitly install, we will want newer versions from backports.
-3. Upgrade kernel via backports (optional)
+  1. Since we are not using iso images any more for updates, comment out the line that starts with `deb cdrom:[Debian GNU/Linux ...`.
+  2. Upgrade kernel via backports (optional)
     1. `sudo apt-get update`.
     2. `sudo apt-get -t jessie-backports dist-upgrade`. Note this command should upgrade a package `linux-image-(blah, blah)-amd64` which is the kernel.
 
