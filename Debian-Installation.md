@@ -3,7 +3,6 @@
 1. Customize the installation to avoid an overbloated desktop
 2. Have a lean, efficient system for software development
 3. Optimize the performance for SSD
-4. Set up a partition around Serial ATA RAID
 
 ## Preparation
 
