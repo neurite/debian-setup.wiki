@@ -19,10 +19,6 @@
 0. On the motherboard setup, make sure **CSM (or BIOS legacy mode) is disabled in UEFI**. This is to guarantee it boots into the UEFI mode.
 1. Boot to the USB disk. The screen should display "UEFI Installer" in the title; otherwise revisit the UEFI settings of the motherboard.
 2. `Advanced options`, then `Expert Install`, but **do not hit Enter yet if you have a work station motherboard and have set up Serial ATA RAID in BIOS**
-  1. To recognize the BIOS RAID, type `E` to edit `Expert Install`.
-  2. On the edit screen, locate the line that starts with `linux /install` and ends with `--- `.
-  3. Append `dmraid=true` to the end of the line so that it becomes like `linux /install.amd/... --- dmraid=true`.
-  4. `F10` (or Ctrl+x) to execute the modified command.
 3. `Choose language`, set locale to `en_US.UTF-8`
 4. `Configure the keyboard`: `American English`
 5. `Detect and mount CD-ROM`. This should recognize the USB drive with the Debian iso as the CD-ROM
