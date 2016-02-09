@@ -1,9 +1,3 @@
-## Goals
-
-1. Customize the installation to avoid an overbloated desktop
-2. Have a lean, efficient system for software development
-3. Optimize the performance for SSD
-
 ## Preparation
 
 1. Download [the latest, stable image file](http://www.debian.org/CD/http-ftp/#stable). Only the first ISO is needed for installation with internet connection. Or, if you have a fast internet connection, download the much smaller [network install image](https://www.debian.org/distrib/netinst).
@@ -87,9 +81,10 @@
 17. Finish and reboot
   * Set the system clock to UTC: Yes
   * Reboot
-18. Notes
-  * Errors like "module dm-raid45" not found can be safely ignored
-19. Nvidia problem
+
+## Post-Installation
+
+1. Nvidia problem
   1. Boot hangs on normal startup.
   2. Reboot the system. On the Debian boot screen, choose `Advanced Options` --> `Recovery Mode`. The last output on the screen is "fb: switching to nouveaufb from simple" indicating a problem with nouveau.
   3. Reboot the system from the USB drive. `Advanced options ...` --> `Rescue mode`.
@@ -103,10 +98,12 @@
     ```
 
   7. Exit and reboot from the hard disk.
-
-## Post-Installation
-
-1. Tune SSD
+2. Package sources `sudo vi /etc/apt/sources.list`
+  1. Since we are not using iso images any more for updates, comment out the line that starts with `deb cdrom:[Debian GNU/Linux ...`.
+  2. Upgrade kernel via backports (optional)
+    1. `sudo apt-get update`.
+    2. `sudo apt-get -t jessie-backports dist-upgrade`. Note this command should upgrade a package `linux-image-(blah, blah)-amd64` which is the kernel.
+3. Tune SSD
   * I/O scheduler (optional, especially the hard disk letter sequence `sdx` is not 100% reliable)
     1. `cat /sys/block/sda/queue/scheduler` should show `CFQ` as the scheduler
     2. `sudo vi /etc/rc.local` and add this line `echo noop > /sys/block/sda/queue/scheduler`
@@ -114,13 +111,6 @@
     1. `cat /proc/sys/vm/swappiness` should show the default value of 60
     2. `cat /proc/sys/vm/vfs_cache_pressure` should show the default value of 100
     3. Edit `/etc/sysctl.conf` and set `vm.swappiness=30` and `vm.vfs_cache_pressure=50`
-2. Package sources `sudo vi /etc/apt/sources.list`
-  1. Since we are not using iso images any more for updates, comment out the line that starts with `deb cdrom:[Debian GNU/Linux ...`.
-  2. Upgrade kernel via backports (optional)
-    1. `sudo apt-get update`.
-    2. `sudo apt-get -t jessie-backports dist-upgrade`. Note this command should upgrade a package `linux-image-(blah, blah)-amd64` which is the kernel.
-
-Now it's time to move on to [[Basic Development Setup on Debian]].
 
 ## Partitioning Notes
 
