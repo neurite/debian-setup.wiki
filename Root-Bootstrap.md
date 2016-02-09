@@ -17,7 +17,7 @@ Git credential helper based on gnome keyring (note this applies to both LXDE and
 3. `sudo make`
 4. `git config --global credential.helper /usr/share/doc/git/contrib/credential/gnome-keyring/git-credential-gnome-keyring`
 
-##### Python
+##### python
 
 Install only core Python packages at the OS level. The core Python packages include `python`, `python3`, `python-pip`, `python3-pip`, and `virtualenv`.
 
