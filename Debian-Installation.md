@@ -91,12 +91,12 @@
   4. After the initial setup of the rescue mode, choose the root file system `/dev/sda2`. Execute a shell there as the root.
   5. (Re)move `/etc/modprobe.conf`, if present.
   6. `vi /etc/modprobe.d/nouveau.conf` and add the following 2 lines:
-
+    
     ```bash
     blacklist nouveau
     blacklist lbm-nouveau
     ```
-
+    
   7. Exit and reboot from the hard disk.
 2. Package sources `sudo vi /etc/apt/sources.list`
   1. Since we are not using iso images any more for updates, comment out the line that starts with `deb cdrom:[Debian GNU/Linux ...`.
