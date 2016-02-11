@@ -25,4 +25,4 @@ Python environments, such as the SciPy stack, will be set up locally via `virtua
 
 Do not run `pip` directly. Run `pip` only in virtual environments.
 
-Certain dependencies, such as `libblas3`, `libblas-dev`, `liblapack3`, `liblapack-dev` needed by the SciPy stack, need to be installed explicitly.
+Certain dependencies, such as `libblas3`, `libblas-dev`, `liblapack3`, `liblapack-dev` needed by the SciPy virtual environment, need to be installed explicitly.
