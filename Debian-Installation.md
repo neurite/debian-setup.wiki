@@ -91,7 +91,7 @@
   2. Reboot the system. On the Debian boot screen, choose `Advanced Options` --> `Recovery Mode`. The last output on the screen is "fb: switching to nouveaufb from simple" indicating a problem with nouveau.
   3. Reboot the system from the USB drive. `Advanced options ...` --> `Rescue mode`.
   4. After the initial setup of the rescue mode, choose the root file system `/dev/sda2`. Execute a shell there as the root.
-  5. (Re)move `/etc/modprobe.conf`, if present.
+  5. Move `/etc/modprobe.conf` to backup, if present.
   6. `vi /etc/modprobe.d/nouveau.conf` and add the following 2 lines:
     
     ```bash
