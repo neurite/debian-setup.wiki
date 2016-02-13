@@ -14,21 +14,21 @@
 1. Boot to the USB disk. The screen should display "UEFI Installer" in the title; otherwise revisit the UEFI settings of the motherboard.
 2. `Advanced options`, then `Expert Install`.
   * Note, **do not hit Enter yet**, if you want to set up [Serial ATA RAID](https://wiki.debian.org/DebianInstaller/SataRaid).
-  * I _used to_ have SATA RAID but I have switched to software RAID.
-3. `Choose language`, set locale to `en_US.UTF-8`
-4. `Configure the keyboard`: `American English`
-5. `Detect and mount CD-ROM`. This should recognize the USB drive with the Debian iso as the CD-ROM
-6. `Load installer components from CD`: Choose none
+  * I _used to_ have SATA RAID. But this feature does not seem to be well supported. I have since switched to software RAID.
+3. `Choose language`, set locale to `en_US.UTF-8`.
+4. `Configure the keyboard`: `American English`.
+5. `Detect and mount CD-ROM`. This should recognize the USB drive with the Debian iso as the CD-ROM.
+6. `Load installer components from CD`: Choose none.
 7. `Detect network hardware`
-8. `Configure the network`. Auto-configure `yes` as we are using DHCP. Specify the host name. Leave the domain name empty
+8. `Configure the network`. Auto-configure `yes` as we are using DHCP. Specify the host name. Leave the domain name empty.
 9. `Set up users and passwords`
   * `Enable shadow passwords`: `Yes`
   * `Allow login as root`: `No`
 10. `Configure the clock`
   * `Set the clock using NTP`: `Yes`
 11. `Detect disks`
-12. `Partition disks`. Partitioning method: `Manual`
-  1. Select the disk to partition. **Note that, if you have set up RAID in the BIOS and have correctly edited the command `Expert Install`, the RAID should appear here as a single disk.**
+12. `Partition disks`. Partitioning method: `Manual`.
+  1. Select the disk to partition. **Note that, if you have set up RAID in the BIOS and have correctly edited the command `Expert Install`, the RAID should appear here as a single disk**.
   2. Partition table type: **gpt**.
   3. Select the free space to set up the following partitions.
     * `sda` (256 GB SSD)
