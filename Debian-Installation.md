@@ -128,7 +128,7 @@
 3. Recommended partitions
   * `/usr/local` installs packages, built by the user (via `make install`), outside the system's package manager.
   * `/opt` installs self-contained packages.
-  * `/var` package cache (note that packages need to be executed from here, so do not set the `no exec` flag), spool (for mail, printing), logs.
+  * `/var` package cache (note that packages may be executed here, so do not set the `no exec` flag), spool (for mail, printing), logs.
 4. Useful commands
   * `fdisk -l` or `gdisk -l` to list partitions.
   * `mkfs` to build a Linux file system on a hard disk partition.
