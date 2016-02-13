@@ -1,4 +1,4 @@
-(\* indicates the tasks that are most often used)
+\* indicates the tasks that are most often used
 
 * `apt-get update` \*
 
