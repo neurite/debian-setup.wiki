@@ -105,6 +105,14 @@
   2. Upgrade kernel via backports (optional)
     1. `sudo apt-get update`.
     2. `sudo apt-get -t jessie-backports dist-upgrade`. Note this command should upgrade a package `linux-image-(blah, blah)-amd64` which is the kernel.
+3. Tune SSD
+  * I/O scheduler (optional, especially the hard disk letter sequence `sdx` is not 100% reliable)
+    1. `cat /sys/block/sda/queue/scheduler` should show `CFQ` as the scheduler
+    2. `sudo vi /etc/rc.local` and add this line `echo noop > /sys/block/sda/queue/scheduler`
+  * swappiness (only if we are swapping on the SSD; even better set up swap on a spinning disk)
+    1. `cat /proc/sys/vm/swappiness` should show the default value of 60
+    2. `cat /proc/sys/vm/vfs_cache_pressure` should show the default value of 100
+    3. Edit `/etc/sysctl.conf` and set `vm.swappiness=30` and `vm.vfs_cache_pressure=50`
 
 ## Partitioning Notes
 
@@ -131,11 +139,3 @@
 
 1. https://wiki.archlinux.org/index.php/Solid_State_Drives
 2. http://apcmag.com/how-to-maximise-ssd-performance-with-linux.htm
-3. Tune SSD
-  * I/O scheduler (optional, especially the hard disk letter sequence `sdx` is not 100% reliable)
-    1. `cat /sys/block/sda/queue/scheduler` should show `CFQ` as the scheduler
-    2. `sudo vi /etc/rc.local` and add this line `echo noop > /sys/block/sda/queue/scheduler`
-  * swappiness (only if we are swapping on the SSD; even better set up swap on a spinning disk)
-    1. `cat /proc/sys/vm/swappiness` should show the default value of 60
-    2. `cat /proc/sys/vm/vfs_cache_pressure` should show the default value of 100
-    3. Edit `/etc/sysctl.conf` and set `vm.swappiness=30` and `vm.vfs_cache_pressure=50`
