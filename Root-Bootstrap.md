@@ -6,7 +6,7 @@ Run [the root-bootstrap.sh script](https://github.com/neurite/debian-setup/blob/
   ./root-bootstrap.sh
   ```
 
-Machines will reboot at the end of the script.
+Machine will reboot at the end of the script.
 
 ##### git
 
