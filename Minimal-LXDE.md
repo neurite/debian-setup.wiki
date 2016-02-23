@@ -15,7 +15,7 @@ Before you start, **make sure you don't already have a desktop installed**. Foll
     * LightDM - Cross-desktop display manager, can use various front-ends written in any toolkit.
 2. Install a light-weight display manager. `sudo apt-get install lightdm` to install the light-weight display manager. This installs 166 new packages including the X server drivers, acl, dbus, lightdm, lightdm-gtk-greeter.
 3. After reboot, should see the login screen with only the default x-session available.
-4. Can't really log in at this point though. The desktop loading sequence: LightDM -> LXSession -> OpenBox, LXDE. Need to Ctrl-Alt-F1 to open `tty1` to install LXDE (see blow).
+4. Can't really log in at this point though. The desktop loading sequence: LightDM --> LXSession --> OpenBox, LXDE. Need to Ctrl-Alt-F1 to open `tty1` to install LXDE (see blow).
 
 ## Minimal LXDE
 
