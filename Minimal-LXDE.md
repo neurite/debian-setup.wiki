@@ -8,7 +8,7 @@ Before you start, **make sure you don't already have a desktop installed**. Foll
 
 `sudo apt-get install lightdm`
 
-1. From the ArchWiki, "A display manager, or login manager, is typically a graphical user interface that is displayed at the end of the boot process in place of the default shell." Possible candidates:
+1. From ArchWiki, "A display manager, or login manager, is typically a graphical user interface that is displayed at the end of the boot process in place of the default shell." Possible candidates:
     * CDM (Console Display Manager) - ultra-minimalistic, yet full-featured login manager written in bash.
     * SLiM (Simple Login Manager) - lightweight and elegant graphical login solution.
     * LXDM - LXDE Display Manager. This is the default display manager for LXDE. Can be used independent of the LXDE desktop environment.
