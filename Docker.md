@@ -43,16 +43,3 @@ Depending on how Docker is installed, run either of the commands below,
 
 * `sudo /usr/share/docker-engine/contrib/mkimage.sh -t neurite/minbase debootstrap --variant=minbase stable`
 * `sudo /usr/share/docker.io/contrib/mkimage.sh -t neurite/minbase debootstrap --variant=minbase stable`
-
-
-
-
-
-
-
-
-`docker version`
-`sudo docker version`
-`sudo groupadd docker`
-`sudo gpasswd -a ${USER} docker`
-`sudo service docker restart`
