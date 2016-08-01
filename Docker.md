@@ -30,6 +30,8 @@ Add user to the `docker` group so that the user can access the docker daemon wit
 
 # Create a Debian Image
 
+Note both options require the disk partition is set `exec` and `dev`. To keep the host safe, create the images on a Debian virtual machine.
+
 ### Follow [the debian-docker repository](https://github.com/jmtd/debian-docker) at GitHub
 
 1. Dependencies include `debootstrap` (`sudo apt-get -t jessie-backports install debootstrap`) and `make`.
@@ -37,11 +39,10 @@ Add user to the `docker` group so that the user can access the docker daemon wit
 
 ### Use Docker's `mkimage.sh`
 
+Depending on how Docker is installed, run either of the commands below,
 
-
-`sudo apt-get install gcc g++ gfortran make check`
-`sudo apt-get install dowck.io`
-`sudo apt-get install debootstrap`
+* `sudo /usr/share/docker-engine/contrib/mkimage.sh -t neurite/minbase debootstrap --variant=minbase stable`
+* `sudo /usr/share/docker.io/contrib/mkimage.sh -t neurite/minbase debootstrap --variant=minbase stable`
 
 
 
