@@ -30,7 +30,7 @@ Or for the newest VirtualBox package, install it from virtualbox.org. Here are s
 
 ## Debian as a Guest System on VirtualBox
 
-Make sure to install the guest additions for better screen resolution
+In the guest system, the virtual machine, make sure to install the guest additions for better screen resolution,
 
 `sudo apt-get install virtualbox-guest-dkms virtualbox-guest-x11`
 
