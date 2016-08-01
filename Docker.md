@@ -1,3 +1,5 @@
+# Install Docker
+
 ### Install from the Docker repository
 
 To install the newest version of Docker, follow [this excellent document](https://docs.docker.com/engine/installation/linux/debian/). Here is a quick summary of what I did,
@@ -26,6 +28,16 @@ Add user to the `docker` group so that the user can access the docker daemon wit
 ### Install from the Debian repository
 
 `sudo apt-get -t jessie-backports install docker.io`
+
+# Create a Debian Image
+
+### Follow [the `debian-docker` repository](https://github.com/jmtd/debian-docker) at GitHub
+
+1. Dependencies include `debootstrap` (`sudo apt-get -t jessie-backports install debootstrap`) and `make`.
+2. At the project root, run `sudo make prefix=neurite`. Optionally can set the mirror to your favorite one, e.g.  `mirror=http://mirrors.ocf.berkeley.edu/debian/`.
+
+### Use Docker's `mkimage.sh`
+
 
 
 `sudo apt-get install gcc g++ gfortran make check`
