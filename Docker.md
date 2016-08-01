@@ -25,7 +25,7 @@ Add user to the `docker` group so that the user can access the docker daemon wit
 
 ### Install from the Debian repository
 
-
+`sudo apt-get -t jessie-backports install docker.io`
 
 
 `sudo apt-get install gcc g++ gfortran make check`
