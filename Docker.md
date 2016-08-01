@@ -13,7 +13,6 @@ To install the newest version of Docker, follow [this excellent document](https:
 Add user to the `docker` group so that the user can access the docker daemon without `sudo`.
 
     ```
-
     # Add the docker group if it doesn't already exist.
     $ sudo groupadd docker
     
@@ -23,7 +22,6 @@ Add user to the `docker` group so that the user can access the docker daemon wit
     
     # Restart the Docker daemon.
     $ sudo service docker restart
-
     ```
 
 ### Install from the Debian repository
