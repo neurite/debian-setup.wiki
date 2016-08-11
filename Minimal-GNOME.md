@@ -1,8 +1,12 @@
 ### GNOME
 
+If you want a typical yet basic desktop based on the very popular GNOME, install `gnome-core`,
+
 `sudo apt-get install gnome-core`
 
-Good if you want a typical yet basic desktop based on the very popular GNOME.
+If the above command gives you dependency errors, try the backports,
+
+`sudo apt-get -t jessie-backports gnome-core`
 
 ### VPN
 
