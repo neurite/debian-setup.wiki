@@ -15,7 +15,7 @@ Certain dependencies, such as `libblas3`, `libblas-dev`, `liblapack3`, `liblapac
 apt-get -q -y install python-dev python3-dev
 
 #### Linear algebra packages needed by numpy and scipy
-# If the Debian packages, python-numpy amd python-scipy, were installed,
+# If the Debian packages, python-numpy and python-scipy, were installed,
 # these dependencies would be pulled in automatically as transitive dependencies. 
 # However, if numpy or scipy are installed only in virtual environments,
 # these linear algebra packages must be installed explicitly. The same can be
