@@ -30,14 +30,14 @@ Alternatively, Docker can be installed from the Debian package repository. The D
 
 `sudo apt-get -t jessie-backports install docker.io`
 
-# Create a Debian Image
+# Create a (Clean) Debian Image
 
-Note both options require the disk partition is set `exec` and `dev`. To keep the host safe, create the images on a Debian virtual machine.
+Note both options require the disk partition is set `exec` and `dev`. To keep the host safe, create the images on a Debian virtual machine (see [VirtualBox]).
 
 ### Follow [the debian-docker repository](https://github.com/jmtd/debian-docker) at GitHub
 
 1. Dependencies include `debootstrap` (`sudo apt-get -t jessie-backports install debootstrap`) and `make`.
-2. At the project root, run `sudo make prefix=neurite`. Optionally can set the mirror to your favorite one, e.g.  `mirror=http://mirrors.ocf.berkeley.edu/debian/`.
+2. At the project root, run `sudo make prefix=<docker user name>`. Optionally can set the mirror to your favorite one, e.g.  `mirror=http://mirrors.ocf.berkeley.edu/debian/`.
 
 ### Use Docker's `mkimage.sh`
 
