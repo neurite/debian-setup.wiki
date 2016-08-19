@@ -34,7 +34,7 @@ Alternatively, Docker can be installed from the Debian package repository. The D
 
 The instructions below are ways to create your own Docker image of Debian.
 
-Note both options require the disk partition is set `exec` and `dev`. To keep the host safe, create the images on a Debian virtual machine (see [VirtualBox]).
+Note both options require the disk partition is set `exec` and `dev`. To keep the host safe, create the images on a Debian virtual machine (see [[VirtualBox]]).
 
 ### Follow [the debian-docker repository](https://github.com/jmtd/debian-docker) at GitHub
 
