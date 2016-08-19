@@ -2,6 +2,8 @@
 
 This is the preferred approach.
 
+Here is a useful tip. Before running the installation script on the Debian box, try it on [VirtualBox] first.
+
 1. Download [the miniconda installation script](http://conda.pydata.org/miniconda.html). I downloaded the one of Python 3.5 for 64-bit system.
 2. As the download URL is not https, make sure to verify the MD5 `md5sum Miniconda3-latest-Linux-x86_64.sh`.
 3. Run the install script `bash Miniconda3-latest-Linux-x86_64.sh`. **Do NOT sudo it**.
