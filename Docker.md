@@ -32,16 +32,18 @@ Alternatively, Docker can be installed from the Debian package repository. The D
 
 # Create a (Clean) Debian Image
 
+The instructions below are ways to create your own Docker image of Debian.
+
 Note both options require the disk partition is set `exec` and `dev`. To keep the host safe, create the images on a Debian virtual machine (see [VirtualBox]).
 
 ### Follow [the debian-docker repository](https://github.com/jmtd/debian-docker) at GitHub
 
 1. Dependencies include `debootstrap` (`sudo apt-get -t jessie-backports install debootstrap`) and `make`.
-2. At the project root, run `sudo make prefix=<docker user name>`. Optionally can set the mirror to your favorite one, e.g.  `mirror=http://mirrors.ocf.berkeley.edu/debian/`.
+2. At the project root, run `sudo make prefix=<your docker user name>`. Optionally can set the mirror to your favorite one, e.g.  `mirror=http://mirrors.ocf.berkeley.edu/debian/`.
 
 ### Use Docker's `mkimage.sh`
 
 Depending on how Docker is installed, run either of the commands below,
 
-* `sudo /usr/share/docker-engine/contrib/mkimage.sh -t neurite/minbase debootstrap --variant=minbase stable`
-* `sudo /usr/share/docker.io/contrib/mkimage.sh -t neurite/minbase debootstrap --variant=minbase stable`
+* `sudo /usr/share/docker-engine/contrib/mkimage.sh -t <your docker user name>/minbase debootstrap --variant=minbase stable`
+* `sudo /usr/share/docker.io/contrib/mkimage.sh -t <your docker user name>/minbase debootstrap --variant=minbase stable`
