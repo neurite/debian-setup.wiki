@@ -9,7 +9,7 @@ This is the preferred approach.
 
 ### Debian Python Packages
 
-Install core Python packages at the OS level. Manage Python environments using virtualenv.
+Alternatively, install core Python packages at the OS level and manage Python environments using virtualenv.
 
 Tip: Never run `pip` directly. Run `pip` only in virtual environments.
 
