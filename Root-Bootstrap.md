@@ -1,3 +1,5 @@
+### The bootstrap script
+
 Run [the root-bootstrap.sh script](https://github.com/neurite/debian-setup/blob/master/root-bootstrap.sh) as root:
 
   ```bash
