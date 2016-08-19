@@ -1,0 +1,48 @@
+### Conda
+
+This is the preferred approach.
+
+### Debian Python Packages
+
+Install core Python packages at the OS level. Manage Python environments using virtualenv. Tip: Never run `pip` directly. Run `pip` only in virtual environments.
+
+The core Python packages include `python`, `python3`, `python-pip`, `python3-pip`, and `virtualenv`.
+
+Certain dependencies, such as `libblas3`, `libblas-dev`, `liblapack3`, `liblapack-dev` needed by the SciPy virtual environment, need to be installed explicitly.
+
+```bash
+### Python header files
+apt-get -q -y install python-dev python3-dev
+
+#### Linear algebra packages needed by numpy and scipy
+# If the Debian packages, python-numpy amd python-scipy, were installed,
+# these dependencies would be pulled in automatically as transitive dependencies. 
+# However, if numpy or scipy are installed only in virtual environments,
+# these linear algebra packages must be installed explicitly. The same can be
+# said for other Python dependencies.
+apt-get -q -y install libblas3 libblas-dev liblapack3 liblapack-dev
+
+### FreeType libraries needed by matplotlib
+apt-get -q -y install libfreetype6 libfreetype6-dev
+
+### Dependencies needed by cryptography
+apt-get -q -y install libffi-dev libssl-dev
+
+### Core python packages
+apt-get -q -y install python python-pip python3 python3-pip virtualenv
+
+### aws command-line
+apt-get -q -y install python3-boto awscli
+
+### Uncomment the following if the scipy stack is to be installed natively
+# SciPy stack for Python 2
+# apt-get -q -y install ipython ipython-notebook
+# apt-get -q -y install python-numpy python-matplotlib python-scipy
+# apt-get -q -y install python-pandas python-sklearn python-sympy
+# Scipy stack for Python 3
+# Note for jessie this is incomplete missing sympy and sklearn
+# apt-get -q -y install ipython3 ipython3-notebook
+# apt-get -q -y install python3-numpy python3-matplotlib python3-scipy
+# apt-get -q -y install python3-pandas
+```
+
