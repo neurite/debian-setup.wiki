@@ -24,13 +24,13 @@ openjdk-8-doc
 
 ## Notes of Java Applications
 
-All of the Java applications are self-contained. Instead of installing them via `apt-get`, do the following for each app:
+All of the Java tools can be self-contained. Instead of installing them via `apt-get`, do the following for each app:
 
 1. Download the latest release version
 2. Save the download in `~/Packages`
 3. Unpack it in `~/Applications`
 4. Customize the app configuration (optional)
-5. Add the executable the `PATH` environment variable
+5. Add the executable to the `PATH` environment variable
 
 Install the following Java apps following the above steps:
 
