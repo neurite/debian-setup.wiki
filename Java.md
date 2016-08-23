@@ -48,19 +48,20 @@ Install the following Java apps following the above steps:
 Add the following to `~/.bashrc`:
 
 ```bash
-export JAVA_HOME="/usr/lib/jvm/java-7-openjdk-amd64"
-PATH="${JAVA_HOME}/bin:${PATH}"
+# $JAVA_HOME is needed by certain Java apps.
+# But no need to add $JAVA_HOME on $PATH; Java should already be on $PATH
+export JAVA_HOME="/usr/lib/jvm/java-8-openjdk-amd64"
 
 export ANT_HOME="${HOME}/Applications/apache-ant-1.9.4"
 PATH="${ANT_HOME}/bin:${PATH}"
 
-export MAVEN_HOME="${HOME}/Applications/apache-maven-3.3.3"
+export MAVEN_HOME="${HOME}/Applications/apache-maven-3.3.9"
 PATH="${MAVEN_HOME}/bin:${PATH}"
 
 export GROOVY_HOME="{HOME}/Applications/groovy-2.4.0"
 PATH="${GROOVY_HOME}/bin:${PATH}"
 
-export GRADLE_HOME="${HOME}/Applications/gradle-2.8"
+export GRADLE_HOME="${HOME}/Applications/gradle-3.0"
 PATH="${GRADLE_HOME}/bin:${PATH}"
 
 export SCALA_HOME="${HOME}/Applications/scala-2.11.6"
