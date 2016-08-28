@@ -38,7 +38,7 @@ Note both options require the disk partition is set `exec` and `dev`. To keep th
 
 ### Follow [the debian-docker repository](https://github.com/jmtd/debian-docker) at GitHub
 
-1. Dependencies include `debootstrap` (`sudo apt-get -t jessie-backports install debootstrap`) and `make`.
+1. Dependencies include `debootstrap` (`sudo apt-get -t jessie-backports install debootstrap`), `make`, and `docker`.
 2. At the project root, run `sudo make prefix=<your docker user name>`. Optionally can set the mirror to your favorite one, e.g.  `mirror=http://mirrors.ocf.berkeley.edu/debian/`.
 
 ### Use Docker's `mkimage.sh`
