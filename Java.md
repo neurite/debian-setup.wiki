@@ -87,7 +87,7 @@ https://wiki.debian.org/EnvironmentVariables):
 
 1. Download Eclipse Standard Edition, save it to `~/Packages`, unpack it in `~/Applications`.
 
-2. The unpacked Eclipse is in folder `eclipse`. Rename it to the full name of that of the downloaded package, e.g. eclipse-standard-kepler-SR2, so that a) we can track the version of Eclipse and b) multiple distributions of Eclipse can coexist.
+2. The unpacked Eclipse is in folder `eclipse`. Rename it to the full name of that of the downloaded package, e.g. eclipse-java-neon-1a, so that a) we can track the version of Eclipse and b) multiple distributions of Eclipse can coexist.
 
 3. `vim [eclipse-folder]\eclipse.ini`, add:
 
@@ -113,8 +113,8 @@ https://wiki.debian.org/EnvironmentVariables):
     [Desktop Entry]
     Name=Eclipse Java
     Comment=Java IDE
-    Exec=/home/<usr>/Applications/eclipse-standard-kepler-SR2/eclipse
-    Icon=/home/<usr>/Applications/eclipse-standard-kepler-SR2/icon.xpm
+    Exec=/home/<usr>/Applications/eclipse-java-neon-1a/eclipse
+    Icon=/home/<usr>/Applications/eclipse-java-neon-1a/icon.xpm
     Terminal=false
     Type=Application
     Categories=Development;Programming;IDE;
