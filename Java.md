@@ -39,6 +39,7 @@ Install the following Java apps following the above steps:
 * [Groovy](http://www.google.com/search?q=groovy+download)
 * [Gradle](http://www.google.com/search?q=gradle+download)
 * [Grails](http://www.google.com/search?q=grails+download)
+* [JMeter](http://www.google.com/search?q=apache+jmeter+download)
 * [Scala](http://www.google.com/search?q=scala+download)
 * [sbt](http://www.google.com/search?q=sbt+download)
 * [Play Framework](http://www.google.com/search?q=play+framework+download)
