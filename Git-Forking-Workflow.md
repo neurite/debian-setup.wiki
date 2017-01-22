@@ -13,27 +13,32 @@ Whereas a fork focuses on **development**:
 1. Master branch in sync with that of the main repo
 2. Dev (or feature) branches
 
-### Setup
+## Setup
 
-##### Make the default permission READ for the organization
+### Make "Read" the default permission for the organization
 
-This is optional. On the organization's page, choose the "Settings" tab, then "Member privileges". Set the default repository permission to "Read".
+This is optional. On the organization's page, click the "Settings" tab, then "Member privileges". Set the default repository permission to "Read".
 
-##### Restrict who can push to the branch
+### Restrict who can push to the branch
 
-On the repo's page, click "Settings", then "Branches". Choose the (master) branch to protect. Check "Restrict who can push to this branch".
+On the repo's page, click "Settings", then "Branches". Choose the (master) branch to protect. Check "Restrict who can push to this branch" and save the changes.
 
-### Development
+## Development
 
-##### Sync with the main repo
+Here are repo names used in the description of the workflows:
+
+  * main: the main repo (note this is often called upstream)
+  * origin: the developer's fork
+
+### Sync with the main repo
 
 1. `git checkout master` -- check out the local master branch
-2. `git pull --rebase main master` -- update the local master branch with that of the main repo, rebase to avoid a merge commit which is unnecessary
+2. `git pull --rebase main master` -- update the local master branch with that of the main repo, rebase to avoid a merge commit which is unnecessary here
 3. `git push origin master` -- update the fork's master branch
 
-##### Develop on a dev branch
+### Develop on a dev branch
 
-Note always create a new branch for new development work. The main may rewrite history, for example, by squash merging. The new branch is always merged into the main' master by pull requests. It can be deleted after the work is done (merged).
+Note it recommends to always create a new branch for new development work. That is to say, do not reuse branches for development. The main repo may rewrite development history, for example, by squash merging commits. Syncing up with the main repo after merge creates "shadow" commits on the development branch. To solve the problem always sync up on the master branch. Development is always done on a newly created development branch. The new branch is always merged into the main' master by pull requests. It can be deleted after the work is done (merged).
 
 1. `git checkout -b dev` -- create a new dev branch of the local master and check it out
 2. Development work
@@ -44,7 +49,7 @@ Note always create a new branch for new development work. The main may rewrite h
   2. `git branch -d dev`
   3. `git push origin :dev`
 
-### Release
+## Release
 
 The idea is that the master branch is hooked to the integration stack. Commits to the master branch are automatically deployed to the integration stack and are continuously tested.
 
