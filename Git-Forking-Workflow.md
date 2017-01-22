@@ -52,7 +52,7 @@ Whereas the release branch is hooked to the staging stack. Specific commits on t
 
 Merging to release is fast-forward only `git merge --ff-only <commit>`.
 
-A release branch makes it easier to receive hot patches.
+A release branch makes it easier to receive hot patches. Patch is made on the release branch and merged back to the master branch.
 
 ### Resources
 
