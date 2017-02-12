@@ -6,7 +6,7 @@ If you want a typical yet basic desktop based on the very popular GNOME, install
 
 If the above command gives you dependency errors, try the backports,
 
-`sudo apt-get -t jessie-backports gnome-core`
+`sudo apt-get -t jessie-backports install gnome-core`
 
 ### VPN
 
