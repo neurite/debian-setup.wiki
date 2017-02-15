@@ -16,20 +16,17 @@ Open the Terminal and use below command to edit sources.list
 
 Append below text to the list end
 
-```
-deb http://dl.google.com/linux/chrome/deb/ stable main
-```
+`deb http://dl.google.com/linux/chrome/deb/ stable main`
+
 Then use wget to download public key,
-```
-wget https://dl-ssl.google.com/linux/linux_signing_key.pub
-sudo apt-key add linux_signing_key.pub
-```
+
+`wget https://dl-ssl.google.com/linux/linux_signing_key.pub`
+`sudo apt-key add linux_signing_key.pub`
+
 Now update local package and install chrome stable version
 
-```
-sudo apt-get update
-sudo apt-get install google-chrome-stable
-```
+`sudo apt-get update`
+`sudo apt-get install google-chrome-stable`
 
 ### VPN
 
