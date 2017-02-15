@@ -10,7 +10,7 @@ If the above command gives you dependency errors, try the backports,
 
 ### Google Chrome
 
-Open the Terminal and use below command to edit sources.list
+Open the `Terminal` and use below command to edit sources.list
 
 `sudo gedit /etc/apt/sources.list`
 
@@ -18,7 +18,7 @@ Append below text to the list end
 
 `deb http://dl.google.com/linux/chrome/deb/ stable main`
 
-Then use wget to download public key,
+Then use `Wget` to download public key,
 
 `wget https://dl-ssl.google.com/linux/linux_signing_key.pub`
 `sudo apt-key add linux_signing_key.pub`
