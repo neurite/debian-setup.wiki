@@ -10,7 +10,7 @@ If the above command gives you dependency errors, try the backports,
 
 Alternatively, also will install just the GNOME shell, pretty lean and mean
 
-`sudo apt install gdm3 xserver-xorg-legacy`
+`sudo apt-get install gdm3 xserver-xorg-legacy`
 
 Note:
 
