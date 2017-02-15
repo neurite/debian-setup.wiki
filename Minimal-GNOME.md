@@ -10,9 +10,11 @@ If the above command gives you dependency errors, try the backports,
 
 ### Google Chrome
 
-`sudo nano /etc/apt/sources.list`
+Open the Terminal and use below command to edit sources.list
 
-Append the text to the end in list
+`sudo gedit /etc/apt/sources.list`
+
+Append below text to the list end
 
 ```
 deb http://dl.google.com/linux/chrome/deb/ stable main
