@@ -11,7 +11,9 @@ If the above command gives you dependency errors, try the backports,
 ### Google Chrome
 
 `sudo nano /etc/apt/sources.list`
+
 Append the text to the end in list
+
 ```
 deb http://dl.google.com/linux/chrome/deb/ stable main
 ```
@@ -21,8 +23,11 @@ wget https://dl-ssl.google.com/linux/linux_signing_key.pub
 sudo apt-key add linux_signing_key.pub
 ```
 Now update local package and install chrome stable version
+
+```
 sudo apt-get update
 sudo apt-get install google-chrome-stable
+```
 
 ### VPN
 
