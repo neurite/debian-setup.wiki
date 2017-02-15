@@ -8,6 +8,17 @@ If the above command gives you dependency errors, try the backports,
 
 `sudo apt-get -t jessie-backports install gnome-core`
 
+Alternatively, also will install just the GNOME shell, pretty lean and mean
+
+`sudo apt install gdm3 xserver-xorg-legacy`
+
+Note:
+
+This is a pre-release of Debian Strech
+
+Need to add xserver-xorg-legacy otherwise it will not work, might be related to this bug https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=801749
+
+
 ### Google Chrome
 
 Open the `Terminal` and use below command to edit sources.list
