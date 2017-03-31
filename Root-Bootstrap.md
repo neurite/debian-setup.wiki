@@ -1,14 +1,25 @@
 ### The bootstrap script
 
-Install git `sudo apt-get install git`
+Install git
 
-Clone this repository `https://github.com/neurite/debian-setup.git`
+  ```bash
+  sudo apt-get install git
+  ```
+
+Clone this repository
+
+  ```bash
+  mkdir -p ~/Workspace
+  cd ~/Workspace
+  git clone https://github.com/neurite/debian-setup.git
+  ```
 
 Run [the root-bootstrap.sh script](https://github.com/neurite/debian-setup/blob/master/root-bootstrap.sh) as root:
 
   ```bash
-  sudo su -
+  cd ~/Workspace/debian-setup
   chmod +x root-bootstrap.sh
+  sudo su
   ./root-bootstrap.sh
   ```
 
