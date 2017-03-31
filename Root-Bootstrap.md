@@ -1,3 +1,7 @@
+### Prerequisites
+
+Make sure you have edited `/etc/apt/sources.list` to comment out the CD-ROM source.
+
 ### The bootstrap script
 
 Install git
