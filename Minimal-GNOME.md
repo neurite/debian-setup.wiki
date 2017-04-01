@@ -8,34 +8,34 @@ If the above command gives you dependency errors, try the backports,
 
 `sudo apt-get -t jessie-backports install gnome-core`
 
-Alternatively, also will install just the GNOME shell, pretty lean and mean
+Alternatively, also will install just the GNOME shell, pretty lean and mean,
 
 `sudo apt-get install gdm3 xserver-xorg-legacy`
 
 Note:
 
-This is a pre-release of Debian Strech
-
-Need to add xserver-xorg-legacy otherwise it will not work, might be related to this bug https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=801749
+This is a pre-release of Debian Strech. Need to add xserver-xorg-legacy otherwise it will not work, might be related to [this bug]( https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=801749)
 
 
 ### Google Chrome
 
-Open the `Terminal` and use below command to edit sources.list
+Open `Terminal` and use the command below to edit sources.list,
 
 `sudo gedit /etc/apt/sources.list`
 
-Append below text to the list end
+Append the text below to the list end,
 
-`deb http://dl.google.com/linux/chrome/deb/ stable main`
+`deb http://dl.google.com/linux/chrome/deb/ stable main`,
 
-Then use `Wget` to download public key,
+Then use `wget` to download the public key,
 
 `wget https://dl-ssl.google.com/linux/linux_signing_key.pub`
 
+Install the public key,
+
 `sudo apt-key add linux_signing_key.pub`
 
-Now update local package and install chrome stable version
+Now update local package and install chrome stable version,
 
 `sudo apt-get update`
 
