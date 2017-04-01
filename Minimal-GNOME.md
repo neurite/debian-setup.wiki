@@ -25,7 +25,7 @@ Open `Terminal` and use the command below to edit sources.list,
 
 Append the text below to the list end,
 
-`deb http://dl.google.com/linux/chrome/deb/ stable main`,
+`deb http://dl.google.com/linux/chrome/deb/ stable main`
 
 Then use `wget` to download the public key,
 
