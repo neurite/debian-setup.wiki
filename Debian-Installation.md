@@ -28,10 +28,11 @@
     * `Set the clock using NTP`: `Yes`
 12. `Detect disks`
 13. `Partition disks`. Partitioning method: `Manual`.
-    1. Select the disk to partition.
         * I use a combination of one SSD and one spinning drive. Please see the tables below for the partitions.
         * Note that, if you have set up RAID in the BIOS and have correctly edited the command `Expert Install`, the RAID should appear here as a single disk. Partition it as if it is a single disk.
-        * If you prefer software RAID, there is an option here to setup software RAID.
+        * If you prefer software RAID, there is an option here to set up software RAID. Once set, the RAID will appear as a single disk.
+14. Set up the partitions
+    1. Select the disk to create an empty partition table.
     2. Partition table type: **gpt**.
     3. Select the free space to set up the following partitions.
 
@@ -54,35 +55,36 @@
         * You can choose to either `yes, format it` or `no, keep existing data` depending on the planned use of the partition.
         * Even if we keep the existing data, we still need to mount the partition and set the mount options (see the above tables).
         * The exception is the swap partition. It is already marked as `F` (format it) and nothing needs to be done for it.
-14. `Install the base system`
+        * The notes here also applies to RAID (both SATA-RAID and software RAID).
+15. `Install the base system`
     * kernel: `linux-image-amd-64` (this installs the same version but free to upgrade to newer kernel versions)
     * initrd (initial ram disk): generic (all available drivers)
-15. `Configure the package manager`
+16. `Configure the package manager`
     * User network mirror: Yes
     * Protocol: http
     * Country: US
-    * Mirror: (choose the closest, e.g. `mirrors.ocf.berkeley.edu`)
+    * Mirror: (choose the nearest, e.g. `mirrors.ocf.berkeley.edu`)
     * Use non-free software: Yes (which implies also using contrib software and can skip the next one)
     * Use contrib software: Yes
     * Services to use: `security updates`, `release updates`, and also check `backported software`
-16. `Select and install software`
+17. `Select and install software`
     * Package usage survey: No
     * Should man and mandb be installed 'setuid man': No
     * Choose only `standard system utilities`, which includes bzip2, dpkg, perl, python, openssl, etc.
     * If you want to install a minimal desktop, make sure do not select any desktop environment. We will install a [[Minimal LXDE]] or a [[Minimal GNOME]] at a later stage.
-17. `Install the GRUB boot loader`
+18. `Install the GRUB boot loader`
     * Force GRUB installation to the EFI removable media path: yes
-18. Finish and reboot
+19. Finish and reboot
     * Set the system clock to UTC: Yes
     * Reboot
 
 ## Post-Installation
 
 1. Nvidia problem
-    1. Boot hangs on normal startup.
-    2. Reboot the system. On the Debian boot screen, choose `Advanced Options` --> `Recovery Mode`. The last output on the screen is "fb: switching to nouveaufb from simple" indicating a problem with nouveau.
-    3. Reboot the system from the USB drive. `Advanced options ...` --> `Rescue mode`.
-    4. After the initial setup of the rescue mode, choose the root file system `/dev/sda2`. Execute a shell there as the root.
+    1. Symptom: Boot hangs on normal startup.
+    2. Reboot the system using the USB disk. On the Debian boot screen, choose `Advanced Options` --> `Recovery Mode`. The last output on the screen is "fb: switching to nouveaufb from simple" indicating a problem with nouveau.
+    3. Reboot the system from the USB disk. `Advanced options ...` --> `Rescue mode`.
+    4. After the quick setup in the rescue mode, choose the root file system `/dev/sda2` (the partition that is mounted as `/`). Execute a shell there as the root.
     5. Move `/etc/modprobe.conf` to backup, if present.
     6. `vi /etc/modprobe.d/nouveau.conf` and add the following 2 lines:
     
