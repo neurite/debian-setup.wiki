@@ -47,7 +47,7 @@
     |                     | /tmp        | EXT4 | 128 GB | relatime, nodev, nosuid, noexec  |           |
     |                     | /stash      | EXT4 | 512 GB | relatime, nodev, nosuid, noexec  |           |
     | RAID10              | /samba      | EXT4 | 4 TB   | relatime, nodev, nosuid, noexec  | largefile |
-     
+    
     4. Installing over existing partitions
         * If we are installing over an existing system, it will show the existing partition as `do not use`.
         * Change `do not use` to the correct file system (e.g. `ext4`), an option will show up `Format the partition`.
@@ -79,53 +79,53 @@
 ## Post-Installation
 
 1. Nvidia problem
-  1. Boot hangs on normal startup.
-  2. Reboot the system. On the Debian boot screen, choose `Advanced Options` --> `Recovery Mode`. The last output on the screen is "fb: switching to nouveaufb from simple" indicating a problem with nouveau.
-  3. Reboot the system from the USB drive. `Advanced options ...` --> `Rescue mode`.
-  4. After the initial setup of the rescue mode, choose the root file system `/dev/sda2`. Execute a shell there as the root.
-  5. Move `/etc/modprobe.conf` to backup, if present.
-  6. `vi /etc/modprobe.d/nouveau.conf` and add the following 2 lines:
+    1. Boot hangs on normal startup.
+    2. Reboot the system. On the Debian boot screen, choose `Advanced Options` --> `Recovery Mode`. The last output on the screen is "fb: switching to nouveaufb from simple" indicating a problem with nouveau.
+    3. Reboot the system from the USB drive. `Advanced options ...` --> `Rescue mode`.
+    4. After the initial setup of the rescue mode, choose the root file system `/dev/sda2`. Execute a shell there as the root.
+    5. Move `/etc/modprobe.conf` to backup, if present.
+    6. `vi /etc/modprobe.d/nouveau.conf` and add the following 2 lines:
     
     ```bash
     blacklist nouveau
     blacklist lbm-nouveau
     ```
     
-  7. Exit and reboot from the hard disk.
+    7. Exit and reboot from the hard disk.
 2. Package sources `sudo vi /etc/apt/sources.list`
-  1. Since we are not using iso images any more for updates, comment out the line that starts with `deb cdrom:[Debian GNU/Linux ...`.
-  2. Upgrade kernel via backports (optional)
-    1. `sudo apt-get update`.
-    2. `sudo apt-get -t jessie-backports dist-upgrade`. Note this command should upgrade a package `linux-image-(blah, blah)-amd64` which is the kernel.
+    1. Since we are not using iso images any more for updates, comment out the line that starts with `deb cdrom:[Debian GNU/Linux ...`.
+    2. Upgrade kernel via backports (optional)
+        1. `sudo apt-get update`.
+        2. `sudo apt-get -t jessie-backports dist-upgrade`. Note this command should upgrade a package `linux-image-(blah, blah)-amd64` which is the kernel.
 3. Tune SSD
-  * I/O scheduler (optional, especially the hard disk letter sequence `sdx` is not 100% reliable)
-    1. `cat /sys/block/sda/queue/scheduler` should show `CFQ` as the scheduler
-    2. `sudo vi /etc/rc.local` and add this line `echo noop > /sys/block/sda/queue/scheduler`
-  * swappiness (only if we are swapping on the SSD; even better set up swap on a spinning disk)
-    1. `cat /proc/sys/vm/swappiness` should show the default value of 60
-    2. `cat /proc/sys/vm/vfs_cache_pressure` should show the default value of 100
-    3. Edit `/etc/sysctl.conf` and set `vm.swappiness=30` and `vm.vfs_cache_pressure=50`
+    * I/O scheduler (optional, especially the hard disk letter sequence `sdx` is not 100% reliable)
+        1. `cat /sys/block/sda/queue/scheduler` should show `CFQ` as the scheduler
+        2. `sudo vi /etc/rc.local` and add this line `echo noop > /sys/block/sda/queue/scheduler`
+    * swappiness (only if we are swapping on the SSD; even better set up swap on a spinning disk)
+        1. `cat /proc/sys/vm/swappiness` should show the default value of 60
+        2. `cat /proc/sys/vm/vfs_cache_pressure` should show the default value of 100
+        3. Edit `/etc/sysctl.conf` and set `vm.swappiness=30` and `vm.vfs_cache_pressure=50`
 
 ## Partitioning Notes
 
 1. Useful information online
-  * [Partitioning - Arch Linux Wiki](https://wiki.archlinux.org/index.php/Partitioning)
-  * [The importance of Linux partitions](http://www.cyberciti.biz/tips/the-importance-of-linux-partitions.html)
-  * [Partitioning Your Hard Drive](http://www.skorks.com/2009/08/partitioning-your-hard-drive-during-a-linux-install/)
-  * [Recommended Partitioning Scheme - fedora 19](https://docs.fedoraproject.org/en-US/Fedora/19/html/Installation_Guide/s2-diskpartrecommend-x86.html)
-  * [Recommended Partitioning Scheme - fedora 25](https://docs.fedoraproject.org/en-US/Fedora/25/html/Installation_Guide/sect-installation-gui-manual-partitioning-recommended.html)
+    * [Partitioning - Arch Linux Wiki](https://wiki.archlinux.org/index.php/Partitioning)
+    * [The importance of Linux partitions](http://www.cyberciti.biz/tips/the-importance-of-linux-partitions.html)
+    * [Partitioning Your Hard Drive](http://www.skorks.com/2009/08/partitioning-your-hard-drive-during-a-linux-install/)
+    * [Recommended Partitioning Scheme - fedora 19](https://docs.fedoraproject.org/en-US/Fedora/19/html/Installation_Guide/s2-diskpartrecommend-x86.html)
+    * [Recommended Partitioning Scheme - fedora 25](https://docs.fedoraproject.org/en-US/Fedora/25/html/Installation_Guide/sect-installation-gui-manual-partitioning-recommended.html)
 2. What should NOT be on separate partitions
-  * The root `/` has `/bin`, `/etc`, `/lib` and they should be kept on the same partition.
-  * Also avoid mounting `/usr` on a separate partition. Nowadays, the `/usr` directory has most of the system installed binaries, kernel source tree (e.g. Arch Build Tree), documentations.
+    * The root `/` has `/bin`, `/etc`, `/lib` and they should be kept on the same partition.
+    * Also avoid mounting `/usr` on a separate partition. Nowadays, the `/usr` directory has most of the system installed binaries, kernel source tree (e.g. Arch Build Tree), documentations.
 3. Recommended partitions
-  * `/usr/local` installs packages, built by the user (via `make install`), outside the system's package manager.
-  * `/opt` installs self-contained packages.
-  * `/var` package cache (note that packages may be executed here, so do not set the `no exec` flag), spool (for mail, printing), logs.
+    * `/usr/local` installs packages, built by the user (via `make install`), outside the system's package manager.
+    * `/opt` installs self-contained packages.
+    * `/var` package cache (note that packages may be executed here, so do not set the `no exec` flag), spool (for mail, printing), logs.
 4. Useful commands
-  * `fdisk -l` or `gdisk -l` to list partitions.
-  * `mkfs` to build a Linux file system on a hard disk partition.
-  * `lsblk` to list block devices. It reads the `sysfs` file to gather the information.
-  * `less /etc/fstab` to view the file system tabs.
+    * `fdisk -l` or `gdisk -l` to list partitions.
+    * `mkfs` to build a Linux file system on a hard disk partition.
+    * `lsblk` to list block devices. It reads the `sysfs` file to gather the information.
+    * `less /etc/fstab` to view the file system tabs.
 
 ## SSD Notes
 
