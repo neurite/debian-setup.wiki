@@ -34,30 +34,19 @@
     * If you prefer software RAID, there is an option here to setup software RAID.
   2. Partition table type: **gpt**.
   3. Select the free space to set up the following partitions.
-   | sda (256 GB SSD)
-   |---------------------------------------------------------------------------|
-   | Mount Point | Type | Size   | Mount Options                    | Other    |
-   |-------------|------|--------|----------------------------------|----------|
-   |             | EFI  | 256 MB |                                  | Bootable |
-   | /           | EXT4 | 90 GB  | discard, relatime                |          |
-   | /usr/local  | EXT4 | 30 GB  | discard, relatime, nodev         |          |
-   | /opt        | EXT4 | 30 GB  | discard, relatime, nodev         |          |
-   | /home       | EXT4 | 100 GB | discard, relatime, nodev, nosuid |          |
 
-    * sdb (1 TB spinning drive)
-
-   | Mount Point | Type | Size   | Mount Options                    | Other    |
-   |-------------|------|--------|----------------------------------|----------|
-   |             | SWAP | 64 GB  |                                  |          |
-   | /var        | EXT4 | 128 GB | relatime, nodev, nosuid          |          |
-   | /tmp        | EXT4 | 128 GB | relatime, nodev, nosuid, noexec  |          |
-   | /stash      | EXT4 | 512 GB | relatime, nodev, nosuid, noexec  |          |
-
-    * RAID10 (RAID)
-
-   | Mount Point | Type | Size   | Mount Options                    | Other     |
-   |-------------|------|--------|----------------------------------|-----------|
-   | /samba      | EXT4 | 4 TB   | relatime, nodev, nosuid, noexec  | largefile |
+   | Drive               | Mount Point | Type | Size   | Mount Options                    | Other     |
+   |---------------------|-------------|------|--------|----------------------------------|-----------|
+   | sda (256 GB SSD)    |             | EFI  | 256 MB |                                  | Bootable  |
+   | sda                 | /           | EXT4 | 90 GB  | discard, relatime                |           |
+   | sda                 | /usr/local  | EXT4 | 30 GB  | discard, relatime, nodev         |           |
+   | sda                 | /opt        | EXT4 | 30 GB  | discard, relatime, nodev         |           | 
+   | sda                 | /home       | EXT4 | 100 GB | discard, relatime, nodev, nosuid |           |
+   | sdb (1 TB spinning) |             | SWAP | 64 GB  |                                  |           |
+   | sdb                 | /var        | EXT4 | 128 GB | relatime, nodev, nosuid          |           |
+   | sdb                 | /tmp        | EXT4 | 128 GB | relatime, nodev, nosuid, noexec  |           |
+   | sdb                 | /stash      | EXT4 | 512 GB | relatime, nodev, nosuid, noexec  |           |
+   | RAID10              | /samba      | EXT4 | 4 TB   | relatime, nodev, nosuid, noexec  | largefile |
 
   4. Installing over existing partitions
     * If we are installing over an existing system, it will show the existing partition as `do not use`.
