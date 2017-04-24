@@ -1,80 +1,80 @@
 ## Preparation
 
 1. Download [the latest, stable image file](http://www.debian.org/CD/http-ftp/#stable). Only the first ISO is needed for installation with internet connection. Or, if you have a fast internet connection, download the much smaller [network install image](https://www.debian.org/distrib/netinst).
-2. Write the image to a USB drive
-  1. Make sure the drive is _not_ mounted. Run `lsblk` and make sure there is no mount point for the device. Otherwise, `umount` the drive first. For example, `umount /media/usb0`, where `/media/usb0` is the mount point of the USB drive.
-  2. Write the image `dd if=/path/to/iso of=/dev/sdx bs=4096`. `/dev/sdx` is the USB drive where `x` can be any letter. **Double check you are writing to the correct drive**.
-  3. When done (may take > 30 min), `eject /dev/sdx`.
-  4. On Mac OS X, the command to list block devices is `diskutil list`, the mounted volumes are in `/Volumes`, and the command to unmount is `diskutil unmountDisk`. To eject, `diskutil eject`.
+2. Write the image to a USB drive.
+    1. Make sure the drive is _not_ mounted. Run `lsblk` and make sure there is no mount point for the device. Otherwise, `umount` the drive first. For example, `umount /media/usb0`, where `/media/usb0` is the mount point of the USB drive.
+    2. Write the image `dd if=/path/to/iso of=/dev/sdx bs=4096`. `/dev/sdx` is the USB drive where `x` can be any letter. **Double check you are writing to the correct drive**.
+    3. When done (may take > 30 min), `eject /dev/sdx`.
+    4. On Mac OS X, the command to list block devices is `diskutil list`, the mounted volumes are in `/Volumes`, and the command to unmount is `diskutil unmountDisk`. To eject, `diskutil eject`.
 3. Some of the non-free firmware may be needed during installation. Debian has a [firmware wiki](https://wiki.debian.org/Firmware) with detailed instructions. You can [download](http://cdimage.debian.org/cdimage/unofficial/non-free/firmware/) and unpack the non-free firmware in a `firmware` folder on a separate USB drive.
 
 ## Installation
 
-0. On the motherboard setup, make sure **CSM (or BIOS legacy mode) is disabled in UEFI**. This is to guarantee it boots into the UEFI mode.
-1. Boot to the USB disk. The screen should display "UEFI Installer" in the title; otherwise revisit the UEFI settings of the motherboard.
-2. `Advanced options`, then `Expert Install`
-  * Note, **do not hit Enter yet**, if you want to set up [Serial ATA RAID](https://wiki.debian.org/DebianInstaller/SataRaid).
-  * I _used to_ have SATA RAID. But this feature does not seem to be well supported. I have since switched to software RAID.
-3. `Choose language`, locale `en_US.UTF-8`
-4. `Configure the keyboard`: `American English`
-5. `Detect and mount CD-ROM`. This should recognize the USB drive with the Debian ISO as the CD-ROM.
-6. `Load installer components from CD`: Choose none.
-7. `Detect network hardware`
-8. `Configure the network`. Auto-configure `yes` as we are using DHCP. Specify the host name. Leave the domain name empty.
-9. `Set up users and passwords`
-  * `Enable shadow passwords`: `Yes`
-  * `Allow login as root`: `No`
-10. `Configure the clock`
-  * `Set the clock using NTP`: `Yes`
-11. `Detect disks`
-12. `Partition disks`. Partitioning method: `Manual`.
-  1. Select the disk to partition.
-    * I use a combination of one SSD and one spinning drive. Please see the tables below for the partitions.
-    * Note that, if you have set up RAID in the BIOS and have correctly edited the command `Expert Install`, the RAID should appear here as a single disk. Partition it as if it is a single disk.
-    * If you prefer software RAID, there is an option here to setup software RAID.
-  2. Partition table type: **gpt**.
-  3. Select the free space to set up the following partitions.
+1. On the motherboard setup, make sure **CSM (or BIOS legacy mode) is disabled in UEFI**. This is to guarantee it boots into the UEFI mode.
+2. Boot to the USB disk. The screen should display "UEFI Installer" in the title; otherwise revisit the UEFI settings of the motherboard.
+3. `Advanced options`, then `Expert Install`
+    * Note, **do not hit Enter yet**, if you want to set up [Serial ATA RAID](https://wiki.debian.org/DebianInstaller/SataRaid).
+    * I _used to_ have SATA RAID. But this feature does not seem to be well supported. I have since switched to software RAID.
+4. `Choose language`, locale `en_US.UTF-8`
+5. `Configure the keyboard`: `American English`
+6. `Detect and mount CD-ROM`. This should recognize the USB drive with the Debian ISO as the CD-ROM.
+7. `Load installer components from CD`: Choose none.
+8. `Detect network hardware`
+9. `Configure the network`. Auto-configure `yes` as we are using DHCP. Specify the host name. Leave the domain name empty.
+10. `Set up users and passwords`
+    * `Enable shadow passwords`: `Yes`
+    * `Allow login as root`: `No`
+11. `Configure the clock`
+    * `Set the clock using NTP`: `Yes`
+12. `Detect disks`
+13. `Partition disks`. Partitioning method: `Manual`.
+    1. Select the disk to partition.
+        * I use a combination of one SSD and one spinning drive. Please see the tables below for the partitions.
+        * Note that, if you have set up RAID in the BIOS and have correctly edited the command `Expert Install`, the RAID should appear here as a single disk. Partition it as if it is a single disk.
+        * If you prefer software RAID, there is an option here to setup software RAID.
+    2. Partition table type: **gpt**.
+    3. Select the free space to set up the following partitions.
 
-   | Drive               | Mount Point | Type | Size   | Mount Options                    | Other     |
-   |---------------------|-------------|------|--------|----------------------------------|-----------|
-   | sda (256 GB SSD)    |             | EFI  | 256 MB |                                  | Bootable  |
-   |                     | /           | EXT4 | 90 GB  | discard, relatime                |           |
-   |                     | /usr/local  | EXT4 | 30 GB  | discard, relatime, nodev         |           |
-   |                     | /opt        | EXT4 | 30 GB  | discard, relatime, nodev         |           | 
-   |                     | /home       | EXT4 | 100 GB | discard, relatime, nodev, nosuid |           |
-   | sdb (1 TB spinning) |             | SWAP | 64 GB  |                                  |           |
-   |                     | /var        | EXT4 | 128 GB | relatime, nodev, nosuid          |           |
-   |                     | /tmp        | EXT4 | 128 GB | relatime, nodev, nosuid, noexec  |           |
-   |                     | /stash      | EXT4 | 512 GB | relatime, nodev, nosuid, noexec  |           |
-   | RAID10              | /samba      | EXT4 | 4 TB   | relatime, nodev, nosuid, noexec  | largefile |
-
-  4. Installing over existing partitions
-    * If we are installing over an existing system, it will show the existing partition as `do not use`.
-    * Change `do not use` to the correct file system (e.g. `ext4`), an option will show up `Format the partition`.
-    * You can choose to either `yes, format it` or `no, keep existing data` depending on the planned use of the partition.
-    * Even if we keep the existing data, we still need to mount the partition and set the mount options (see the above tables).
-    * The exception is the swap partition. It is already marked as `F` (format it) and nothing needs to be done for it.
-13. `Install the base system`
-  * kernel: `linux-image-amd-64` (this installs the same version but free to upgrade to newer kernel versions)
-  * initrd (initial ram disk): generic (all available drivers)
-14. `Configure the package manager`
-  * User network mirror: Yes
-  * Protocol: http
-  * Country: US
-  * Mirror: (choose the closest, e.g. `mirrors.ocf.berkeley.edu`)
-  * Use non-free software: Yes (which implies also using contrib software and can skip the next one)
-  * Use contrib software: Yes
-  * Services to use: `security updates`, `release updates`, and also check `backported software`
-15. `Select and install software`
-  * Package usage survey: No
-  * Should man and mandb be installed 'setuid man': No
-  * Choose only `standard system utilities`, which includes bzip2, dpkg, perl, python, openssl, etc.
-  * If you want to install a minimal desktop, make sure do not select any desktop environment. We will install a [[Minimal LXDE]] or a [[Minimal GNOME]] at a later stage.
-16. `Install the GRUB boot loader`
-  * Force GRUB installation to the EFI removable media path: yes
-17. Finish and reboot
-  * Set the system clock to UTC: Yes
-  * Reboot
+     | Drive               | Mount Point | Type | Size   | Mount Options                    | Other     |
+     |---------------------|-------------|------|--------|----------------------------------|-----------|
+     | sda (256 GB SSD)    |             | EFI  | 256 MB |                                  | Bootable  |
+     |                     | /           | EXT4 | 90 GB  | discard, relatime                |           |
+     |                     | /usr/local  | EXT4 | 30 GB  | discard, relatime, nodev         |           |
+     |                     | /opt        | EXT4 | 30 GB  | discard, relatime, nodev         |           | 
+     |                     | /home       | EXT4 | 100 GB | discard, relatime, nodev, nosuid |           |
+     | sdb (1 TB spinning) |             | SWAP | 64 GB  |                                  |           |
+     |                     | /var        | EXT4 | 128 GB | relatime, nodev, nosuid          |           |
+     |                     | /tmp        | EXT4 | 128 GB | relatime, nodev, nosuid, noexec  |           |
+     |                     | /stash      | EXT4 | 512 GB | relatime, nodev, nosuid, noexec  |           |
+     | RAID10              | /samba      | EXT4 | 4 TB   | relatime, nodev, nosuid, noexec  | largefile |
+     
+    4. Installing over existing partitions
+        * If we are installing over an existing system, it will show the existing partition as `do not use`.
+        * Change `do not use` to the correct file system (e.g. `ext4`), an option will show up `Format the partition`.
+        * You can choose to either `yes, format it` or `no, keep existing data` depending on the planned use of the partition.
+        * Even if we keep the existing data, we still need to mount the partition and set the mount options (see the above tables).
+        * The exception is the swap partition. It is already marked as `F` (format it) and nothing needs to be done for it.
+14. `Install the base system`
+    * kernel: `linux-image-amd-64` (this installs the same version but free to upgrade to newer kernel versions)
+    * initrd (initial ram disk): generic (all available drivers)
+15. `Configure the package manager`
+    * User network mirror: Yes
+    * Protocol: http
+    * Country: US
+    * Mirror: (choose the closest, e.g. `mirrors.ocf.berkeley.edu`)
+    * Use non-free software: Yes (which implies also using contrib software and can skip the next one)
+    * Use contrib software: Yes
+    * Services to use: `security updates`, `release updates`, and also check `backported software`
+16. `Select and install software`
+    * Package usage survey: No
+    * Should man and mandb be installed 'setuid man': No
+    * Choose only `standard system utilities`, which includes bzip2, dpkg, perl, python, openssl, etc.
+    * If you want to install a minimal desktop, make sure do not select any desktop environment. We will install a [[Minimal LXDE]] or a [[Minimal GNOME]] at a later stage.
+17. `Install the GRUB boot loader`
+    * Force GRUB installation to the EFI removable media path: yes
+18. Finish and reboot
+    * Set the system clock to UTC: Yes
+    * Reboot
 
 ## Post-Installation
 
