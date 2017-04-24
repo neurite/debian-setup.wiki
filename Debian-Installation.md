@@ -28,9 +28,9 @@
     * `Set the clock using NTP`: `Yes`
 12. `Detect disks`
 13. `Partition disks`. Partitioning method: `Manual`.
-        * I use a combination of one SSD and one spinning drive. Please see the tables below for the partitions.
-        * Note that, if you have set up RAID in the BIOS and have correctly edited the command `Expert Install`, the RAID should appear here as a single disk. Partition it as if it is a single disk.
-        * If you prefer software RAID, there is an option here to set up software RAID. Once set, the RAID will appear as a single disk.
+    * I use a combination of one SSD and one spinning drive. Please see the tables below for the partitions.
+    * Note that, if you have set up RAID in the BIOS and have correctly edited the command `Expert Install`, the RAID should appear here as a single disk. Partition it as if it is a single disk.
+    * If you prefer software RAID, there is an option here to set up software RAID. Once set, the RAID will appear as a single disk.
 14. Set up the partitions
     1. Select the disk to create an empty partition table.
     2. Partition table type: **gpt**.
