@@ -117,11 +117,11 @@
 ## Partitioning Notes
 
 1. Useful information online
-  * [Partitioning -- Arch Linux Wiki](https://wiki.archlinux.org/index.php/Partitioning)
-  * http://www.cyberciti.biz/tips/the-importance-of-linux-partitions.html
-  * http://www.skorks.com/2009/08/partitioning-your-hard-drive-during-a-linux-install/
-  * https://docs.fedoraproject.org/en-US/Fedora/18/html/Installation_Guide/s2-diskpartrecommend-x86.html
-  * https://docs.fedoraproject.org/en-US/Fedora/23/html/Installation_Guide/sect-installation-gui-manual-partitioning-recommended.html
+  * [Partitioning - Arch Linux Wiki](https://wiki.archlinux.org/index.php/Partitioning)
+  * [The importance of Linux partitions](http://www.cyberciti.biz/tips/the-importance-of-linux-partitions.html)
+  * [Partitioning Your Hard Drive](http://www.skorks.com/2009/08/partitioning-your-hard-drive-during-a-linux-install/)
+  * [Recommended Partitioning Scheme - fedora 19](https://docs.fedoraproject.org/en-US/Fedora/19/html/Installation_Guide/s2-diskpartrecommend-x86.html)
+  * [Recommended Partitioning Scheme - fedora 25](https://docs.fedoraproject.org/en-US/Fedora/25/html/Installation_Guide/sect-installation-gui-manual-partitioning-recommended.html)
 2. What should NOT be on separate partitions
   * The root `/` has `/bin`, `/etc`, `/lib` and they should be kept on the same partition.
   * Also avoid mounting `/usr` on a separate partition. Nowadays, the `/usr` directory has most of the system installed binaries, kernel source tree (e.g. Arch Build Tree), documentations.
