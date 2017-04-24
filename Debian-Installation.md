@@ -28,10 +28,13 @@
   * `Set the clock using NTP`: `Yes`
 11. `Detect disks`
 12. `Partition disks`. Partitioning method: `Manual`.
-  1. Select the disk to partition. **Note that, if you have set up RAID in the BIOS and have correctly edited the command `Expert Install`, the RAID should appear here as a single disk**.
+  1. Select the disk to partition.
+    * I use a combination of one SSD and one spinning drive. Please see the tables below for the partitions.
+    * Note that, if you have set up RAID in the BIOS and have correctly edited the command `Expert Install`, the RAID should appear here as a single disk. Partition it as if it is a single disk.
+    * If you prefer software RAID, there is an option here to setup software RAID.
   2. Partition table type: **gpt**.
   3. Select the free space to set up the following partitions.
-    * `sda` (256 GB SSD)
+    * sda (256 GB SSD)
 
     | Mount Point | Type | Size   | Mount Options                    | Other    |
     |-------------|------|--------|----------------------------------|----------|
@@ -41,7 +44,7 @@
     | /opt        | EXT4 | 30 GB  | discard, relatime, nodev         |          |
     | /home       | EXT4 | 100 GB | discard, relatime, nodev, nosuid |          |
 
-    * `sdb` (1 TB spinning drive)
+    * sdb (1 TB spinning drive)
 
     | Mount Point | Type | Size   | Mount Options                    | Other    |
     |-------------|------|--------|----------------------------------|----------|
@@ -50,7 +53,7 @@
     | /tmp        | EXT4 | 128 GB | relatime, nodev, nosuid, noexec  |          |
     | /stash      | EXT4 | 512 GB | relatime, nodev, nosuid, noexec  |          |
 
-    * `RAID10` (RAID)
+    * RAID10 (RAID)
 
     | Mount Point | Type | Size   | Mount Options                    | Other     |
     |-------------|------|--------|----------------------------------|-----------|
