@@ -117,7 +117,7 @@
 ## Partitioning Notes
 
 1. Useful information online
-  * https://wiki.archlinux.org/index.php/Partitioning
+  * [Partitioning -- Arch Linux Wiki](https://wiki.archlinux.org/index.php/Partitioning)
   * http://www.cyberciti.biz/tips/the-importance-of-linux-partitions.html
   * http://www.skorks.com/2009/08/partitioning-your-hard-drive-during-a-linux-install/
   * https://docs.fedoraproject.org/en-US/Fedora/18/html/Installation_Guide/s2-diskpartrecommend-x86.html
