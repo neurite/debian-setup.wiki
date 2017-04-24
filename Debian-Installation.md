@@ -17,7 +17,7 @@
   * I _used to_ have SATA RAID. But this feature does not seem to be well supported. I have since switched to software RAID.
 3. `Choose language`, locale `en_US.UTF-8`
 4. `Configure the keyboard`: `American English`
-5. `Detect and mount CD-ROM`. This should recognize the USB drive with the Debian iso as the CD-ROM.
+5. `Detect and mount CD-ROM`. This should recognize the USB drive with the Debian ISO as the CD-ROM.
 6. `Load installer components from CD`: Choose none.
 7. `Detect network hardware`
 8. `Configure the network`. Auto-configure `yes` as we are using DHCP. Specify the host name. Leave the domain name empty.
