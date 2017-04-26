@@ -5,14 +5,15 @@ This is the preferred approach.
 Here is a useful tip. Before running the installation script on the Debian box, try it on [[VirtualBox]] first.
 
 1. Download [the miniconda installation script](http://conda.pydata.org/miniconda.html). I downloaded the one of Python 3.5 for 64-bit system.
-2. As the download URL is not https, make sure to verify the MD5 `md5sum Miniconda3-latest-Linux-x86_64.sh`.
+2. If the download URL is not https, make sure to verify the MD5 `md5sum Miniconda3-latest-Linux-x86_64.sh`.
 3. Run the install script `bash Miniconda3-latest-Linux-x86_64.sh`. **Do NOT sudo it**.
 4. Follow the instructions on screen. During the process it will inform you it installs in your home directory and will prepend the binary to $PATH in your .bashrc.
 5. Verify
-  * `conda env list` lists the envs, should see the ROOT environment
-  * `conda list` lists the packages in the ROOT environment
-  * `conda update conda`
-  * `conda update --all` updates all the packages in the ROOT environment
+    * `source ~/.bashrc`
+    * `conda env list` lists the envs, should see the ROOT environment
+    * `conda list` lists the packages in the ROOT environment
+    * `conda update conda`
+    * `conda update --all` updates all the packages in the ROOT environment
 
 ### Debian Python Packages
 
