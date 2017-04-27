@@ -99,7 +99,11 @@
     2. Upgrade kernel via backports (optional)
         1. `sudo apt-get update`.
         2. `sudo apt-get -t jessie-backports dist-upgrade`. Note this command should upgrade a package `linux-image-(blah, blah)-amd64` which is the kernel.
-3. Tune SSD
+3. Disable single-user mode
+    1. Edit `/etc/default/grub`
+    2. Uncomment the line `GRUB_DISABLE_RECOVERY="true"`
+    3. `sudo update-grub`
+4. Tune SSD
     * I/O scheduler (optional, especially the hard disk letter sequence `sdx` is not 100% reliable)
         1. `cat /sys/block/sda/queue/scheduler` should show `CFQ` as the scheduler
         2. `sudo vi /etc/rc.local` and add this line `echo noop > /sys/block/sda/queue/scheduler`
