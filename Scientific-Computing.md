@@ -34,13 +34,16 @@ Another optimized BLAS library. "Unlike Atlas, OpenBLAS provides a multiple arch
 
 * Others
 
-MKL is Math Kernel Library optimized for Intel.
+    * MKL is Math Kernel Library optimized for Intel. Download from Intel.
+    * ACML AMD Core Math Library.
 
-#### Choose which linear algebra library to use
+To choose which linear algebra library to use, run the following,
 
 `sudo update-alternatives --config libblas.so.3`
 
 `sudo update-alternatives --config liblapack.so.3`
+
+Finally see a similar summary on [Debian's Wiki of linear algebra libraries](https://wiki.debian.org/DebianScience/LinearAlgebraLibraries).
 
 ### MXNet
 
