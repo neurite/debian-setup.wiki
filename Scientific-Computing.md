@@ -2,29 +2,35 @@
 
 `sudo apt-get -q -y install dpkg-dev libc6-dev gcc g++ gfortran make check`
 
+You can also check the `build-essential` meta-package which manages a similar list.
+
 ### Linear Algebra Libraries
 
-There are various scenarios that require these libraries to be explicitly installed. Such scenarios include:
+There are various scenarios where these libraries need to be explicitly installed. Such scenarios include:
 
 1. Python packages, such as numpy and scipy, installed in virtual environments
-2. Frameworks like MXNet that makes its own packages
+2. Frameworks like MXNet that make their own packages
 3. Java packages that utilize JNI for backend computations
 
-#### BLAS
+We have the following options:
 
-The dev packages are included for building packages.
+* BLAS
 
-`sudo apt-get install libblas3 libblas-dev liblapack3 liblapack-dev`
+BLAS is for Basic Linear Algebra Subroutines. LAPACK is for Linear Algebra Package. The packages `libblas3` and `liblapack3` are the Fortran reference implementations from netlib. The dev packages are included in the list for building other packages.
 
-#### ATLAS
+`sudo apt-get -t jessie-backports install libblas3 libblas-dev liblapack3 liblapack-dev`
 
-`sudo apt-get install libatlas3-base libatlas-base-dev liblapack3 liblapack-dev`
+* ATLAS
 
-#### Open BLAS
+"Currently ATLAS supplies optimized versions for the complete set of linear algebra kernels known as the Basic Linear Algebra Subroutines (BLAS), and a subset of the linear algebra routines in the LAPACK library."
+
+`sudo apt-get -t jessie-backports install libatlas3-base libatlas-base-dev liblapack3 liblapack-dev`
+
+* Open BLAS
 
 `sudo apt-get install libopenblas-base libopenblas-dev`
 
-#### Others
+* Others
 
 MKL
 
