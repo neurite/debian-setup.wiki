@@ -1,6 +1,6 @@
 ### Build Tools
 
-`sudo apt-get -q -y install dpkg-dev libc6-dev gcc g++ gfortran make check`
+`sudo apt-get install dpkg-dev libc6-dev gcc g++ gfortran make check`
 
 You can also check the `build-essential` meta-package which manages a similar list.
 
@@ -20,11 +20,11 @@ BLAS is for Basic Linear Algebra Subroutines. LAPACK is for Linear Algebra Packa
 
 `sudo apt-get -t jessie-backports install libblas3 libblas-dev liblapack3 liblapack-dev`
 
-* ATLAS (recommended)
+* [ATLAS](https://packages.debian.org/jessie-backports/libatlas3-base) (recommended)
 
 "Currently ATLAS supplies optimized versions for the complete set of linear algebra kernels known as the Basic Linear Algebra Subroutines (BLAS), and a subset of the linear algebra routines in the LAPACK library."
 
-`sudo apt-get -t jessie-backports install libatlas3-base libatlas-base-dev liblapack3 liblapack-dev`
+`sudo apt-get -t jessie-backports install libatlas3-base libatlas-base-dev`
 
 * [OpenBLAS](https://packages.debian.org/jessie-backports/libopenblas-base) (recommended)
 
