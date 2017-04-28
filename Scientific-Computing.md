@@ -40,7 +40,6 @@ Another optimized BLAS library. "Unlike Atlas, OpenBLAS provides a multiple arch
 I would recommend ATLAS or OpenBLAS. To choose which linear algebra library to use, use the following commands,
 
 `sudo update-alternatives --config libblas.so.3`
-
 `sudo update-alternatives --config liblapack.so.3`
 
 Finally see a similar summary on [Debian's Wiki of linear algebra libraries](https://wiki.debian.org/DebianScience/LinearAlgebraLibraries).
