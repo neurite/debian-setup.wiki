@@ -20,13 +20,13 @@ BLAS is for Basic Linear Algebra Subroutines. LAPACK is for Linear Algebra Packa
 
 `sudo apt-get -t jessie-backports install libblas3 libblas-dev liblapack3 liblapack-dev`
 
-* ATLAS
+* ATLAS (recommended)
 
 "Currently ATLAS supplies optimized versions for the complete set of linear algebra kernels known as the Basic Linear Algebra Subroutines (BLAS), and a subset of the linear algebra routines in the LAPACK library."
 
 `sudo apt-get -t jessie-backports install libatlas3-base libatlas-base-dev liblapack3 liblapack-dev`
 
-* Open BLAS
+* OpenBLAS (recommended)
 
 Another optimized BLAS library. "Unlike Atlas, OpenBLAS provides a multiple architecture library. All kernel will be included in the library and dynamically switched to the best architecture at run time (only on x86 arches)."
 
@@ -37,7 +37,7 @@ Another optimized BLAS library. "Unlike Atlas, OpenBLAS provides a multiple arch
     * MKL is Math Kernel Library optimized for Intel. Download from Intel.
     * ACML AMD Core Math Library.
 
-To choose which linear algebra library to use, run the following,
+I would recommend ATLAS or OpenBLAS. To choose which linear algebra library to use, use the following commands,
 
 `sudo update-alternatives --config libblas.so.3`
 
