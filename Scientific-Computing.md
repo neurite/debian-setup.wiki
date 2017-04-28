@@ -26,11 +26,11 @@ BLAS is for Basic Linear Algebra Subroutines. LAPACK is for Linear Algebra Packa
 
 `sudo apt-get -t jessie-backports install libatlas3-base libatlas-base-dev liblapack3 liblapack-dev`
 
-* OpenBLAS (recommended)
+* [OpenBLAS](https://packages.debian.org/jessie-backports/libopenblas-base) (recommended)
 
-Another optimized BLAS library. "Unlike Atlas, OpenBLAS provides a multiple architecture library. All kernel will be included in the library and dynamically switched to the best architecture at run time (only on x86 arches)."
+Another optimized BLAS library. "Unlike Atlas, OpenBLAS provides a multiple architecture library. All kernel will be included in the library and dynamically switched to the best architecture at run time (only on x86 arches)." This package includes implementation of LAPACK.
 
-`sudo apt-get -t jessie-backports install libopenblas-base libopenblas-dev liblapack3 liblapack-dev`
+`sudo apt-get -t jessie-backports install libopenblas-base libopenblas-dev`
 
 * Others
 
