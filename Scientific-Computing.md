@@ -14,7 +14,7 @@ There are various scenarios where these libraries need to be explicitly installe
 
 We have the following options:
 
-* BLAS
+* [BLAS](https://packages.debian.org/jessie-backports/libblas3) and [LAPACK](https://packages.debian.org/jessie-backports/liblapack3)
 
 BLAS is for Basic Linear Algebra Subroutines. LAPACK is for Linear Algebra Package. The packages `libblas3` and `liblapack3` are the Fortran reference implementations from netlib. The dev packages are included in the list for building other packages.
 
