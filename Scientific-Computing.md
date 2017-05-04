@@ -41,7 +41,7 @@ Another optimized BLAS library. "Unlike Atlas, OpenBLAS provides a multiple arch
     * MKL is Math Kernel Library optimized for Intel. Download from Intel.
     * ACML AMD Core Math Library.
 
-I would recommend ATLAS or OpenBLAS. To choose which linear algebra library to use, use the following commands,
+I would recommend ATLAS or OpenBLAS. If you have multiple options installs, you can choose which linear algebra library to use with the following commands,
 
 ```bash
 sudo update-alternatives --config libblas.so.3
