@@ -2,7 +2,9 @@
 
 As the name suggests these are for building packages. They needed by Python and MXNet.
 
-`sudo apt-get install dpkg-dev libc6-dev gcc g++ gfortran make check`
+```bash
+sudo apt-get install dpkg-dev libc6-dev gcc g++ gfortran make check
+```
 
 You can also check the `build-essential` meta-package which manages a similar list.
 
@@ -22,19 +24,25 @@ BLAS is for Basic Linear Algebra Subroutines. LAPACK is for Linear Algebra Packa
 
 The dev packages are included in the list for building other packages.
 
-`sudo apt-get -t jessie-backports install libblas3 libblas-dev liblapack3 liblapack-dev`
+```bash
+sudo apt-get -t jessie-backports install libblas3 libblas-dev liblapack3 liblapack-dev
+```
 
 * [ATLAS](https://packages.debian.org/jessie-backports/libatlas3-base) (recommended)
 
 "Currently ATLAS supplies optimized versions for the complete set of linear algebra kernels known as the Basic Linear Algebra Subroutines (BLAS), and a subset of the linear algebra routines in the LAPACK library."
 
-`sudo apt-get -t jessie-backports install libatlas3-base libatlas-base-dev`
+```bash
+sudo apt-get -t jessie-backports install libatlas3-base libatlas-base-dev
+```
 
 * [OpenBLAS](https://packages.debian.org/jessie-backports/libopenblas-base) (recommended)
 
 Another optimized BLAS library. "Unlike Atlas, OpenBLAS provides a multiple architecture library. All kernel will be included in the library and dynamically switched to the best architecture at run time (only on x86 arches)." This package includes implementation of LAPACK.
 
-`sudo apt-get -t jessie-backports install libopenblas-base libopenblas-dev`
+```bash
+sudo apt-get -t jessie-backports install libopenblas-base libopenblas-dev
+```
 
 * Others
 
