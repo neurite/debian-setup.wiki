@@ -40,9 +40,10 @@ Git credential helper based on gnome keyring (note this applies to both LXDE and
 3. `sudo make`
 4. `git config --global credential.helper /usr/share/doc/git/contrib/credential/gnome-keyring/git-credential-gnome-keyring`
 
-Don't forget to customize your git
+Don't forget to customize your git:
 
-* `git config --global user.name 'neurite'`
-* `git config --global user.email 'neurite'`
+* `git config --global user.name '<your.name>'`
+* `git config --global user.email '<your.email>'`
 * `git config --global core.editor 'vim'`
 
+Finally remember that, if you set up personal access tokens (recommended) for your GitHub account, use them instead of passwords.
