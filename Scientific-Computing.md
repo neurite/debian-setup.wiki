@@ -1,5 +1,7 @@
 ### Build Tools
 
+As the name suggests these are for building packages. They needed by Python and MXNet.
+
 `sudo apt-get install dpkg-dev libc6-dev gcc g++ gfortran make check`
 
 You can also check the `build-essential` meta-package which manages a similar list.
@@ -12,11 +14,13 @@ There are various scenarios where these libraries need to be explicitly installe
 2. Frameworks like MXNet that make their own packages
 3. Java packages that utilize JNI for backend computations
 
-We have the following options:
+In Debian, we have the following options:
 
 * [BLAS](https://packages.debian.org/jessie-backports/libblas3) and [LAPACK](https://packages.debian.org/jessie-backports/liblapack3)
 
-BLAS is for Basic Linear Algebra Subroutines. LAPACK is for Linear Algebra Package. The packages `libblas3` and `liblapack3` are the Fortran reference implementations from netlib. The dev packages are included in the list for building other packages.
+BLAS is for Basic Linear Algebra Subroutines. LAPACK is for Linear Algebra Package. The packages `libblas3` and `liblapack3` are the Fortran reference implementations from [netlib](http://www.netlib.org/).
+
+The dev packages are included in the list for building other packages.
 
 `sudo apt-get -t jessie-backports install libblas3 libblas-dev liblapack3 liblapack-dev`
 
