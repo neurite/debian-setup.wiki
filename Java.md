@@ -94,7 +94,7 @@ fi
 
 2. The unpacked Eclipse is in folder `eclipse`. Rename it to the full name of that of the downloaded package, e.g. eclipse-java-neon-1a, so that a) we can track the version of Eclipse and b) multiple distributions of Eclipse can coexist.
 
-3. `vim [eclipse-folder]\eclipse.ini`, add:
+3. `vim [eclipse-folder]/eclipse.ini`, add:
 
     ```
     -XX:MaxPermSize=512m
