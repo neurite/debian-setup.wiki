@@ -79,8 +79,12 @@ Remember to source `~/.bashrc` in `~/.bash_profile` if you haven't done so alrea
 https://wiki.debian.org/EnvironmentVariables):
 
 ```bash
-    if [ -r ~/.bashrc ]; then
-        . ~/.bashrc;
+    if [ -r "${HOME}/.profile" ]; then
+        . "${HOME}/.profile"
+    fi
+
+    if [ -r "${HOME}/.bashrc" ]; then
+        . "${HOME}/.bashrc"
     fi
 ```
 
