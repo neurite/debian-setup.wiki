@@ -1,6 +1,6 @@
 ### Build Tools
 
-As the name suggests these are for building packages. They needed by Python and MXNet.
+As the name suggests these are for building packages. They are needed by Python and MXNet.
 
 ```bash
 sudo apt-get install dpkg-dev libc6-dev gcc g++ gfortran make check
@@ -16,7 +16,7 @@ There are various scenarios where these libraries need to be explicitly installe
 2. Frameworks like MXNet that make their own packages
 3. Java packages that utilize JNI for backend computations
 
-In Debian, we have the following options:
+In Debian, we have the following options for linear algebra packages:
 
 * [BLAS](https://packages.debian.org/jessie-backports/libblas3) and [LAPACK](https://packages.debian.org/jessie-backports/liblapack3)
 
