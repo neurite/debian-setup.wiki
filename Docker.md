@@ -30,7 +30,13 @@ Alternatively, Docker can be installed from the Debian package repository. The D
 
 `sudo apt-get -t jessie-backports install docker.io`
 
-# Create a (Clean) Debian Image
+Run `sudo docker version` to verify.
+
+Optionally install debootstrap. Debootstrap "is a tool which will install a Debian base system into a subdirectory of another, already installed system." Debootstrap will be used to create your own Debian image (see the section below).
+
+`sudo apt-get -t jessie-backports install debootstrap`
+
+# Create a Clean Debian Image
 
 The instructions below are ways to create your own Docker image of Debian.
 
