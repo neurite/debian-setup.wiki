@@ -30,6 +30,12 @@ Or for the newest VirtualBox package, install it from virtualbox.org. Here are s
 
 ## Debian as a Guest System on VirtualBox
 
+### Hard disk type
+
+VDI, VHD, or VMDK? See this [excellent discussion](https://superuser.com/questions/360517/what-disk-image-should-i-use-with-virtualbox-vdi-vmdk-vhd-or-hdd). Choose VMDK for compatibility.
+
+### Guest additions
+
 Create a Debian virtual machine, install a basic Debian, install a minimal desktop (like gnome-core). Then in the guest system, the virtual machine, make sure to install the guest additions for better screen resolution,
 
 `sudo apt-get install virtualbox-guest-dkms virtualbox-guest-x11`
