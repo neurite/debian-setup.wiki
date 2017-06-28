@@ -44,17 +44,21 @@ The instructions below are ways to create your own Docker image of Debian.
 
 **IMPORTANT** both options require the disk partition is set `exec` and `dev`. This is only possible with the `/` root partition.  Partitions `/home`, `/usr/local`, `/opt`, `/var`, `/tmp` are out of the question. To keep the host safe, create the images on a Debian virtual machine (see [[VirtualBox]]).
 
-Both options require debootstrap. Debootstrap "is a tool which will install a Debian base system into a subdirectory of another, already installed system."
+Both options require debootstrap. Debootstrap "is a tool which will install a Debian base system into a subdirectory of another, already installed system." On a Debian running on VirtualBox, install docker and debootstrap.
 
 `sudo apt-get -t jessie-backports install debootstrap`
 
-### Follow [the debian-docker repository](https://github.com/jmtd/debian-docker) at GitHub
+### Option 1
+
+Follow [the debian-docker repository](https://github.com/jmtd/debian-docker) at GitHub.
 
 1. Dependencies include `debootstrap` (`sudo apt-get -t jessie-backports install debootstrap`), `make`, and `docker`.
 2. At the project root, run `sudo make prefix=<your docker user name>`. Optionally can set the mirror to your favorite one, e.g.  `mirror=http://mirrors.ocf.berkeley.edu/debian/`.
 3. Run `sudo docker images` to verify.
 
-### Use Docker's `mkimage.sh`
+### Option 2
+
+Alternatively use Docker's `mkimage.sh`.
 
 Depending on how Docker is installed, run either of the commands below,
 
