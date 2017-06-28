@@ -36,6 +36,8 @@ Add user to the `docker` group so that the user can access the docker daemon wit
     # Restart the Docker daemon.
     $ sudo service docker restart
 
+If `docker version` without sudo still gets you an error, restart the machine.
+
 # Create a Clean Debian Image
 
 The instructions below are ways to create your own Docker image of Debian.
