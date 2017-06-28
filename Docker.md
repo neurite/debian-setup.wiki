@@ -40,7 +40,11 @@ Add user to the `docker` group so that the user can access the docker daemon wit
 
 The instructions below are ways to create your own Docker image of Debian.
 
-Note both options require the disk partition is set `exec` and `dev`. To keep the host safe, create the images on a Debian virtual machine (see [[VirtualBox]]).
+**IMPORTANT** both options require the disk partition is set `exec` and `dev`. This is only possible with the `/` root partition.  Partitions `/home`, `/usr/local`, `/opt`, `/var`, `/tmp` are out of the question. To keep the host safe, create the images on a Debian virtual machine (see [[VirtualBox]]).
+
+Both options require debootstrap. Debootstrap "is a tool which will install a Debian base system into a subdirectory of another, already installed system."
+
+`sudo apt-get -t jessie-backports install debootstrap`
 
 ### Follow [the debian-docker repository](https://github.com/jmtd/debian-docker) at GitHub
 
