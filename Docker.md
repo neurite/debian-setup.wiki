@@ -12,6 +12,18 @@ To install the newest version of Docker, follow [this excellent document](https:
 6. `sudo service docker start`.
 7. `sudo docker version` to verify.
 
+### Install from the Debian repository
+
+Alternatively, Docker can be installed from the Debian package repository. The Docker provided by Debian will be an older version of Docker.
+
+`sudo apt-get -t jessie-backports install docker.io`
+
+Run `sudo docker version` to verify.
+
+### Add user to the docker group
+
+Applies to both the Docker installation and the Debian installation.
+
 Add user to the `docker` group so that the user can access the docker daemon without `sudo`.
 
     # Add the docker group if it doesn't already exist.
@@ -23,18 +35,6 @@ Add user to the `docker` group so that the user can access the docker daemon wit
     
     # Restart the Docker daemon.
     $ sudo service docker restart
-
-### Install from the Debian repository
-
-Alternatively, Docker can be installed from the Debian package repository. The Docker provided by Debian will be an older version of Docker.
-
-`sudo apt-get -t jessie-backports install docker.io`
-
-Run `sudo docker version` to verify.
-
-Optionally install debootstrap. Debootstrap "is a tool which will install a Debian base system into a subdirectory of another, already installed system." Debootstrap will be used to create your own Debian image (see the section below).
-
-`sudo apt-get -t jessie-backports install debootstrap`
 
 # Create a Clean Debian Image
 
