@@ -66,7 +66,25 @@ Finally see a similar summary on [Debian's Wiki of linear algebra libraries](htt
 
 ### Numpy
 
+When numpy is installed, it is build against (or linked with) system's linear algebra packages. Numpy by default will against Atlas if it is installed.
+
+[site.cfg](https://github.com/numpy/numpy/blob/master/site.cfg.example)
+
+To display which linear algebra package numpy uses, run
+
+```python
+import numpy as np
+np.show_config()
+```
+
+Also see [system_info.py](https://github.com/numpy/numpy/blob/master/numpy/distutils/system_info.py).
+
+If numpy installed by conda, it likely uses MKL. See [conda's documentation on MKL optimization](https://docs.continuum.io/mkl-optimizations/).
+
 ### Deep Learning Frameworks
+
 #### TensorFlow
+
 #### PyTorch
+
 #### MXNet
