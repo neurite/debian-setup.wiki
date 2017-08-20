@@ -66,7 +66,7 @@ Finally see a similar summary on [Debian's Wiki of linear algebra libraries](htt
 
 ### Numpy
 
-### Popular deep learning frameworks
+### Deep Learning Frameworks
 #### TensorFlow
 #### PyTorch
 #### MXNet
