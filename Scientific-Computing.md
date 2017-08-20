@@ -49,6 +49,7 @@ sudo apt-get -t jessie-backports install libopenblas-base libopenblas-dev
 
     * MKL is Math Kernel Library optimized for Intel. Download from Intel.
     * ACML AMD Core Math Library.
+    * [Accelerate](https://developer.apple.com/documentation/accelerate) which includes Apple's implementation of BLAS. It's a standard framework of OS X.
 
 I would recommend ATLAS or OpenBLAS. If you have multiple options installs, you can choose which linear algebra library to use by `update-alternatives`,
 
