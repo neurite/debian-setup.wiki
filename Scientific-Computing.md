@@ -66,9 +66,9 @@ Finally see a similar summary on [Debian's Wiki of linear algebra libraries](htt
 
 ### Numpy
 
-When numpy is installed, it is build against (or linked with) system's linear algebra packages. Numpy by default will against Atlas if it is installed.
+When numpy is installed, it is build against (or linked with) system's linear algebra packages. Numpy by default will build against Atlas if it is installed.
 
-[site.cfg](https://github.com/numpy/numpy/blob/master/site.cfg.example)
+For details, see [site.cfg](https://github.com/numpy/numpy/blob/master/site.cfg.example)
 
 To display which linear algebra package numpy uses, run
 
@@ -79,7 +79,30 @@ np.show_config()
 
 Also see [system_info.py](https://github.com/numpy/numpy/blob/master/numpy/distutils/system_info.py).
 
-If numpy installed by conda, it likely uses MKL. See [conda's documentation on MKL optimization](https://docs.continuum.io/mkl-optimizations/).
+If numpy installed by conda, it likely uses MKL. See [conda's documentation on MKL optimization](https://docs.continuum.io/mkl-optimizations/). Results of `np.show_config()` on my laptop,
+
+```
+blas_mkl_info:
+    libraries = ['mkl_intel_lp64', 'mkl_intel_thread', 'mkl_core', 'iomp5', 'pthread']
+    library_dirs = ['/Users/neurite/Applications/miniconda3/envs/temp/lib']
+    define_macros = [('SCIPY_MKL_H', None), ('HAVE_CBLAS', None)]
+    include_dirs = ['/Users/neurite/Applications/miniconda3/envs/temp/include']
+blas_opt_info:
+    libraries = ['mkl_intel_lp64', 'mkl_intel_thread', 'mkl_core', 'iomp5', 'pthread']
+    library_dirs = ['/Users/neurite/Applications/miniconda3/envs/temp/lib']
+    define_macros = [('SCIPY_MKL_H', None), ('HAVE_CBLAS', None)]
+    include_dirs = ['/Users/neurite/Applications/miniconda3/envs/temp/include']
+lapack_mkl_info:
+    libraries = ['mkl_intel_lp64', 'mkl_intel_thread', 'mkl_core', 'iomp5', 'pthread']
+    library_dirs = ['/Users/neurite/Applications/miniconda3/envs/temp/lib']
+    define_macros = [('SCIPY_MKL_H', None), ('HAVE_CBLAS', None)]
+    include_dirs = ['/Users/neurite/Applications/miniconda3/envs/temp/include']
+lapack_opt_info:
+    libraries = ['mkl_intel_lp64', 'mkl_intel_thread', 'mkl_core', 'iomp5', 'pthread']
+    library_dirs = ['/Users/neurite/Applications/miniconda3/envs/temp/lib']
+    define_macros = [('SCIPY_MKL_H', None), ('HAVE_CBLAS', None)]
+    include_dirs = ['/Users/neurite/Applications/miniconda3/envs/temp/include']
+```
 
 ### Deep Learning Frameworks
 
