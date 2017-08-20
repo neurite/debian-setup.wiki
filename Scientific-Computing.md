@@ -47,7 +47,7 @@ sudo apt-get -t jessie-backports install libopenblas-base libopenblas-dev
 
 * Others
 
-    * MKL is Math Kernel Library optimized for Intel. Download from Intel.
+    * [MKL](https://software.intel.com/en-us/mkl) is Math Kernel Library optimized for Intel. Download from Intel.
     * ACML AMD Core Math Library.
     * [Accelerate](https://developer.apple.com/documentation/accelerate) which includes Apple's implementation of BLAS. It's a standard framework of OS X.
 
@@ -60,10 +60,13 @@ sudo update-alternatives --config liblapack.so.3
 
 Finally see a similar summary on [Debian's Wiki of linear algebra libraries](https://wiki.debian.org/DebianScience/LinearAlgebraLibraries).
 
-### MXNet
-
-### Python
-
 ### NVidia
 
-### TensorFlow
+(To be written)
+
+### Numpy
+
+### Popular deep learning frameworks
+#### TensorFlow
+#### PyTorch
+#### MXNet
