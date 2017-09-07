@@ -104,10 +104,14 @@ lapack_opt_info:
     include_dirs = ['/Users/neurite/Applications/miniconda3/envs/temp/include']
 ```
 
-### Deep Learning Frameworks
+### ML/DL Frameworks
 
 #### TensorFlow
 
 #### PyTorch
 
 #### MXNet
+
+#### [DMTK](https://github.com/Microsoft/DMTK)
+
+#### [XGBoost](https://github.com/dmlc/xgboost)
