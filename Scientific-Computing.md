@@ -158,7 +158,7 @@ Started in UW. Adopted by Apache. This is the default deep learning framework fo
 
 [MXNet model zoo](https://mxnet.incubator.apache.org/model_zoo).
 
-To install in conda:
+Follow these steps to install MXNet in conda,
 
 1. Create a conda environment `conda create --name mxnet`
 2. Activate the conda environment `source activate mxnet`
