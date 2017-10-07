@@ -106,9 +106,22 @@ lapack_opt_info:
 
 ### Python Packages
 
-Install and run Python via conda. See [the note](https://github.com/neurite/debian-setup/wiki/Python) on installing miniconda. Alternatively, anaconda bundles in more packages. I prefer miniconda and handpick packages for individual environment.
+Install and run Python via conda. See [the note](https://github.com/neurite/debian-setup/wiki/Python) on installing miniconda. Alternatively, anaconda bundles in more packages. I prefer miniconda and handpick packages for individual conda environment.
 
+* jupyter -- Browser-based IDE
+* sqlite -- Database, data I/O
+* requests -- HTTP client, data I/O
+* pandas -- Data I/O, data munging
+* numpy -- "The fundamental package for scientific computing"
+* scipy -- The core package for scientific computing
+* matplotlib -- Data plotting
+* seaborn -- Statistical data visualization
+* bokeh -- Interactive visualization
+* scikit-learn -- Machine learning
+* scikit-image -- Image processing
+* nltk -- Natural language processing
 
+All the packages above can be installed via `conda install <package-name>`.
 
 ### ML/DL Frameworks
 
