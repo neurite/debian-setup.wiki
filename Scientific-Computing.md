@@ -108,10 +108,38 @@ lapack_opt_info:
 
 #### TensorFlow
 
-#### PyTorch
+#### [PyTorch](https://github.com/pytorch/pytorch)
 
-#### MXNet
+Developed by Facebook. Good for research use.
+
+#### [Caffe2](https://github.com/caffe2/caffe2)
+
+Developed by Facebook. Good for running in production.
+
+[Caffe2 model zoo](https://caffe2.ai/docs/zoo.html)
+
+[Gloo](https://github.com/facebookincubator/gloo) for distributed GPU training.
+
+#### [MXNet](https://github.com/apache/incubator-mxnet)
+
+Started in UW. Adopted by Apache. This is the default deep learning framework for AWS.
+
+[Example notebooks](https://github.com/dmlc/mxnet-notebooks).
+
+[MXNet model zoo](https://mxnet.incubator.apache.org/model_zoo)
+
+#### [CNTK](https://github.com/Microsoft/CNTK)
+
+Microsoft deep learning toolkit.
+
+(To be tested:)
+
+(OS prerequisites: openmpi)
+
+(Conda install numpy scipy h5py jupyter)
 
 #### [DMTK](https://github.com/Microsoft/DMTK)
+
+Microsoft distributed learning toolkit.
 
 #### [XGBoost](https://github.com/dmlc/xgboost)
