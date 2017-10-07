@@ -1,4 +1,4 @@
-### Build Tools
+## Build Tools
 
 As the name suggests these are for building packages. They are needed by Python and MXNet.
 
@@ -9,7 +9,7 @@ Note these packages are covered by [the root-bootstrap.sh script](https://github
 
 You can also check the `build-essential` meta-package which manages a similar list.
 
-### Linear Algebra Libraries
+## Linear Algebra Libraries
 
 There are various scenarios where these libraries need to be explicitly installed. Such scenarios include:
 
@@ -60,11 +60,7 @@ sudo update-alternatives --config liblapack.so.3
 
 Finally see a similar summary on [Debian's Wiki of linear algebra libraries](https://wiki.debian.org/DebianScience/LinearAlgebraLibraries).
 
-### NVidia
-
-(To be written)
-
-### Numpy
+## Numpy
 
 When numpy is installed, it is build against (or linked with) system's linear algebra packages. Numpy by default will build against Atlas if it is installed.
 
@@ -104,7 +100,7 @@ lapack_opt_info:
     include_dirs = ['/Users/neurite/Applications/miniconda3/envs/temp/include']
 ```
 
-### Python Packages
+## Python Packages
 
 Install and run Python via conda. See [the note](https://github.com/neurite/debian-setup/wiki/Python) on installing miniconda. Alternatively, anaconda bundles in more packages. I prefer miniconda and handpick packages for individual conda environment.
 
@@ -123,15 +119,15 @@ Install and run Python via conda. See [the note](https://github.com/neurite/debi
 
 All the packages above can be installed via `conda install <package-name>`.
 
-### ML/DL Frameworks
+## ML/DL Frameworks
 
-#### TensorFlow
+### TensorFlow
 
-#### [PyTorch](https://github.com/pytorch/pytorch)
+### [PyTorch](https://github.com/pytorch/pytorch)
 
 Developed by Facebook. Good for research use.
 
-#### [Caffe2](https://github.com/caffe2/caffe2)
+### [Caffe2](https://github.com/caffe2/caffe2)
 
 Developed by Facebook. Good for running in production.
 
@@ -139,7 +135,7 @@ Developed by Facebook. Good for running in production.
 
 [Gloo](https://github.com/facebookincubator/gloo) for distributed GPU training.
 
-#### [MXNet](https://github.com/apache/incubator-mxnet)
+### [MXNet](https://github.com/apache/incubator-mxnet)
 
 Started in UW. Adopted by Apache. This is the default deep learning framework for AWS.
 
@@ -147,7 +143,7 @@ Started in UW. Adopted by Apache. This is the default deep learning framework fo
 
 [MXNet model zoo](https://mxnet.incubator.apache.org/model_zoo)
 
-#### [CNTK](https://github.com/Microsoft/CNTK)
+### [CNTK](https://github.com/Microsoft/CNTK)
 
 Microsoft deep learning toolkit.
 
@@ -157,8 +153,14 @@ Microsoft deep learning toolkit.
 
 (Conda install numpy scipy h5py jupyter)
 
-#### [DMTK](https://github.com/Microsoft/DMTK)
+### [DMTK](https://github.com/Microsoft/DMTK)
 
 Microsoft distributed learning toolkit.
 
-#### [XGBoost](https://github.com/dmlc/xgboost)
+### [XGBoost](https://github.com/dmlc/xgboost)
+
+Boosted trees. Used a lot in competitions.
+
+## NVidia
+
+(To be written)
