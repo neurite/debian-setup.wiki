@@ -146,7 +146,7 @@ Developed by Facebook. Good for research use.
 
 Developed by Facebook. Good for running in production.
 
-[Caffe2 model zoo](https://caffe2.ai/docs/zoo.html)
+[Caffe2 model zoo](https://caffe2.ai/docs/zoo.html).
 
 [Gloo](https://github.com/facebookincubator/gloo) for distributed GPU training.
 
@@ -156,7 +156,16 @@ Started in UW. Adopted by Apache. This is the default deep learning framework fo
 
 [Example notebooks](https://github.com/dmlc/mxnet-notebooks).
 
-[MXNet model zoo](https://mxnet.incubator.apache.org/model_zoo)
+[MXNet model zoo](https://mxnet.incubator.apache.org/model_zoo).
+
+To install in conda:
+
+1. Create a conda environment `conda create --name mxnet`
+2. Activate the conda environment `source activate mxnet`
+3. Install numpy via conda `conda install numpy`
+4. Install mxnet via pip `pip install mxnet==0.11.0 graphviz`
+
+Note, if mxnet is installed using pip *without* installing numpy first using conda, numpy will be pulled in as a dependency of mxnet. On my MacBook, numpy installed via pip is linked against the OS X Accelerate framework. Whereas conda's numpy is linked against a locally installed MKL library. The package graphviz is a dependency on top of mxnet.
 
 ### [CNTK](https://github.com/Microsoft/CNTK)
 
