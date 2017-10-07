@@ -113,6 +113,7 @@ Data I/O
 * sqlite -- Database, data I/O
 * requests -- HTTP client, data I/O
 * pandas -- Data I/O, data munging
+* h5py -- HDF5
 
 Scientific computing
 
