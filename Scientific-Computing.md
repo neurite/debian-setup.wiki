@@ -104,6 +104,12 @@ lapack_opt_info:
     include_dirs = ['/Users/neurite/Applications/miniconda3/envs/temp/include']
 ```
 
+### Python Packages
+
+Install and run Python via conda. See [the note](https://github.com/neurite/debian-setup/wiki/Python) on installing miniconda. Alternatively, anaconda bundles in more packages. I prefer miniconda and handpick packages for individual environment.
+
+
+
 ### ML/DL Frameworks
 
 #### TensorFlow
