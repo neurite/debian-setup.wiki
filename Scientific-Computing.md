@@ -1,3 +1,5 @@
+Set up Debian for scientific computing, machine learning/deep learning.
+
 ## Build Tools
 
 As the name suggests these are for building packages. They are needed by Python and MXNet.
