@@ -10,4 +10,4 @@
 10. [[Docker]]
 11. [[Java]]
 12. [[Python]]
-13. [[Scientific Computing, Machine Learning, Deep Learning]]
+13. [[Scientific Computing]]
