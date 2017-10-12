@@ -9,7 +9,7 @@ sudo apt-get install dpkg-dev libc6-dev gcc g++ gfortran make check
 ```
 Note these packages are covered by [the root-bootstrap.sh script](https://github.com/neurite/debian-setup/blob/master/root-bootstrap.sh).
 
-You can also check the `build-essential` meta-package which manages a similar list.
+You can also check the [`build-essential`](https://packages.debian.org/stretch/build-essential) meta-package which manages a similar list.
 
 ## Linear Algebra Libraries
 
