@@ -146,13 +146,13 @@ CPU package: `tensorflow`. GPU package: `tensorflow-gpu`. The GPU package will b
 
 #### Option 1
 
-    `conda install tensorflow`
+    conda install tensorflow
 
 This installs tensorflow from the default channel. Note for some OS conda installs older versions of tensorflow. For example, as this is being written, conda installs tensorflow version 1.1.0 for osx-64 whereas the current stable version of tensorflow is 1.3.0. The older version of tensorflow also downgrades its dependencies such as numpy and mkl. For linux-64, conda installs the latest version of tensorflow though. Again double check the versions of the packages to be installed.
 
 #### Option 2
 
-    `conda install -c conda-forge tensorflow`
+    conda install -c conda-forge tensorflow
 
 If you need newer versions of tensorflow which are not available from the default channel, you can use the conda-forge channel.
 
