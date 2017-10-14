@@ -120,7 +120,7 @@ Data I/O
 Scientific computing
 
 * numpy -- "The fundamental package for scientific computing"
-* scipy -- The core package for scientific computing
+* scipy -- "The core package for scientific computing"
 
 Visualization
 
@@ -136,9 +136,25 @@ Machine learning
 
 All the packages above can be installed via `conda install <package-name>`.
 
+It's worth noting The SciPy Stack which is now obsolete. But even today a typical Python ML/DL environment includes jupyter, numpy, scipy, pandas, matplotlib, seaborn. Other packages such as scikit-learn, or tensorflow, or mxnet, are added on top of them.
+
 ## ML/DL Frameworks
 
 ### TensorFlow
+
+CPU package: `tensorflow`. GPU package: `tensorflow-gpu`. The GPU package will be covered in the NVidia section.
+
+#### Option 1
+
+    `conda install tensorflow`
+
+This installs tensorflow from the default channel. Note for some OS conda installs older versions of tensorflow. For example, as this is being written, conda installs tensorflow version 1.1.0 for osx-64 whereas the current stable version of tensorflow is 1.3.0. The older version of tensorflow also downgrades its dependencies such as numpy and mkl. For linux-64, conda installs the latest version of tensorflow though. Again double check the versions of the packages to be installed.
+
+#### Option 2
+
+    `conda install -c conda-forge tensorflow`
+
+If you need newer versions of tensorflow which are not available from the default channel, you can use the conda-forge channel.
 
 ### [PyTorch](https://github.com/pytorch/pytorch)
 
@@ -146,7 +162,7 @@ Developed by Facebook. Good for research use.
 
 ### [Caffe2](https://github.com/caffe2/caffe2)
 
-Developed by Facebook. Good for running in production.
+Caffe was developed by BVLC of UC Berkeley. Caffe2 was adopted and developed by Facebook. Good for industrial (production) use.
 
 [Caffe2 model zoo](https://caffe2.ai/docs/zoo.html).
 
@@ -165,7 +181,7 @@ Follow these steps to install MXNet in conda,
 1. Create a conda environment `conda create --name mxnet`
 2. Activate the conda environment `source activate mxnet`
 3. Install numpy via conda `conda install numpy`
-4. Install mxnet via pip `pip install mxnet==0.11.0 graphviz`
+4. Install mxnet via pip `pip install mxnet graphviz`
 
 Note, if mxnet is installed using pip *without* installing numpy first using conda, numpy will be pulled in as a dependency of mxnet. On my MacBook, numpy installed via pip is linked against the OS X Accelerate framework. Whereas conda's numpy is linked against a locally installed MKL library. The package graphviz is a dependency on top of mxnet.
 
