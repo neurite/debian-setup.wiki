@@ -1,4 +1,4 @@
-Set up Debian for scientific computing, machine learning/deep learning.
+Set up Debian for scientific computing, machine learning, deep learning.
 
 ## Build Tools
 
