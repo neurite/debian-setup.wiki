@@ -67,3 +67,13 @@ apt-get -q -y install python3-boto awscli
 # apt-get -q -y install python3-pandas
 ```
 
+IDE (Visual Studio Code)
+
+Install
+
+1. Download the .deb file from [Visual Studio Code](https://code.visualstudio.com/download).
+2. `sudo dpkg --install <path to the downloaded VSC deb file>`.
+3. Install the Python extension managed by Microsoft (ms-python.python).
+
+
+
