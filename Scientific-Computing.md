@@ -147,7 +147,7 @@ lapack_opt_info:
     include_dirs = ['/Users/neurite/Applications/miniconda3/envs/temp/include']
 ```
 
-## ML/DL Frameworks
+## Deep Learning Frameworks
 
 ### TensorFlow
 
@@ -210,7 +210,7 @@ Microsoft distributed learning toolkit.
 
 ### [XGBoost](https://github.com/dmlc/xgboost)
 
-Boosted trees. Used a lot in competitions.
+Boosted trees. Well this is not deep learning. But it has been used a lot in competitions.
 
 ## NVidia
 
