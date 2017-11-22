@@ -62,6 +62,42 @@ sudo update-alternatives --config liblapack.so.3
 
 Finally see a similar summary on [Debian's Wiki of linear algebra libraries](https://wiki.debian.org/DebianScience/LinearAlgebraLibraries).
 
+## Python Packages
+
+Install and run Python via conda. See [the note](https://github.com/neurite/debian-setup/wiki/Python) on installing miniconda. Alternatively, anaconda bundles in more packages. I prefer miniconda and handpick packages for individual conda environment.
+
+IDE
+
+* jupyter -- Browser-based IDE
+
+Data I/O
+
+* sqlite -- Database, data I/O
+* requests -- HTTP client, data I/O
+* pandas -- Data I/O, data munging
+* h5py -- HDF5
+
+Scientific computing
+
+* numpy -- "The fundamental package for scientific computing"
+* scipy -- "The core package for scientific computing"
+
+Visualization
+
+* matplotlib -- Data plotting
+* seaborn -- Statistical data visualization
+* bokeh -- Interactive visualization
+
+Machine learning
+
+* scikit-learn -- Machine learning
+* scikit-image -- Image processing
+* nltk -- Natural language processing
+
+All the packages above can be installed via `conda install <package-name>`.
+
+It's worth noting The SciPy Stack which is now obsolete. But even today a typical Python ML/DL environment includes jupyter, numpy, scipy, pandas, matplotlib, seaborn. Other packages such as scikit-learn, or tensorflow, or mxnet, are added on top of them.
+
 ## Numpy
 
 When numpy is installed, it is build against (or linked with) system's linear algebra packages. Numpy by default will build against Atlas if it is installed.
@@ -101,42 +137,6 @@ lapack_opt_info:
     define_macros = [('SCIPY_MKL_H', None), ('HAVE_CBLAS', None)]
     include_dirs = ['/Users/neurite/Applications/miniconda3/envs/temp/include']
 ```
-
-## Python Packages
-
-Install and run Python via conda. See [the note](https://github.com/neurite/debian-setup/wiki/Python) on installing miniconda. Alternatively, anaconda bundles in more packages. I prefer miniconda and handpick packages for individual conda environment.
-
-IDE
-
-* jupyter -- Browser-based IDE
-
-Data I/O
-
-* sqlite -- Database, data I/O
-* requests -- HTTP client, data I/O
-* pandas -- Data I/O, data munging
-* h5py -- HDF5
-
-Scientific computing
-
-* numpy -- "The fundamental package for scientific computing"
-* scipy -- "The core package for scientific computing"
-
-Visualization
-
-* matplotlib -- Data plotting
-* seaborn -- Statistical data visualization
-* bokeh -- Interactive visualization
-
-Machine learning
-
-* scikit-learn -- Machine learning
-* scikit-image -- Image processing
-* nltk -- Natural language processing
-
-All the packages above can be installed via `conda install <package-name>`.
-
-It's worth noting The SciPy Stack which is now obsolete. But even today a typical Python ML/DL environment includes jupyter, numpy, scipy, pandas, matplotlib, seaborn. Other packages such as scikit-learn, or tensorflow, or mxnet, are added on top of them.
 
 ## ML/DL Frameworks
 
