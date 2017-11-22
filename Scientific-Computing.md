@@ -92,7 +92,16 @@ Machine learning
 
 * scikit-learn -- Machine learning
 * scikit-image -- Image processing
-* nltk -- Natural language processing
+
+Natural language processing
+
+* nltk
+* spacy
+
+Web scraping
+
+* scrapy
+* beautifulsoup
 
 All the packages above can be installed via `conda install <package-name>`.
 
