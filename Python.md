@@ -2,7 +2,9 @@
 
 This is the preferred approach.
 
-Here is a useful tip. Before running the installation script on the Debian box, try it on [[VirtualBox]] first.
+#### Install conda
+
+Before running the installation script on the Debian box, try it on a [[VirtualBox]] first.
 
 1. Download [the miniconda installation script](http://conda.pydata.org/miniconda.html). I downloaded the one of Python 3.6 for 64-bit system.
 2. If the download URL is not https, make sure to verify the MD5 `md5sum Miniconda3-latest-Linux-x86_64.sh`.
@@ -15,17 +17,25 @@ Here is a useful tip. Before running the installation script on the Debian box, 
     * `conda update conda` updates conda
     * `conda update --all` updates all the packages in the ROOT environment
 
+#### Install Packages
+
+1. `conda install <pkg>`
+
 The essential concept of conda is that Python packages are installed in a **managed** environment. So the first choice for installing a package is `conda install <package>` in an activated conda environment. You can search for packages in [the anaconda repo](https://anaconda.org/anaconda/repo).
+
+2. `conda install -c conda-forge <pkg>`
 
 If a package is not provided in the default "anaconda" channel, you may choose an alternative channel such as "conda-forge". The command would be `conda install -c conda-forge <package>`. This would be your second choice. The upgrade command `conda update --all` automatically takes care of the packages from different channels. Basically channels have priorities and the default channel has the highest priority. If a package of the same or higher version becomes available in the default channel during upgrade, it will supercede other channels.
 
-Lastly, if a package you want to install is not managed by conda, you can use pip. Make sure to use pip **within** the conda environment. This would be your last choice. The command to install and upgrade is `pip install <package> --upgrade`. When you list the packages using `conda list`, you will see which packages are installed via pip.
+3. `pip install <pkg> --upgrade`
+
+Lastly, if a package you want to install is not managed by conda, you can use pip. Make sure to use pip **within the conda environment**. This would be your last choice. The command to install and upgrade is `pip install <package> --upgrade`. When you list the packages using `conda list`, you will see which packages are installed via pip.
 
 ### Debian Python Packages
 
 Alternatively, install core Python packages at the OS level and manage Python environments using virtualenv.
 
-Tip: Never run `pip` directly. Run `pip` only in virtual environments.
+**Never run `pip` directly. Run `pip` only in virtual environments.**
 
 The core Python packages include `python`, `python3`, `python-pip`, `python3-pip`, and `virtualenv`.
 
