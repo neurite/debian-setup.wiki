@@ -81,7 +81,17 @@ apt-get -q -y install python3-boto awscli
 
 Recommend Visual Studio Code.
 
+#### Install
+
 1. Download the .deb file from [Visual Studio Code](https://code.visualstudio.com/download).
 2. `sudo dpkg --install <path to the downloaded VSC deb file>`.
 3. Install the Python extension managed by Microsoft (ms-python.python).
-4. When you run code from within VSC, a terminal is launched. Can be integrated with a conda environment in the associated terminal.
+
+#### Integrate with conda
+
+1. Edit Preferences -> Settings.
+2. There are 3 sets of settings. The default settings, the user settings, and the workspace settings. You should edit only the user settings and the workspace settings.
+3. The user settings are stored in the folder `~/.config/Code/`. This is the place I edited the font and the font size.
+4. The workspace settings are actually project specific. If you opened the folder `~/Workspace/<project>`, this file should be `~/Workspace/<project>/.vscode/settings.json`. This is where you integrate with the project-specific conda environment.
+5. Point the python path to `~/miniconda3/envs/<environment>/bin/python`.
+6. Restart Visual Studio Code.
