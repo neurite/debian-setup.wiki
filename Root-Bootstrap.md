@@ -33,7 +33,13 @@ Machine will reboot at the end of the script.
 
 ##### git (included in [root-bootstrap.sh](https://github.com/neurite/debian-setup/blob/master/root-bootstrap.sh))
 
-Git credential helper based on gnome keyring (note this applies to both LXDE and GNOME):
+If run git without a desktop, for example via ssh, can set the git credential helper to store:
+
+`git config --global credential.helper store`
+
+It will store your passwords unencrypted on disk, default at `~/.git-credentials`, protected only by filesystem permissions. Better use an access token instead of your git password.
+
+If you plan to use a desktop, git credential helper based on gnome keyring (note this applies to both LXDE and GNOME).
 
 1. `sudo apt-get install libgnome-keyring-dev`
 2. `cd /usr/share/doc/git/contrib/credential/gnome-keyring/`
