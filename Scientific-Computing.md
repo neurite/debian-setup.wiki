@@ -53,7 +53,7 @@ sudo apt-get -t jessie-backports install libopenblas-base libopenblas-dev
     * ACML AMD Core Math Library.
     * [Accelerate](https://developer.apple.com/documentation/accelerate) which includes Apple's implementation of BLAS. It's a standard framework of OS X.
 
-I would recommend ATLAS or OpenBLAS. If you have multiple options installs, you can choose which linear algebra library to use by `update-alternatives`,
+Recommend either ATLAS or OpenBLAS. If you have multiple installs, you can choose which linear algebra library to use by `update-alternatives`,
 
 ```bash
 sudo update-alternatives --config libblas.so.3
@@ -64,7 +64,7 @@ Finally see a similar summary on [Debian's Wiki of linear algebra libraries](htt
 
 ## Python Packages
 
-Install and run Python via conda. See [the note](https://github.com/neurite/debian-setup/wiki/Python) on installing miniconda. Alternatively, anaconda bundles in more packages. I prefer miniconda and handpick packages for individual conda environment.
+Install and run Python via miniconda. See [the note](https://github.com/neurite/debian-setup/wiki/Python) on installing miniconda. Alternatively, anaconda bundles in more packages. I prefer miniconda and handpick packages for individual conda environment.
 
 IDE
 
@@ -96,6 +96,7 @@ Machine learning
 Natural language processing
 
 * nltk
+* gensim
 * spacy
 
 Web scraping
@@ -105,7 +106,7 @@ Web scraping
 
 All the packages above can be installed via `conda install <package-name>`.
 
-It's worth noting The SciPy Stack which is now obsolete. But even today a typical Python ML/DL environment includes jupyter, numpy, scipy, pandas, matplotlib, seaborn. Other packages such as scikit-learn, or tensorflow, or mxnet, are added on top of them.
+It's worth noting the SciPy Stack which is now obsolete. But even today a typical Python ML/DL environment includes jupyter, numpy, scipy, pandas, matplotlib, seaborn. Other packages such as scikit-learn, or tensorflow, or mxnet, are added on top of them.
 
 ## Numpy
 
