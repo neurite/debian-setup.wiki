@@ -199,13 +199,9 @@ Note, if mxnet is installed using pip *without* installing numpy first using con
 
 Microsoft deep learning toolkit.
 
-(To be tested:)
-
-(OS prerequisites: openmpi)
-
-(conda install numpy scipy h5py jupyter)
-
 ### [Keras](https://github.com/fchollet/keras)
+
+Deep learning API on top of TensorFlow, CNTK, or Theano.
 
 ### [DMTK](https://github.com/Microsoft/DMTK)
 
