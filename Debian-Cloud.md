@@ -6,11 +6,11 @@
 
 ### Login
 
-1. AWS
+##### AWS
 
 The user is `admin`.
 
-2. Azure
+##### Azure
 
 You create the user on the portal. Logging in via an RSA key pair (recommended over password). Here is how to create and use a RSA key-pair.
 
