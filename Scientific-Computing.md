@@ -180,7 +180,7 @@ Caffe was developed by BVLC of UC Berkeley. Caffe2 was adopted and developed by 
 
 ### [MXNet](https://github.com/apache/incubator-mxnet)
 
-Started in UW. Adopted by Apache. This is the default deep learning framework for AWS.
+Started in UW. Adopted by Apache. This is the default deep learning framework adopted by AWS.
 
 [Example notebooks](https://github.com/dmlc/mxnet-notebooks).
 
@@ -203,7 +203,9 @@ Microsoft deep learning toolkit.
 
 (OS prerequisites: openmpi)
 
-(Conda install numpy scipy h5py jupyter)
+(conda install numpy scipy h5py jupyter)
+
+### [Keras](https://github.com/fchollet/keras)
 
 ### [DMTK](https://github.com/Microsoft/DMTK)
 
