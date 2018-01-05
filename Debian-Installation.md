@@ -12,7 +12,7 @@
 
 1. On the motherboard setup, make sure **CSM (or BIOS legacy mode) is disabled in UEFI**. This is to guarantee it boots into the UEFI mode.
 2. Boot to the USB disk. The screen should display "UEFI Installer" in the title; otherwise revisit the UEFI settings of the motherboard.
-3. `Advanced options`, then `Expert Install`
+3. `Advanced options ...`, then `Expert install`
     * Note, **do not hit Enter yet**, if you want to set up [Serial ATA RAID](https://wiki.debian.org/DebianInstaller/SataRaid).
     * I _used to_ have SATA RAID. But this feature does not seem to be well supported. I have since switched to software RAID.
 4. `Choose language`, locale `en_US.UTF-8`
@@ -28,9 +28,11 @@
     * `Set the clock using NTP`: `Yes`
 12. `Detect disks`
 13. `Partition disks`. Partitioning method: `Manual`.
-    * I use a combination of one SSD and one spinning drive. Please see the tables below for the partitions.
-    * Note that, if you have set up RAID in the BIOS and have correctly edited the command `Expert Install`, the RAID should appear here as a single disk. Partition it as if it is a single disk.
-    * If you prefer software RAID, there is an option here to set up software RAID. Once set, the RAID will appear as a single disk.
+    * I use a combination of one SSD and one spinning drive. Please see the tables below for an example of the partitions.
+    * Note that, if you have set up RAID in the BIOS and have correctly edited the command `Expert install`, the RAID should appear here as a single disk. Partition it as if it is a single disk.
+    * If you prefer software RAID, there is an option here `Configure software RAID`. Once set, the RAID will appear as a single disk.
+    * If you have a previously set software RAID, as the RAID configuration is written on the disks, it should show up here as a single device. For example, mine shows up as `RAID10 device #0`. You do NOT need to re-configure it.
+    * You can keep the data already on the RAID disk. Here is how: Select the partition (not the disk) on the RAID disk. Flip `Use as: do not use` to `Use as: Ext4 journaling file system` and `Format the partition: no, keep existing data`. Set up the mount point and mounting options (see the table below).
 14. Set up the partitions
     1. Select the disk to create an empty partition table.
     2. Partition table type: **gpt**.
@@ -51,9 +53,9 @@
     
     4. Installing over existing partitions
         * If we are installing over an existing system, it will show the existing partition as `do not use`.
-        * Change `do not use` to the correct file system (e.g. `ext4`), an option will show up `Format the partition`.
+        * Flip `do not use` to the correct file system (e.g. `ext4`), an option will show up `Format the partition`.
         * You can choose to either `yes, format it` or `no, keep existing data` depending on the planned use of the partition.
-        * Even if we keep the existing data, we still need to mount the partition and set the mount options (see the above tables).
+        * Even if we keep the existing data, we still need to mount the partition and set the mount options (see the above table).
         * The exception is the swap partition. It is already marked as `F` (format it) and nothing needs to be done for it.
         * The notes here also applies to RAID (both SATA-RAID and software RAID).
 15. `Install the base system`
