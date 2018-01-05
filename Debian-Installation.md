@@ -1,3 +1,11 @@
+## Introduction
+
+So why expert, manual install?
+
+The main reason is the manual disk partitions with the aim for data security, safety, and performance. A typical setup of one SSD disk and one spinning disk is listed with partition details. There is also short note of software RAID and how to keep data across system installs.
+
+To a lesser extent, this step paves way for adding a minimal desktop on top. There are separates notes for [[Minimal LXDE]] or a [[Minimal GNOME]].
+
 ## Preparation
 
 1. Download [the latest, stable image file](http://www.debian.org/CD/http-ftp/#stable). Only the first ISO is needed for installation with internet connection. Or, if you have a fast internet connection, download the much smaller [network install image](https://www.debian.org/distrib/netinst).
@@ -60,14 +68,15 @@
         * The notes here also applies to RAID (both SATA-RAID and software RAID).
 15. `Install the base system`
     * kernel: `linux-image-amd-64` (this installs the same version but free to upgrade to newer kernel versions)
-    * initrd (initial ram disk): generic (all available drivers)
+    * initrd (initial ram disk): `generic (all available drivers)`
 16. `Configure the package manager`
     * User network mirror: Yes
-    * Protocol: http
+    * Protocol: https
     * Country: US
-    * Mirror: (choose the nearest, e.g. `mirrors.ocf.berkeley.edu`)
-    * Use non-free software: Yes (which implies also using contrib software and can skip the next one)
+    * Mirror: (choose a good one that is near to you, e.g. `mirrors.ocf.berkeley.edu`)
+    * Use non-free software: Yes (which implies also using contrib software and can skip the next one), if you need to install NVIDIA packages for example
     * Use contrib software: Yes
+    * Enable source repositories in APT: Yes, to use the `/etc/apt/sources.list` file
     * Services to use: `security updates`, `release updates`, and also check `backported software`
 17. `Select and install software`
     * Package usage survey: No
@@ -100,12 +109,12 @@
     1. Since we are not using iso images any more for updates, comment out the line that starts with `deb cdrom:[Debian GNU/Linux ...`.
     2. Upgrade kernel via backports (optional)
         1. `sudo apt-get update`.
-        2. `sudo apt-get -t jessie-backports dist-upgrade`. Note this command should upgrade a package `linux-image-(blah, blah)-amd64` which is the kernel.
+        2. `sudo apt-get -t stretch-backports dist-upgrade`. Note this command should upgrade a package `linux-image-(blah, blah)-amd64` which is the kernel.
 3. Disable single-user mode
     1. Edit `/etc/default/grub`
     2. Uncomment the line `GRUB_DISABLE_RECOVERY="true"`
     3. `sudo update-grub`
-4. Tune SSD
+4. Tune SSD (optional)
     * I/O scheduler (optional, especially the hard disk letter sequence `sdx` is not 100% reliable)
         1. `cat /sys/block/sda/queue/scheduler` should show `CFQ` as the scheduler
         2. `sudo vi /etc/rc.local` and add this line `echo noop > /sys/block/sda/queue/scheduler`
