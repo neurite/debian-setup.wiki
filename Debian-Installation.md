@@ -147,4 +147,3 @@ To a lesser extent, this step paves way for adding a minimal desktop on top. The
 ## SSD Notes
 
 1. https://wiki.archlinux.org/index.php/Solid_State_Drives
-2. http://apcmag.com/how-to-maximise-ssd-performance-with-linux.htm
