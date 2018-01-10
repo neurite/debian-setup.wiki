@@ -1,6 +1,6 @@
 ## Important Note
 
-This Wiki page is **deprecated** and will be removed. Please view the Github page for [Minimal LXDE](https://neurite.github.io/debian-setup/docs/0502-lxde.html).
+This Wiki page is **deprecated** and will be removed. Please visit the Github page for [Minimal LXDE](https://neurite.github.io/debian-setup/docs/0502-lxde.html).
 
 ## Introduction
 
