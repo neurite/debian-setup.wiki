@@ -1,3 +1,9 @@
+## Important Note
+
+This Wiki page is **deprecated** and will be removed. Please view the Github page for [Minimal LXDE](https://neurite.github.io/debian-setup/docs/0502-lxde.html).
+
+## Introduction
+
 Minimal LXDE **not** recommended for laptops. In my case, LXDE is installed on a work station with fixed displays. Network is local on `eth0` via the [TRENDnet TEW-647GA](https://www.google.com/search?q=TRENDnet+TEW-647GA) wireless adapter.
 
 Even though both [[Minimal LXDE]] and [[Minimal GNOME]] install a basic version of desktop, keep in mind that LXDE is much lighter than GNOME. Choose LXDE if you want a super lean desktop, you don't mind manually installing and setting up additional packages on top of LXDE (which can be challenging), and you don't care much about the visual appeal. On the other hand, GNOME provides many of the packages such as pulse audio, a display manager, a wireless network manager, a PDF viewer right out of the box. You will find that most of them will be needed at some point and need to be installed anyways.
