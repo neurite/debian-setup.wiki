@@ -1,3 +1,7 @@
+### IMPORTANT
+
+This Wiki page is **deprecated** and will be removed. Please view the Github page for [Minimal GNOME](https://neurite.github.io/debian-setup/docs/0501-gnome.html).
+
 ### GNOME
 
 If you want a typical yet basic desktop based on the very popular GNOME, install `gnome-core`,
