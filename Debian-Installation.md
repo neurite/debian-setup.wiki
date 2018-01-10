@@ -1,3 +1,5 @@
+**This Wiki page is deprecated and will be removed. Please view the Github page for [Debian Installation](https://neurite.github.io/debian-setup/docs/0200-install.html)**
+
 ## Introduction
 
 So why expert, manual install?
