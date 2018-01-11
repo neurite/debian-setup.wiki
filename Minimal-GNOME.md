@@ -1,6 +1,6 @@
 ### Important Note
 
-This Wiki page is **deprecated** and will be removed. Please visit the Github page for [Minimal GNOME](https://neurite.github.io/debian-setup/docs/0501-gnome.html).
+This Wiki page is **deprecated** and will be removed. Please visit the Github page for [Minimal GNOME](https://neurite.github.io/debian-setup/0501-gnome.html).
 
 ### GNOME
 
