@@ -1,6 +1,6 @@
 ## Important Note
 
-This Wiki page is **deprecated** and will be removed. Please visit the Github page for [Debian Installation](https://neurite.github.io/debian-setup/docs/0200-install.html).
+This Wiki page is **deprecated** and will be removed. Please visit the Github page for [Debian Installation](https://neurite.github.io/debian-setup/0200-install.html).
 
 ## Introduction
 
