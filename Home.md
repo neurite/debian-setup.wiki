@@ -1,1 +1,1 @@
-[debian-setup](https://neurite.github.io/debian-setup)
+The notes have migrated to [GitHub pages](https://neurite.github.io/debian-setup)
