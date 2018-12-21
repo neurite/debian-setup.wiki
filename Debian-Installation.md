@@ -1,1 +1,0 @@
-This page has **[migrated](https://neurite.github.io/debian-setup/0200-install.html)**. Please update your bookmarks.
