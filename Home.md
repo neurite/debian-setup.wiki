@@ -1,1 +1,1 @@
-The notes have migrated to [GitHub pages](https://neurite.github.io/debian-setup).
+[[Fix Broken System]]
