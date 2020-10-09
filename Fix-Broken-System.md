@@ -1,3 +1,14 @@
+This can be caused by:
+
+1. Installing contrib, non-free packages
+2. Doing `dist-upgrade`
+
+The procedure is:
+
+1. Reboot from the USB disk
+2. `Advanced options ...` --> `Rescue mode`
+3. Choose the root file system, the partition that is mounted as `/`
+4. Execute a shell there as the root
 
 ### Nvidia Problem
 
