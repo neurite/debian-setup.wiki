@@ -7,8 +7,13 @@ The procedure is:
 
 1. Reboot from the USB disk
 2. `Advanced options ...` --> `Rescue mode`
-3. Choose the root file system, the partition that is mounted as `/`
+3. Choose the root file system
+    * This is the partition that was mounted as `/`
+    * Note, in [the manual partition scheme](0201-partitions.md), this is the 2nd partition of disk 1
 4. Execute a shell there as the root
+5. In [the manual partition scheme](0201-partitions.md), `/var` is mounted to the 2nd partition of disk 2
+    * To see logs in `/var/log/`, mount `/var`
+    * To install additional packages, mount `/var`
 
 ### Nvidia Problem
 
@@ -24,3 +29,13 @@ Symptom: Boot hangs on normal startup.
     blacklist lbm-nouveau
     ```
 6. Exit and reboot from the hard disk.
+
+### Nouveau
+
+Symptom: Boot hangs
+Cause: NVIDIA RTX 2070 Super not supported by nouveau
+Solution: Install `nvidia-driver`
+
+### No keyboard nor mouse at login
+
+Solution: Install `xserver-xorg-input-all`
